@@ -1,0 +1,74 @@
+{
+  "task": "Retelling of the Cinderella story",
+  "codes": {
+    "AC": "accurate and complete",
+    "AI": "accurate but incomplete",
+    "IN": "inaccurate",
+    "AB": "absent"
+  },
+  "concepts": [
+    {
+      "id": "C01",
+      "concept": "Cinderella lives with a cruel stepfamily (stepmother and stepsisters)."
+    },
+    {
+      "id": "C02",
+      "concept": "Cinderella is made to do the housework and is treated like a servant."
+    },
+    {
+      "id": "C03",
+      "concept": "An invitation to a royal ball is announced."
+    },
+    {
+      "id": "C04",
+      "concept": "The stepsisters (and stepmother) go to the ball and Cinderella is left at home."
+    },
+    {
+      "id": "C05",
+      "concept": "A fairy godmother appears and helps Cinderella."
+    },
+    {
+      "id": "C06",
+      "concept": "Magic transforms things (pumpkin into a coach, rags into a gown, glass slippers)."
+    },
+    {
+      "id": "C07",
+      "concept": "Cinderella goes to the ball and dances with the prince."
+    },
+    {
+      "id": "C08",
+      "concept": "The prince is charmed by her and falls in love."
+    },
+    {
+      "id": "C09",
+      "concept": "Cinderella must leave before midnight because the magic will end."
+    },
+    {
+      "id": "C10",
+      "concept": "Cinderella runs away at midnight and loses a glass slipper."
+    },
+    {
+      "id": "C11",
+      "concept": "The prince finds the slipper and searches the kingdom for its owner."
+    },
+    {
+      "id": "C12",
+      "concept": "The stepsisters try on the slipper but it does not fit."
+    },
+    {
+      "id": "C13",
+      "concept": "Cinderella tries the slipper and it fits."
+    },
+    {
+      "id": "C14",
+      "concept": "Cinderella marries the prince and they live happily ever after."
+    }
+  ],
+  "rules": [
+    "Code only what the text says. Do not credit events the text does not state, even though they are part of the well-known story.",
+    "Credit the gist: different wording, names or minor details are fine as long as the concept is recognizable.",
+    "Use AI when only part of a concept is present, and IN when a key element is wrong or contradicted.",
+    "Code each concept once, using the best evidence anywhere in the text; order does not matter.",
+    "Leaving a concept out is not an error in itself, and one concept must not be inferred from another."
+  ]
+}

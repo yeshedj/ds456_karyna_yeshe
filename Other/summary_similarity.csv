@@ -1,0 +1,11 @@
+file,rouge_l_f1,content_word_jaccard
+Baycrest10306a,0.785,0.6604
+Baycrest10347a,0.6537,0.5357
+Baycrest10599a,0.4375,0.2418
+Baycrest10631a,0.5226,0.4754
+Baycrest10668a,0.4918,0.5
+NEURAL-2-122-1,0.5982,0.4667
+adler22a,0.5075,0.4667
+elman04a,0.492,0.4364
+fridriksson11a,0.6792,0.6905
+kansas03,0.6737,0.6538

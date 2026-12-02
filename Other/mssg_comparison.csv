@@ -1,0 +1,11 @@
+file,mc_composite_human,mc_composite_whisper,mc_composite_diff,sequencing_human,sequencing_whisper,concepts_present_human,concepts_present_whisper,concept_recall,concept_jaccard,same_code_rate,lost_in_whisper,gained_in_whisper
+Baycrest10306a,59,71,12,72,82,26,28,1.0,0.9286,0.7059,,MC01;MC07
+Baycrest10347a,64,70,6,76,80,26,28,1.0,0.9286,0.7941,,MC19;MC24
+Baycrest10599a,79,82,3,88,93,30,31,1.0,0.9677,0.9412,,MC09
+Baycrest10631a,48,41,-7,61,51,21,18,0.7143,0.625,0.6765,MC09;MC25;MC29;MC31;MC32;MC34,MC01;MC02;MC14
+Baycrest10668a,23,27,4,34,36,12,13,0.75,0.5625,0.7353,MC03;MC09;MC14,MC04;MC25;MC28;MC31
+NEURAL-2-122-1,45,42,-3,52,54,19,18,0.8421,0.7619,0.7353,MC03;MC16;MC28,MC17;MC21
+adler22a,19,14,-5,20,21,8,7,0.75,0.6667,0.8529,MC03;MC27,MC31
+elman04a,52,57,5,74,73,25,27,0.92,0.7931,0.6765,MC20;MC30,MC02;MC03;MC07;MC25
+fridriksson11a,39,39,0,49,49,17,17,0.8824,0.7895,0.7941,MC22;MC25,MC02;MC07
+kansas03,10,14,4,11,19,5,7,0.8,0.5,0.8824,MC17,MC02;MC04;MC16

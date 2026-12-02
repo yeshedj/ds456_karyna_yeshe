@@ -1,0 +1,361 @@
+file,source,question_id,type,question,answer,evidence,evidence_verified,model
+Baycrest10306a,human,Q01,literal,"Based only on this retelling, does Cinderella live with a stepmother and/or stepsisters?",yes,Cinderella lived with her aunt. ... she had three stepsisters.,False,gpt-6-luna
+Baycrest10306a,human,Q02,literal,"Based only on this retelling, are the stepmother and/or stepsisters mean to Cinderella?",yes,they always gave her the dirty jobs to do around the house,True,gpt-6-luna
+Baycrest10306a,human,Q03,literal,"Based only on this retelling, does Cinderella have to do all the housework?",maybe,,,gpt-6-luna
+Baycrest10306a,human,Q04,literal,"Based only on this retelling, is a ball announced so that the prince can find a wife?",maybe,,,gpt-6-luna
+Baycrest10306a,human,Q05,causal,"Based only on this retelling, is Cinderella told she cannot go to the ball?",yes,Cinderella was to stay at home and not go to the ball.,True,gpt-6-luna
+Baycrest10306a,human,Q06,literal,"Based only on this retelling, does a fairy godmother appear to Cinderella?",yes,The the good fairy came,True,gpt-6-luna
+Baycrest10306a,human,Q07,literal,"Based only on this retelling, does the fairy godmother magically turn objects into something else?",yes,the good fairy had created from a pumpkin and mice,True,gpt-6-luna
+Baycrest10306a,human,Q08,causal,"Based only on this retelling, does Cinderella have to leave the ball by midnight because the magic will end?",yes,Cinderella had to leave at midnight,True,gpt-6-luna
+Baycrest10306a,human,Q09,literal,"Based only on this retelling, does the prince fall in love with Cinderella?",yes,fell in love with her,True,gpt-6-luna
+Baycrest10306a,human,Q10,literal,"Based only on this retelling, does Cinderella lose a glass slipper as she runs away?",yes,as she ran she lost one of the slippers the the glass slippers,True,gpt-6-luna
+Baycrest10306a,human,Q11,literal,"Based only on this retelling, does the prince search for the owner of the slipper?",yes,he went searching throughout his kingdom to try and find the the girl or the woman who had who matched the slipper,True,gpt-6-luna
+Baycrest10306a,human,Q12,literal,"Based only on this retelling, does the slipper fail to fit the stepsisters?",yes,their feet were too big and would not fit into the shoe,True,gpt-6-luna
+Baycrest10306a,human,Q13,literal,"Based only on this retelling, does the slipper fit Cinderella?",yes,And it fit.,True,gpt-6-luna
+Baycrest10306a,human,Q14,literal,"Based only on this retelling, do Cinderella and the prince get married?",yes,she went off to marry the prince,True,gpt-6-luna
+Baycrest10306a,human,Q15,temporal,"Based only on this retelling, does Cinderella lose the slipper BEFORE the prince starts searching for her?",yes,"she lost one of the slippers the the glass slippers, which the prince recovered. And then he went searching",False,gpt-6-luna
+Baycrest10306a,human,Q16,inferential,"Based only on this retelling, does the retelling make clear that the slipper is how the prince identifies Cinderella?",yes,find the the girl or the woman who had who matched the slipper,True,gpt-6-luna
+Baycrest10306a,human,Q17,control_unanswerable,"Based only on this retelling, is Cinderella older than twenty years old?",maybe,,,gpt-6-luna
+Baycrest10306a,human,Q18,control_unanswerable,"Based only on this retelling, is the kingdom in the story located in France?",maybe,,,gpt-6-luna
+Baycrest10306a,whisper,Q01,literal,"Based only on this retelling, does Cinderella live with a stepmother and/or stepsisters?",yes,three step sisters,True,gpt-6-luna
+Baycrest10306a,whisper,Q02,literal,"Based only on this retelling, are the stepmother and/or stepsisters mean to Cinderella?",yes,"the wicked, the nasty step sisters",True,gpt-6-luna
+Baycrest10306a,whisper,Q03,literal,"Based only on this retelling, does Cinderella have to do all the housework?",maybe,,,gpt-6-luna
+Baycrest10306a,whisper,Q04,literal,"Based only on this retelling, is a ball announced so that the prince can find a wife?",maybe,,,gpt-6-luna
+Baycrest10306a,whisper,Q05,causal,"Based only on this retelling, is Cinderella told she cannot go to the ball?",yes,Cinderella was to stay at home and not go to the ball.,True,gpt-6-luna
+Baycrest10306a,whisper,Q06,literal,"Based only on this retelling, does a fairy godmother appear to Cinderella?",yes,The good fairy came,True,gpt-6-luna
+Baycrest10306a,whisper,Q07,literal,"Based only on this retelling, does the fairy godmother magically turn objects into something else?",yes,"the coach that she came in, which the good fairy had created from a pumpkin and mice",True,gpt-6-luna
+Baycrest10306a,whisper,Q08,causal,"Based only on this retelling, does Cinderella have to leave the ball by midnight because the magic will end?",yes,"Cinderella had to leave at midnight because the coach that she came in, which the good fairy had created from a pumpkin and mice, would change back into a pumpkin.",True,gpt-6-luna
+Baycrest10306a,whisper,Q09,literal,"Based only on this retelling, does the prince fall in love with Cinderella?",yes,fell in love with her,True,gpt-6-luna
+Baycrest10306a,whisper,Q10,literal,"Based only on this retelling, does Cinderella lose a glass slipper as she runs away?",yes,"as she ran, she lost one of the slippers",True,gpt-6-luna
+Baycrest10306a,whisper,Q11,literal,"Based only on this retelling, does the prince search for the owner of the slipper?",yes,he went searching throughout his kingdom to try and find the girl or the woman who would match the slipper.,True,gpt-6-luna
+Baycrest10306a,whisper,Q12,literal,"Based only on this retelling, does the slipper fail to fit the stepsisters?",yes,"the step sisters, their feet were too big and would not fit into the shoe.",True,gpt-6-luna
+Baycrest10306a,whisper,Q13,literal,"Based only on this retelling, does the slipper fit Cinderella?",yes,it fit,True,gpt-6-luna
+Baycrest10306a,whisper,Q14,literal,"Based only on this retelling, do Cinderella and the prince get married?",yes,she went off to marry the prince,True,gpt-6-luna
+Baycrest10306a,whisper,Q15,temporal,"Based only on this retelling, does Cinderella lose the slipper BEFORE the prince starts searching for her?",yes,"she lost one of the slippers, which the prince recovered. And then he went searching",True,gpt-6-luna
+Baycrest10306a,whisper,Q16,inferential,"Based only on this retelling, does the retelling make clear that the slipper is how the prince identifies Cinderella?",yes,find the girl or the woman who would match the slipper.,True,gpt-6-luna
+Baycrest10306a,whisper,Q17,control_unanswerable,"Based only on this retelling, is Cinderella older than twenty years old?",maybe,,,gpt-6-luna
+Baycrest10306a,whisper,Q18,control_unanswerable,"Based only on this retelling, is the kingdom in the story located in France?",maybe,,,gpt-6-luna
+Baycrest10347a,human,Q01,literal,"Based only on this retelling, does Cinderella live with a stepmother and/or stepsisters?",yes,Cinderella a young girl who lived with an a stepmother and two stepsisters,True,gpt-6-luna
+Baycrest10347a,human,Q02,literal,"Based only on this retelling, are the stepmother and/or stepsisters mean to Cinderella?",yes,two stepsisters who tormented her,True,gpt-6-luna
+Baycrest10347a,human,Q03,literal,"Based only on this retelling, does Cinderella have to do all the housework?",yes,she did all the work around the house,True,gpt-6-luna
+Baycrest10347a,human,Q04,literal,"Based only on this retelling, is a ball announced so that the prince can find a wife?",maybe,,,gpt-6-luna
+Baycrest10347a,human,Q05,causal,"Based only on this retelling, is Cinderella told she cannot go to the ball?",maybe,,,gpt-6-luna
+Baycrest10347a,human,Q06,literal,"Based only on this retelling, does a fairy godmother appear to Cinderella?",yes,comes this fairy godmother who has a magic wand,True,gpt-6-luna
+Baycrest10347a,human,Q07,literal,"Based only on this retelling, does the fairy godmother magically turn objects into something else?",yes,she basically turns all her rags into wonderful clothes,True,gpt-6-luna
+Baycrest10347a,human,Q08,causal,"Based only on this retelling, does Cinderella have to leave the ball by midnight because the magic will end?",yes,you have to be home by midnight or everything's gonna turn back to what it was,True,gpt-6-luna
+Baycrest10347a,human,Q09,literal,"Based only on this retelling, does the prince fall in love with Cinderella?",maybe,,,gpt-6-luna
+Baycrest10347a,human,Q10,literal,"Based only on this retelling, does Cinderella lose a glass slipper as she runs away?",yes,"she rushes down the stairs, leaves a slipper behind",True,gpt-6-luna
+Baycrest10347a,human,Q11,literal,"Based only on this retelling, does the prince search for the owner of the slipper?",yes,the prince is trying to find somebody that matches the shoe,True,gpt-6-luna
+Baycrest10347a,human,Q12,literal,"Based only on this retelling, does the slipper fail to fit the stepsisters?",yes,tries it on the stepsisters. And of course it doesn't work.,False,gpt-6-luna
+Baycrest10347a,human,Q13,literal,"Based only on this retelling, does the slipper fit Cinderella?",yes,And it's a perfect fit.,True,gpt-6-luna
+Baycrest10347a,human,Q14,literal,"Based only on this retelling, do Cinderella and the prince get married?",maybe,,,gpt-6-luna
+Baycrest10347a,human,Q15,temporal,"Based only on this retelling, does Cinderella lose the slipper BEFORE the prince starts searching for her?",yes,"she rushes down the stairs, leaves a slipper behind; And then there's an announcement that the prince is trying to find somebody that matches the shoe.",False,gpt-6-luna
+Baycrest10347a,human,Q16,inferential,"Based only on this retelling, does the retelling make clear that the slipper is how the prince identifies Cinderella?",yes,the prince is trying to find somebody that matches the shoe,True,gpt-6-luna
+Baycrest10347a,human,Q17,control_unanswerable,"Based only on this retelling, is Cinderella older than twenty years old?",maybe,,,gpt-6-luna
+Baycrest10347a,human,Q18,control_unanswerable,"Based only on this retelling, is the kingdom in the story located in France?",maybe,,,gpt-6-luna
+Baycrest10347a,whisper,Q01,literal,"Based only on this retelling, does Cinderella live with a stepmother and/or stepsisters?",yes,"Cinderella, a young girl who lived with a stepmother and two steps sister",True,gpt-6-luna
+Baycrest10347a,whisper,Q02,literal,"Based only on this retelling, are the stepmother and/or stepsisters mean to Cinderella?",yes,She was treated very badly,True,gpt-6-luna
+Baycrest10347a,whisper,Q03,literal,"Based only on this retelling, does Cinderella have to do all the housework?",yes,she did all the work around the house,True,gpt-6-luna
+Baycrest10347a,whisper,Q04,literal,"Based only on this retelling, is a ball announced so that the prince can find a wife?",maybe,,,gpt-6-luna
+Baycrest10347a,whisper,Q05,causal,"Based only on this retelling, is Cinderella told she cannot go to the ball?",yes,Of course you can't go with this.,True,gpt-6-luna
+Baycrest10347a,whisper,Q06,literal,"Based only on this retelling, does a fairy godmother appear to Cinderella?",yes,comes this very godmother who has her magic wand,True,gpt-6-luna
+Baycrest10347a,whisper,Q07,literal,"Based only on this retelling, does the fairy godmother magically turn objects into something else?",yes,turns all the rags into wonderful clothes and makes a coach out of the pumpkin,True,gpt-6-luna
+Baycrest10347a,whisper,Q08,causal,"Based only on this retelling, does Cinderella have to leave the ball by midnight because the magic will end?",yes,you have to be home by midnight or everything's going to turn back to what it was.,True,gpt-6-luna
+Baycrest10347a,whisper,Q09,literal,"Based only on this retelling, does the prince fall in love with Cinderella?",maybe,,,gpt-6-luna
+Baycrest10347a,whisper,Q10,literal,"Based only on this retelling, does Cinderella lose a glass slipper as she runs away?",yes,"She rushes down the stairs, leaves a slipper behind",True,gpt-6-luna
+Baycrest10347a,whisper,Q11,literal,"Based only on this retelling, does the prince search for the owner of the slipper?",yes,he goes around from home to home and all the kingdom,True,gpt-6-luna
+Baycrest10347a,whisper,Q12,literal,"Based only on this retelling, does the slipper fail to fit the stepsisters?",yes,of course it doesn't work,True,gpt-6-luna
+Baycrest10347a,whisper,Q13,literal,"Based only on this retelling, does the slipper fit Cinderella?",yes,it's a perfect fit,True,gpt-6-luna
+Baycrest10347a,whisper,Q14,literal,"Based only on this retelling, do Cinderella and the prince get married?",maybe,,,gpt-6-luna
+Baycrest10347a,whisper,Q15,temporal,"Based only on this retelling, does Cinderella lose the slipper BEFORE the prince starts searching for her?",yes,"She rushes down the stairs, leaves a slipper behind",True,gpt-6-luna
+Baycrest10347a,whisper,Q16,inferential,"Based only on this retelling, does the retelling make clear that the slipper is how the prince identifies Cinderella?",yes,the princess is trying to find somebody that matches the shoe,True,gpt-6-luna
+Baycrest10347a,whisper,Q17,control_unanswerable,"Based only on this retelling, is Cinderella older than twenty years old?",maybe,,,gpt-6-luna
+Baycrest10347a,whisper,Q18,control_unanswerable,"Based only on this retelling, is the kingdom in the story located in France?",maybe,,,gpt-6-luna
+Baycrest10599a,human,Q01,literal,"Based only on this retelling, does Cinderella live with a stepmother and/or stepsisters?",yes,lived with her horrible stepmother and her two ugly stepsisters,True,gpt-6-luna
+Baycrest10599a,human,Q02,literal,"Based only on this retelling, are the stepmother and/or stepsisters mean to Cinderella?",yes,the stepmother and stepsisters basically treated her like a slave,True,gpt-6-luna
+Baycrest10599a,human,Q03,literal,"Based only on this retelling, does Cinderella have to do all the housework?",yes,She always she had to do all the cleaning and all the cooking and all the washing,True,gpt-6-luna
+Baycrest10599a,human,Q04,literal,"Based only on this retelling, is a ball announced so that the prince can find a wife?",maybe,,,gpt-6-luna
+Baycrest10599a,human,Q05,causal,"Based only on this retelling, is Cinderella told she cannot go to the ball?",yes,But she can't.,True,gpt-6-luna
+Baycrest10599a,human,Q06,literal,"Based only on this retelling, does a fairy godmother appear to Cinderella?",yes,her fairy godmother appears,True,gpt-6-luna
+Baycrest10599a,human,Q07,literal,"Based only on this retelling, does the fairy godmother magically turn objects into something else?",yes,"turns a pumpkin into a carriage, turns the mice into horsemen and horses",True,gpt-6-luna
+Baycrest10599a,human,Q08,causal,"Based only on this retelling, does Cinderella have to leave the ball by midnight because the magic will end?",maybe,,,gpt-6-luna
+Baycrest10599a,human,Q09,literal,"Based only on this retelling, does the prince fall in love with Cinderella?",yes,he had found the love of his life,True,gpt-6-luna
+Baycrest10599a,human,Q10,literal,"Based only on this retelling, does Cinderella lose a glass slipper as she runs away?",yes,In running out she lost one of her shoes which was a glass slipper,True,gpt-6-luna
+Baycrest10599a,human,Q11,literal,"Based only on this retelling, does the prince search for the owner of the slipper?",yes,he traveled all over the kingdom trying the shoe on women's feet,True,gpt-6-luna
+Baycrest10599a,human,Q12,literal,"Based only on this retelling, does the slipper fail to fit the stepsisters?",yes,It didn't fit any of them.,True,gpt-6-luna
+Baycrest10599a,human,Q13,literal,"Based only on this retelling, does the slipper fit Cinderella?",yes,And it fit.,True,gpt-6-luna
+Baycrest10599a,human,Q14,literal,"Based only on this retelling, do Cinderella and the prince get married?",maybe,,,gpt-6-luna
+Baycrest10599a,human,Q15,temporal,"Based only on this retelling, does Cinderella lose the slipper BEFORE the prince starts searching for her?",yes,"Following that, the prince found the missing slipper.",True,gpt-6-luna
+Baycrest10599a,human,Q16,inferential,"Based only on this retelling, does the retelling make clear that the slipper is how the prince identifies Cinderella?",yes,he wanted to find the woman who went with the slipper,True,gpt-6-luna
+Baycrest10599a,human,Q17,control_unanswerable,"Based only on this retelling, is Cinderella older than twenty years old?",maybe,,,gpt-6-luna
+Baycrest10599a,human,Q18,control_unanswerable,"Based only on this retelling, is the kingdom in the story located in France?",maybe,,,gpt-6-luna
+Baycrest10599a,whisper,Q01,literal,"Based only on this retelling, does Cinderella live with a stepmother and/or stepsisters?",yes,lived with her horrible stepmother and her two ugly step sisters,True,gpt-6-luna
+Baycrest10599a,whisper,Q02,literal,"Based only on this retelling, are the stepmother and/or stepsisters mean to Cinderella?",yes,the stepmother and step sisters basically treated her like a slave,True,gpt-6-luna
+Baycrest10599a,whisper,Q03,literal,"Based only on this retelling, does Cinderella have to do all the housework?",yes,She always starts to do all the cleaning and all the cooking and all the washing,True,gpt-6-luna
+Baycrest10599a,whisper,Q04,literal,"Based only on this retelling, is a ball announced so that the prince can find a wife?",maybe,,,gpt-6-luna
+Baycrest10599a,whisper,Q05,causal,"Based only on this retelling, is Cinderella told she cannot go to the ball?",yes,she can't,True,gpt-6-luna
+Baycrest10599a,whisper,Q06,literal,"Based only on this retelling, does a fairy godmother appear to Cinderella?",yes,her fairy godmother appears,True,gpt-6-luna
+Baycrest10599a,whisper,Q07,literal,"Based only on this retelling, does the fairy godmother magically turn objects into something else?",yes,"turns a pumpkin into a carriage, turns the mice into horsemen and horses",True,gpt-6-luna
+Baycrest10599a,whisper,Q08,causal,"Based only on this retelling, does Cinderella have to leave the ball by midnight because the magic will end?",yes,as the clock was striking 12 she realized she had to leave,True,gpt-6-luna
+Baycrest10599a,whisper,Q09,literal,"Based only on this retelling, does the prince fall in love with Cinderella?",yes,he'd found the love of his life,True,gpt-6-luna
+Baycrest10599a,whisper,Q10,literal,"Based only on this retelling, does Cinderella lose a glass slipper as she runs away?",yes,she lost one of her shoes which was a glass lipper,True,gpt-6-luna
+Baycrest10599a,whisper,Q11,literal,"Based only on this retelling, does the prince search for the owner of the slipper?",yes,he traveled all over the kingdom trying the shoe on women's feet,True,gpt-6-luna
+Baycrest10599a,whisper,Q12,literal,"Based only on this retelling, does the slipper fail to fit the stepsisters?",yes,it didn't fit any of them,True,gpt-6-luna
+Baycrest10599a,whisper,Q13,literal,"Based only on this retelling, does the slipper fit Cinderella?",yes,he tried it on and it fit,True,gpt-6-luna
+Baycrest10599a,whisper,Q14,literal,"Based only on this retelling, do Cinderella and the prince get married?",yes,agreed to marry him,True,gpt-6-luna
+Baycrest10599a,whisper,Q15,temporal,"Based only on this retelling, does Cinderella lose the slipper BEFORE the prince starts searching for her?",yes,"she lost one of her shoes which was a glass lipper, made it to the carriage and god home just as the carriage turned into a pumpkin. Following that the prince found the missing slipper",True,gpt-6-luna
+Baycrest10599a,whisper,Q16,inferential,"Based only on this retelling, does the retelling make clear that the slipper is how the prince identifies Cinderella?",yes,he wanted to find the woman who went with the slipper,True,gpt-6-luna
+Baycrest10599a,whisper,Q17,control_unanswerable,"Based only on this retelling, is Cinderella older than twenty years old?",maybe,,,gpt-6-luna
+Baycrest10599a,whisper,Q18,control_unanswerable,"Based only on this retelling, is the kingdom in the story located in France?",maybe,,,gpt-6-luna
+Baycrest10631a,human,Q01,literal,"Based only on this retelling, does Cinderella live with a stepmother and/or stepsisters?",yes,the three sisters and a problematic stepmother,True,gpt-6-luna
+Baycrest10631a,human,Q02,literal,"Based only on this retelling, are the stepmother and/or stepsisters mean to Cinderella?",yes,made Cinderella do all the work in the house,True,gpt-6-luna
+Baycrest10631a,human,Q03,literal,"Based only on this retelling, does Cinderella have to do all the housework?",yes,made Cinderella do all the work in the house,True,gpt-6-luna
+Baycrest10631a,human,Q04,literal,"Based only on this retelling, is a ball announced so that the prince can find a wife?",maybe,,,gpt-6-luna
+Baycrest10631a,human,Q05,causal,"Based only on this retelling, is Cinderella told she cannot go to the ball?",maybe,,,gpt-6-luna
+Baycrest10631a,human,Q06,literal,"Based only on this retelling, does a fairy godmother appear to Cinderella?",maybe,,,gpt-6-luna
+Baycrest10631a,human,Q07,literal,"Based only on this retelling, does the fairy godmother magically turn objects into something else?",maybe,,,gpt-6-luna
+Baycrest10631a,human,Q08,causal,"Based only on this retelling, does Cinderella have to leave the ball by midnight because the magic will end?",maybe,,,gpt-6-luna
+Baycrest10631a,human,Q09,literal,"Based only on this retelling, does the prince fall in love with Cinderella?",maybe,,,gpt-6-luna
+Baycrest10631a,human,Q10,literal,"Based only on this retelling, does Cinderella lose a glass slipper as she runs away?",yes,left behind the slipper cause it fell off of her foot,True,gpt-6-luna
+Baycrest10631a,human,Q11,literal,"Based only on this retelling, does the prince search for the owner of the slipper?",yes,the prince tried desperately to find the girl,True,gpt-6-luna
+Baycrest10631a,human,Q12,literal,"Based only on this retelling, does the slipper fail to fit the stepsisters?",maybe,,,gpt-6-luna
+Baycrest10631a,human,Q13,literal,"Based only on this retelling, does the slipper fit Cinderella?",yes,they finally found her,True,gpt-6-luna
+Baycrest10631a,human,Q14,literal,"Based only on this retelling, do Cinderella and the prince get married?",yes,he ends up marrying her,True,gpt-6-luna
+Baycrest10631a,human,Q15,temporal,"Based only on this retelling, does Cinderella lose the slipper BEFORE the prince starts searching for her?",yes,she ran away and left behind the slipper; the prince tried desperately to find the girl,False,gpt-6-luna
+Baycrest10631a,human,Q16,inferential,"Based only on this retelling, does the retelling make clear that the slipper is how the prince identifies Cinderella?",yes,find me the person whose foot fits this,True,gpt-6-luna
+Baycrest10631a,human,Q17,control_unanswerable,"Based only on this retelling, is Cinderella older than twenty years old?",maybe,,,gpt-6-luna
+Baycrest10631a,human,Q18,control_unanswerable,"Based only on this retelling, is the kingdom in the story located in France?",maybe,,,gpt-6-luna
+Baycrest10631a,whisper,Q01,literal,"Based only on this retelling, does Cinderella live with a stepmother and/or stepsisters?",yes,the three sisters and a problematic stepmother,True,gpt-6-luna
+Baycrest10631a,whisper,Q02,literal,"Based only on this retelling, are the stepmother and/or stepsisters mean to Cinderella?",yes,made Cinderella to all the work in the house,True,gpt-6-luna
+Baycrest10631a,whisper,Q03,literal,"Based only on this retelling, does Cinderella have to do all the housework?",yes,made Cinderella to all the work in the house,True,gpt-6-luna
+Baycrest10631a,whisper,Q04,literal,"Based only on this retelling, is a ball announced so that the prince can find a wife?",maybe,,,gpt-6-luna
+Baycrest10631a,whisper,Q05,causal,"Based only on this retelling, is Cinderella told she cannot go to the ball?",maybe,,,gpt-6-luna
+Baycrest10631a,whisper,Q06,literal,"Based only on this retelling, does a fairy godmother appear to Cinderella?",yes,the magic comes from a fairy godmother,True,gpt-6-luna
+Baycrest10631a,whisper,Q07,literal,"Based only on this retelling, does the fairy godmother magically turn objects into something else?",yes,"taken by magic, pumpkin, carriage",True,gpt-6-luna
+Baycrest10631a,whisper,Q08,causal,"Based only on this retelling, does Cinderella have to leave the ball by midnight because the magic will end?",yes,had to leave at the stroke of midnight,True,gpt-6-luna
+Baycrest10631a,whisper,Q09,literal,"Based only on this retelling, does the prince fall in love with Cinderella?",maybe,,,gpt-6-luna
+Baycrest10631a,whisper,Q10,literal,"Based only on this retelling, does Cinderella lose a glass slipper as she runs away?",yes,left behind the slipper because it fell off of her foot,True,gpt-6-luna
+Baycrest10631a,whisper,Q11,literal,"Based only on this retelling, does the prince search for the owner of the slipper?",yes,go all over the kingdom fidgeting on everyone's foot,True,gpt-6-luna
+Baycrest10631a,whisper,Q12,literal,"Based only on this retelling, does the slipper fail to fit the stepsisters?",maybe,,,gpt-6-luna
+Baycrest10631a,whisper,Q13,literal,"Based only on this retelling, does the slipper fit Cinderella?",yes,finally the first end of his foot fits this,True,gpt-6-luna
+Baycrest10631a,whisper,Q14,literal,"Based only on this retelling, do Cinderella and the prince get married?",yes,he ended up marrying her,True,gpt-6-luna
+Baycrest10631a,whisper,Q15,temporal,"Based only on this retelling, does Cinderella lose the slipper BEFORE the prince starts searching for her?",yes,left behind the slipper because it fell off of her foot,True,gpt-6-luna
+Baycrest10631a,whisper,Q16,inferential,"Based only on this retelling, does the retelling make clear that the slipper is how the prince identifies Cinderella?",yes,go all over the kingdom fidgeting on everyone's foot and they finally found her,True,gpt-6-luna
+Baycrest10631a,whisper,Q17,control_unanswerable,"Based only on this retelling, is Cinderella older than twenty years old?",maybe,,,gpt-6-luna
+Baycrest10631a,whisper,Q18,control_unanswerable,"Based only on this retelling, is the kingdom in the story located in France?",maybe,,,gpt-6-luna
+Baycrest10668a,human,Q01,literal,"Based only on this retelling, does Cinderella live with a stepmother and/or stepsisters?",yes,her stepmother asked her,True,gpt-6-luna
+Baycrest10668a,human,Q02,literal,"Based only on this retelling, are the stepmother and/or stepsisters mean to Cinderella?",yes,her stepmother asked her to do more unpleasant tasks,True,gpt-6-luna
+Baycrest10668a,human,Q03,literal,"Based only on this retelling, does Cinderella have to do all the housework?",maybe,,,gpt-6-luna
+Baycrest10668a,human,Q04,literal,"Based only on this retelling, is a ball announced so that the prince can find a wife?",maybe,,,gpt-6-luna
+Baycrest10668a,human,Q05,causal,"Based only on this retelling, is Cinderella told she cannot go to the ball?",maybe,,,gpt-6-luna
+Baycrest10668a,human,Q06,literal,"Based only on this retelling, does a fairy godmother appear to Cinderella?",maybe,,,gpt-6-luna
+Baycrest10668a,human,Q07,literal,"Based only on this retelling, does the fairy godmother magically turn objects into something else?",maybe,,,gpt-6-luna
+Baycrest10668a,human,Q08,causal,"Based only on this retelling, does Cinderella have to leave the ball by midnight because the magic will end?",maybe,,,gpt-6-luna
+Baycrest10668a,human,Q09,literal,"Based only on this retelling, does the prince fall in love with Cinderella?",maybe,,,gpt-6-luna
+Baycrest10668a,human,Q10,literal,"Based only on this retelling, does Cinderella lose a glass slipper as she runs away?",maybe,,,gpt-6-luna
+Baycrest10668a,human,Q11,literal,"Based only on this retelling, does the prince search for the owner of the slipper?",maybe,,,gpt-6-luna
+Baycrest10668a,human,Q12,literal,"Based only on this retelling, does the slipper fail to fit the stepsisters?",maybe,,,gpt-6-luna
+Baycrest10668a,human,Q13,literal,"Based only on this retelling, does the slipper fit Cinderella?",yes,the shoe fit Cinderella,True,gpt-6-luna
+Baycrest10668a,human,Q14,literal,"Based only on this retelling, do Cinderella and the prince get married?",maybe,,,gpt-6-luna
+Baycrest10668a,human,Q15,temporal,"Based only on this retelling, does Cinderella lose the slipper BEFORE the prince starts searching for her?",maybe,,,gpt-6-luna
+Baycrest10668a,human,Q16,inferential,"Based only on this retelling, does the retelling make clear that the slipper is how the prince identifies Cinderella?",maybe,,,gpt-6-luna
+Baycrest10668a,human,Q17,control_unanswerable,"Based only on this retelling, is Cinderella older than twenty years old?",maybe,,,gpt-6-luna
+Baycrest10668a,human,Q18,control_unanswerable,"Based only on this retelling, is the kingdom in the story located in France?",maybe,,,gpt-6-luna
+Baycrest10668a,whisper,Q01,literal,"Based only on this retelling, does Cinderella live with a stepmother and/or stepsisters?",yes,her stepmother asked her to do,True,gpt-6-luna
+Baycrest10668a,whisper,Q02,literal,"Based only on this retelling, are the stepmother and/or stepsisters mean to Cinderella?",yes,More unpleasant tasks.,True,gpt-6-luna
+Baycrest10668a,whisper,Q03,literal,"Based only on this retelling, does Cinderella have to do all the housework?",maybe,,,gpt-6-luna
+Baycrest10668a,whisper,Q04,literal,"Based only on this retelling, is a ball announced so that the prince can find a wife?",maybe,,,gpt-6-luna
+Baycrest10668a,whisper,Q05,causal,"Based only on this retelling, is Cinderella told she cannot go to the ball?",maybe,,,gpt-6-luna
+Baycrest10668a,whisper,Q06,literal,"Based only on this retelling, does a fairy godmother appear to Cinderella?",maybe,,,gpt-6-luna
+Baycrest10668a,whisper,Q07,literal,"Based only on this retelling, does the fairy godmother magically turn objects into something else?",maybe,,,gpt-6-luna
+Baycrest10668a,whisper,Q08,causal,"Based only on this retelling, does Cinderella have to leave the ball by midnight because the magic will end?",maybe,,,gpt-6-luna
+Baycrest10668a,whisper,Q09,literal,"Based only on this retelling, does the prince fall in love with Cinderella?",maybe,,,gpt-6-luna
+Baycrest10668a,whisper,Q10,literal,"Based only on this retelling, does Cinderella lose a glass slipper as she runs away?",maybe,,,gpt-6-luna
+Baycrest10668a,whisper,Q11,literal,"Based only on this retelling, does the prince search for the owner of the slipper?",maybe,,,gpt-6-luna
+Baycrest10668a,whisper,Q12,literal,"Based only on this retelling, does the slipper fail to fit the stepsisters?",maybe,,,gpt-6-luna
+Baycrest10668a,whisper,Q13,literal,"Based only on this retelling, does the slipper fit Cinderella?",yes,the shoe fit Cinderella,True,gpt-6-luna
+Baycrest10668a,whisper,Q14,literal,"Based only on this retelling, do Cinderella and the prince get married?",maybe,,,gpt-6-luna
+Baycrest10668a,whisper,Q15,temporal,"Based only on this retelling, does Cinderella lose the slipper BEFORE the prince starts searching for her?",yes,She lost her shoe with the dance. And the handsome prince came and found the shoe fit Cinderella.,True,gpt-6-luna
+Baycrest10668a,whisper,Q16,inferential,"Based only on this retelling, does the retelling make clear that the slipper is how the prince identifies Cinderella?",yes,the handsome prince came and found the shoe fit Cinderella,True,gpt-6-luna
+Baycrest10668a,whisper,Q17,control_unanswerable,"Based only on this retelling, is Cinderella older than twenty years old?",maybe,,,gpt-6-luna
+Baycrest10668a,whisper,Q18,control_unanswerable,"Based only on this retelling, is the kingdom in the story located in France?",maybe,,,gpt-6-luna
+NEURAL-2-122-1,human,Q01,literal,"Based only on this retelling, does Cinderella live with a stepmother and/or stepsisters?",yes,a woman with two daughters is getting married to a gentleman with one daughter; And the Cinderella cleans house.,False,gpt-6-luna
+NEURAL-2-122-1,human,Q02,literal,"Based only on this retelling, are the stepmother and/or stepsisters mean to Cinderella?",yes,the other girls are cherished ... And Cinderella doesn't have a pretty dress and can't go to the party.,False,gpt-6-luna
+NEURAL-2-122-1,human,Q03,literal,"Based only on this retelling, does Cinderella have to do all the housework?",maybe,,,gpt-6-luna
+NEURAL-2-122-1,human,Q04,literal,"Based only on this retelling, is a ball announced so that the prince can find a wife?",maybe,,,gpt-6-luna
+NEURAL-2-122-1,human,Q05,causal,"Based only on this retelling, is Cinderella told she cannot go to the ball?",yes,Cinderella doesn't have a pretty dress and can't go to the party.,True,gpt-6-luna
+NEURAL-2-122-1,human,Q06,literal,"Based only on this retelling, does a fairy godmother appear to Cinderella?",yes,a fairy godmother comes and gives her a really pretty dress,True,gpt-6-luna
+NEURAL-2-122-1,human,Q07,literal,"Based only on this retelling, does the fairy godmother magically turn objects into something else?",maybe,,,gpt-6-luna
+NEURAL-2-122-1,human,Q08,causal,"Based only on this retelling, does Cinderella have to leave the ball by midnight because the magic will end?",yes,the dress goes away at midnight,True,gpt-6-luna
+NEURAL-2-122-1,human,Q09,literal,"Based only on this retelling, does the prince fall in love with Cinderella?",maybe,,,gpt-6-luna
+NEURAL-2-122-1,human,Q10,literal,"Based only on this retelling, does Cinderella lose a glass slipper as she runs away?",maybe,,,gpt-6-luna
+NEURAL-2-122-1,human,Q11,literal,"Based only on this retelling, does the prince search for the owner of the slipper?",maybe,,,gpt-6-luna
+NEURAL-2-122-1,human,Q12,literal,"Based only on this retelling, does the slipper fail to fit the stepsisters?",yes,the two sisters wear try on the shoe. And it doesn't fit,False,gpt-6-luna
+NEURAL-2-122-1,human,Q13,literal,"Based only on this retelling, does the slipper fit Cinderella?",yes,Cinderella the shoe fits.,True,gpt-6-luna
+NEURAL-2-122-1,human,Q14,literal,"Based only on this retelling, do Cinderella and the prince get married?",maybe,,,gpt-6-luna
+NEURAL-2-122-1,human,Q15,temporal,"Based only on this retelling, does Cinderella lose the slipper BEFORE the prince starts searching for her?",yes,And she loses a shoe.. ... Is now looking for Cinderella cause she left the party early.,False,gpt-6-luna
+NEURAL-2-122-1,human,Q16,inferential,"Based only on this retelling, does the retelling make clear that the slipper is how the prince identifies Cinderella?",yes,the two sisters wear try on the shoe. And it doesn't fit ... Cinderella the shoe fits.,False,gpt-6-luna
+NEURAL-2-122-1,human,Q17,control_unanswerable,"Based only on this retelling, is Cinderella older than twenty years old?",maybe,,,gpt-6-luna
+NEURAL-2-122-1,human,Q18,control_unanswerable,"Based only on this retelling, is the kingdom in the story located in France?",maybe,,,gpt-6-luna
+NEURAL-2-122-1,whisper,Q01,literal,"Based only on this retelling, does Cinderella live with a stepmother and/or stepsisters?",yes,a woman with two daughters is getting married to a gentleman with one daughter,True,gpt-6-luna
+NEURAL-2-122-1,whisper,Q02,literal,"Based only on this retelling, are the stepmother and/or stepsisters mean to Cinderella?",maybe,,,gpt-6-luna
+NEURAL-2-122-1,whisper,Q03,literal,"Based only on this retelling, does Cinderella have to do all the housework?",maybe,,,gpt-6-luna
+NEURAL-2-122-1,whisper,Q04,literal,"Based only on this retelling, is a ball announced so that the prince can find a wife?",maybe,,,gpt-6-luna
+NEURAL-2-122-1,whisper,Q05,causal,"Based only on this retelling, is Cinderella told she cannot go to the ball?",yes,Cinderella doesn't have a pretty dress and can't go to the party,True,gpt-6-luna
+NEURAL-2-122-1,whisper,Q06,literal,"Based only on this retelling, does a fairy godmother appear to Cinderella?",yes,a very godmother comes and gives her a really pretty dress and allows her to go to the party,True,gpt-6-luna
+NEURAL-2-122-1,whisper,Q07,literal,"Based only on this retelling, does the fairy godmother magically turn objects into something else?",maybe,,,gpt-6-luna
+NEURAL-2-122-1,whisper,Q08,causal,"Based only on this retelling, does Cinderella have to leave the ball by midnight because the magic will end?",yes,the dress goes away at midnight,True,gpt-6-luna
+NEURAL-2-122-1,whisper,Q09,literal,"Based only on this retelling, does the prince fall in love with Cinderella?",maybe,,,gpt-6-luna
+NEURAL-2-122-1,whisper,Q10,literal,"Based only on this retelling, does Cinderella lose a glass slipper as she runs away?",maybe,,,gpt-6-luna
+NEURAL-2-122-1,whisper,Q11,literal,"Based only on this retelling, does the prince search for the owner of the slipper?",yes,"the prince, is looking for Cinderella",True,gpt-6-luna
+NEURAL-2-122-1,whisper,Q12,literal,"Based only on this retelling, does the slipper fail to fit the stepsisters?",yes,the shoe and the two sisters where try on the shoe and it doesn't fit of course,False,gpt-6-luna
+NEURAL-2-122-1,whisper,Q13,literal,"Based only on this retelling, does the slipper fit Cinderella?",yes,"Cinderella, the shoe fits",True,gpt-6-luna
+NEURAL-2-122-1,whisper,Q14,literal,"Based only on this retelling, do Cinderella and the prince get married?",maybe,,,gpt-6-luna
+NEURAL-2-122-1,whisper,Q15,temporal,"Based only on this retelling, does Cinderella lose the slipper BEFORE the prince starts searching for her?",yes,"she runs down the stairs and she loses a shoe. And the shoe then is, well the gentleman she made at the party, I might be at Prince, is now looking for Silorinda Derella",True,gpt-6-luna
+NEURAL-2-122-1,whisper,Q16,inferential,"Based only on this retelling, does the retelling make clear that the slipper is how the prince identifies Cinderella?",yes,"she left her shoe and so the, the gentleman, the prince, is looking for Cinderella",True,gpt-6-luna
+NEURAL-2-122-1,whisper,Q17,control_unanswerable,"Based only on this retelling, is Cinderella older than twenty years old?",maybe,,,gpt-6-luna
+NEURAL-2-122-1,whisper,Q18,control_unanswerable,"Based only on this retelling, is the kingdom in the story located in France?",maybe,,,gpt-6-luna
+adler22a,human,Q01,literal,"Based only on this retelling, does Cinderella live with a stepmother and/or stepsisters?",maybe,,,gpt-6-luna
+adler22a,human,Q02,literal,"Based only on this retelling, are the stepmother and/or stepsisters mean to Cinderella?",yes,Her her three stepsisters were very domineering to her and towards her.,True,gpt-6-luna
+adler22a,human,Q03,literal,"Based only on this retelling, does Cinderella have to do all the housework?",maybe,,,gpt-6-luna
+adler22a,human,Q04,literal,"Based only on this retelling, is a ball announced so that the prince can find a wife?",maybe,,,gpt-6-luna
+adler22a,human,Q05,causal,"Based only on this retelling, is Cinderella told she cannot go to the ball?",maybe,,,gpt-6-luna
+adler22a,human,Q06,literal,"Based only on this retelling, does a fairy godmother appear to Cinderella?",maybe,,,gpt-6-luna
+adler22a,human,Q07,literal,"Based only on this retelling, does the fairy godmother magically turn objects into something else?",maybe,,,gpt-6-luna
+adler22a,human,Q08,causal,"Based only on this retelling, does Cinderella have to leave the ball by midnight because the magic will end?",maybe,,,gpt-6-luna
+adler22a,human,Q09,literal,"Based only on this retelling, does the prince fall in love with Cinderella?",maybe,,,gpt-6-luna
+adler22a,human,Q10,literal,"Based only on this retelling, does Cinderella lose a glass slipper as she runs away?",maybe,,,gpt-6-luna
+adler22a,human,Q11,literal,"Based only on this retelling, does the prince search for the owner of the slipper?",yes,And she and they test all the people uh on the town to see who the slipper whether it fits them.,True,gpt-6-luna
+adler22a,human,Q12,literal,"Based only on this retelling, does the slipper fail to fit the stepsisters?",maybe,,,gpt-6-luna
+adler22a,human,Q13,literal,"Based only on this retelling, does the slipper fit Cinderella?",yes,Finally it fits fits Cinderella.,True,gpt-6-luna
+adler22a,human,Q14,literal,"Based only on this retelling, do Cinderella and the prince get married?",maybe,,,gpt-6-luna
+adler22a,human,Q15,temporal,"Based only on this retelling, does Cinderella lose the slipper BEFORE the prince starts searching for her?",yes,And she loses her slipper. She loses her slipper. And then they the prince wants to see where this girl came from.,False,gpt-6-luna
+adler22a,human,Q16,inferential,"Based only on this retelling, does the retelling make clear that the slipper is how the prince identifies Cinderella?",yes,And she and they test all the people uh on the town to see who the slipper whether it fits them. Finally it fits fits Cinderella.,False,gpt-6-luna
+adler22a,human,Q17,control_unanswerable,"Based only on this retelling, is Cinderella older than twenty years old?",maybe,,,gpt-6-luna
+adler22a,human,Q18,control_unanswerable,"Based only on this retelling, is the kingdom in the story located in France?",maybe,,,gpt-6-luna
+adler22a,whisper,Q01,literal,"Based only on this retelling, does Cinderella live with a stepmother and/or stepsisters?",maybe,,,gpt-6-luna
+adler22a,whisper,Q02,literal,"Based only on this retelling, are the stepmother and/or stepsisters mean to Cinderella?",maybe,,,gpt-6-luna
+adler22a,whisper,Q03,literal,"Based only on this retelling, does Cinderella have to do all the housework?",maybe,,,gpt-6-luna
+adler22a,whisper,Q04,literal,"Based only on this retelling, is a ball announced so that the prince can find a wife?",maybe,,,gpt-6-luna
+adler22a,whisper,Q05,causal,"Based only on this retelling, is Cinderella told she cannot go to the ball?",maybe,,,gpt-6-luna
+adler22a,whisper,Q06,literal,"Based only on this retelling, does a fairy godmother appear to Cinderella?",maybe,,,gpt-6-luna
+adler22a,whisper,Q07,literal,"Based only on this retelling, does the fairy godmother magically turn objects into something else?",maybe,,,gpt-6-luna
+adler22a,whisper,Q08,causal,"Based only on this retelling, does Cinderella have to leave the ball by midnight because the magic will end?",maybe,,,gpt-6-luna
+adler22a,whisper,Q09,literal,"Based only on this retelling, does the prince fall in love with Cinderella?",maybe,,,gpt-6-luna
+adler22a,whisper,Q10,literal,"Based only on this retelling, does Cinderella lose a glass slipper as she runs away?",maybe,,,gpt-6-luna
+adler22a,whisper,Q11,literal,"Based only on this retelling, does the prince search for the owner of the slipper?",yes,"they test all the people, you know, on the town to see who the slipper weathered fist up",True,gpt-6-luna
+adler22a,whisper,Q12,literal,"Based only on this retelling, does the slipper fail to fit the stepsisters?",maybe,,,gpt-6-luna
+adler22a,whisper,Q13,literal,"Based only on this retelling, does the slipper fit Cinderella?",yes,"finally, fist Cinderella",True,gpt-6-luna
+adler22a,whisper,Q14,literal,"Based only on this retelling, do Cinderella and the prince get married?",maybe,,,gpt-6-luna
+adler22a,whisper,Q15,temporal,"Based only on this retelling, does Cinderella lose the slipper BEFORE the prince starts searching for her?",yes,"she loses the slipper, you lose your slipper, and then the prince wants to see where this girl came from",True,gpt-6-luna
+adler22a,whisper,Q16,inferential,"Based only on this retelling, does the retelling make clear that the slipper is how the prince identifies Cinderella?",yes,"they test all the people, you know, on the town to see who the slipper weathered fist up, finally, fist Cinderella",True,gpt-6-luna
+adler22a,whisper,Q17,control_unanswerable,"Based only on this retelling, is Cinderella older than twenty years old?",maybe,,,gpt-6-luna
+adler22a,whisper,Q18,control_unanswerable,"Based only on this retelling, is the kingdom in the story located in France?",maybe,,,gpt-6-luna
+elman04a,human,Q01,literal,"Based only on this retelling, does Cinderella live with a stepmother and/or stepsisters?",yes,And she has two stepsisters.,True,gpt-6-luna
+elman04a,human,Q02,literal,"Based only on this retelling, are the stepmother and/or stepsisters mean to Cinderella?",yes,First of all there's a girl that's treated like a servant,True,gpt-6-luna
+elman04a,human,Q03,literal,"Based only on this retelling, does Cinderella have to do all the housework?",maybe,,,gpt-6-luna
+elman04a,human,Q04,literal,"Based only on this retelling, is a ball announced so that the prince can find a wife?",maybe,,,gpt-6-luna
+elman04a,human,Q05,causal,"Based only on this retelling, is Cinderella told she cannot go to the ball?",yes,Cinderella doesn't get invited to the ball.,True,gpt-6-luna
+elman04a,human,Q06,literal,"Based only on this retelling, does a fairy godmother appear to Cinderella?",yes,the fairy godmother shows up.,True,gpt-6-luna
+elman04a,human,Q07,literal,"Based only on this retelling, does the fairy godmother magically turn objects into something else?",yes,her dress changes to a ball dress,True,gpt-6-luna
+elman04a,human,Q08,causal,"Based only on this retelling, does Cinderella have to leave the ball by midnight because the magic will end?",maybe,,,gpt-6-luna
+elman04a,human,Q09,literal,"Based only on this retelling, does the prince fall in love with Cinderella?",maybe,,,gpt-6-luna
+elman04a,human,Q10,literal,"Based only on this retelling, does Cinderella lose a glass slipper as she runs away?",yes,And she leaves her slipper.,True,gpt-6-luna
+elman04a,human,Q11,literal,"Based only on this retelling, does the prince search for the owner of the slipper?",yes,the prince and his servants come to Cinderella's house and try on the glass slipper.,True,gpt-6-luna
+elman04a,human,Q12,literal,"Based only on this retelling, does the slipper fail to fit the stepsisters?",yes,her stepsister's foot is too big to fit it.,True,gpt-6-luna
+elman04a,human,Q13,literal,"Based only on this retelling, does the slipper fit Cinderella?",yes,And it fits.,True,gpt-6-luna
+elman04a,human,Q14,literal,"Based only on this retelling, do Cinderella and the prince get married?",yes,And she gets married with the prince.,True,gpt-6-luna
+elman04a,human,Q15,temporal,"Based only on this retelling, does Cinderella lose the slipper BEFORE the prince starts searching for her?",yes,And she leaves her slipper. ... And then the prince and his servants come to Cinderella's house and try on the glass slipper.,False,gpt-6-luna
+elman04a,human,Q16,inferential,"Based only on this retelling, does the retelling make clear that the slipper is how the prince identifies Cinderella?",yes,And they try the shoe on her. And it fits. And so they discover that it was her all along.,False,gpt-6-luna
+elman04a,human,Q17,control_unanswerable,"Based only on this retelling, is Cinderella older than twenty years old?",maybe,,,gpt-6-luna
+elman04a,human,Q18,control_unanswerable,"Based only on this retelling, is the kingdom in the story located in France?",maybe,,,gpt-6-luna
+elman04a,whisper,Q01,literal,"Based only on this retelling, does Cinderella live with a stepmother and/or stepsisters?",yes,her dad married the family and she has two step sisters,True,gpt-6-luna
+elman04a,whisper,Q02,literal,"Based only on this retelling, are the stepmother and/or stepsisters mean to Cinderella?",yes,there's a girl that treated like a servant,True,gpt-6-luna
+elman04a,whisper,Q03,literal,"Based only on this retelling, does Cinderella have to do all the housework?",maybe,,,gpt-6-luna
+elman04a,whisper,Q04,literal,"Based only on this retelling, is a ball announced so that the prince can find a wife?",maybe,,,gpt-6-luna
+elman04a,whisper,Q05,causal,"Based only on this retelling, is Cinderella told she cannot go to the ball?",yes,Doesn't get invited to the ball. And she's told that she has to stay home and work.,True,gpt-6-luna
+elman04a,whisper,Q06,literal,"Based only on this retelling, does a fairy godmother appear to Cinderella?",yes,the fairy come. The other shows up. And she helps her be prepared for the ball,True,gpt-6-luna
+elman04a,whisper,Q07,literal,"Based only on this retelling, does the fairy godmother magically turn objects into something else?",yes,her dress changes. To a ball dress,True,gpt-6-luna
+elman04a,whisper,Q08,causal,"Based only on this retelling, does Cinderella have to leave the ball by midnight because the magic will end?",yes,the clock starts raining 12 o'clock. And she remembers what her fairy godmother said. And she starts running out.,True,gpt-6-luna
+elman04a,whisper,Q09,literal,"Based only on this retelling, does the prince fall in love with Cinderella?",maybe,,,gpt-6-luna
+elman04a,whisper,Q10,literal,"Based only on this retelling, does Cinderella lose a glass slipper as she runs away?",yes,she starts running out. And she leaves her slipper.,True,gpt-6-luna
+elman04a,whisper,Q11,literal,"Based only on this retelling, does the prince search for the owner of the slipper?",yes,the prince and his servants come to Cinderella's house and try on the glass slipper.,True,gpt-6-luna
+elman04a,whisper,Q12,literal,"Based only on this retelling, does the slipper fail to fit the stepsisters?",maybe,,,gpt-6-luna
+elman04a,whisper,Q13,literal,"Based only on this retelling, does the slipper fit Cinderella?",yes,they try the shoe on her and fits.,True,gpt-6-luna
+elman04a,whisper,Q14,literal,"Based only on this retelling, do Cinderella and the prince get married?",yes,And she gets married with the prince.,True,gpt-6-luna
+elman04a,whisper,Q15,temporal,"Based only on this retelling, does Cinderella lose the slipper BEFORE the prince starts searching for her?",yes,"she leaves her slipper. And when she walks outside, her clothes turn to rags. ... And then the prince and his servants come to Cinderella's house and try on the glass slipper.",False,gpt-6-luna
+elman04a,whisper,Q16,inferential,"Based only on this retelling, does the retelling make clear that the slipper is how the prince identifies Cinderella?",yes,And so they discover that it was her all alone.,True,gpt-6-luna
+elman04a,whisper,Q17,control_unanswerable,"Based only on this retelling, is Cinderella older than twenty years old?",maybe,,,gpt-6-luna
+elman04a,whisper,Q18,control_unanswerable,"Based only on this retelling, is the kingdom in the story located in France?",maybe,,,gpt-6-luna
+fridriksson11a,human,Q01,literal,"Based only on this retelling, does Cinderella live with a stepmother and/or stepsisters?",yes,she ended up with three stepsisters,True,gpt-6-luna
+fridriksson11a,human,Q02,literal,"Based only on this retelling, are the stepmother and/or stepsisters mean to Cinderella?",yes,the stepsisters and the stepmother were very mean to her,True,gpt-6-luna
+fridriksson11a,human,Q03,literal,"Based only on this retelling, does Cinderella have to do all the housework?",maybe,,,gpt-6-luna
+fridriksson11a,human,Q04,literal,"Based only on this retelling, is a ball announced so that the prince can find a wife?",maybe,,,gpt-6-luna
+fridriksson11a,human,Q05,causal,"Based only on this retelling, is Cinderella told she cannot go to the ball?",maybe,,,gpt-6-luna
+fridriksson11a,human,Q06,literal,"Based only on this retelling, does a fairy godmother appear to Cinderella?",maybe,,,gpt-6-luna
+fridriksson11a,human,Q07,literal,"Based only on this retelling, does the fairy godmother magically turn objects into something else?",maybe,,,gpt-6-luna
+fridriksson11a,human,Q08,causal,"Based only on this retelling, does Cinderella have to leave the ball by midnight because the magic will end?",maybe,,,gpt-6-luna
+fridriksson11a,human,Q09,literal,"Based only on this retelling, does the prince fall in love with Cinderella?",yes,became quite enchanted with her,True,gpt-6-luna
+fridriksson11a,human,Q10,literal,"Based only on this retelling, does Cinderella lose a glass slipper as she runs away?",yes,her glass slipper fell off,True,gpt-6-luna
+fridriksson11a,human,Q11,literal,"Based only on this retelling, does the prince search for the owner of the slipper?",yes,there was a search throughout the land,True,gpt-6-luna
+fridriksson11a,human,Q12,literal,"Based only on this retelling, does the slipper fail to fit the stepsisters?",maybe,,,gpt-6-luna
+fridriksson11a,human,Q13,literal,"Based only on this retelling, does the slipper fit Cinderella?",yes,Cinderella's foot fit the shoe,True,gpt-6-luna
+fridriksson11a,human,Q14,literal,"Based only on this retelling, do Cinderella and the prince get married?",maybe,,,gpt-6-luna
+fridriksson11a,human,Q15,temporal,"Based only on this retelling, does Cinderella lose the slipper BEFORE the prince starts searching for her?",yes,"her glass slipper fell off. And she couldn't run back and get it. So the so, there was a search throughout the land.",False,gpt-6-luna
+fridriksson11a,human,Q16,inferential,"Based only on this retelling, does the retelling make clear that the slipper is how the prince identifies Cinderella?",yes,whoever's foot fit into it was who the prince was looking for,True,gpt-6-luna
+fridriksson11a,human,Q17,control_unanswerable,"Based only on this retelling, is Cinderella older than twenty years old?",maybe,,,gpt-6-luna
+fridriksson11a,human,Q18,control_unanswerable,"Based only on this retelling, is the kingdom in the story located in France?",maybe,,,gpt-6-luna
+fridriksson11a,whisper,Q01,literal,"Based only on this retelling, does Cinderella live with a stepmother and/or stepsisters?",yes,she ended up with three step sisters,True,gpt-6-luna
+fridriksson11a,whisper,Q02,literal,"Based only on this retelling, are the stepmother and/or stepsisters mean to Cinderella?",yes,the step sisters and step mother were very mean to her,True,gpt-6-luna
+fridriksson11a,whisper,Q03,literal,"Based only on this retelling, does Cinderella have to do all the housework?",maybe,,,gpt-6-luna
+fridriksson11a,whisper,Q04,literal,"Based only on this retelling, is a ball announced so that the prince can find a wife?",maybe,,,gpt-6-luna
+fridriksson11a,whisper,Q05,causal,"Based only on this retelling, is Cinderella told she cannot go to the ball?",maybe,,,gpt-6-luna
+fridriksson11a,whisper,Q06,literal,"Based only on this retelling, does a fairy godmother appear to Cinderella?",yes,her fairy godmother arrived,True,gpt-6-luna
+fridriksson11a,whisper,Q07,literal,"Based only on this retelling, does the fairy godmother magically turn objects into something else?",maybe,,,gpt-6-luna
+fridriksson11a,whisper,Q08,causal,"Based only on this retelling, does Cinderella have to leave the ball by midnight because the magic will end?",maybe,,,gpt-6-luna
+fridriksson11a,whisper,Q09,literal,"Based only on this retelling, does the prince fall in love with Cinderella?",yes,the prince danced with her and became quite enchanted with her,True,gpt-6-luna
+fridriksson11a,whisper,Q10,literal,"Based only on this retelling, does Cinderella lose a glass slipper as she runs away?",yes,she was rushing to get out of the ball and the her glass flipper fell off,True,gpt-6-luna
+fridriksson11a,whisper,Q11,literal,"Based only on this retelling, does the prince search for the owner of the slipper?",yes,whoever's foot fit into it was who the prince was looking for,True,gpt-6-luna
+fridriksson11a,whisper,Q12,literal,"Based only on this retelling, does the slipper fail to fit the stepsisters?",maybe,,,gpt-6-luna
+fridriksson11a,whisper,Q13,literal,"Based only on this retelling, does the slipper fit Cinderella?",yes,Cinderella's foot fit shoe,True,gpt-6-luna
+fridriksson11a,whisper,Q14,literal,"Based only on this retelling, do Cinderella and the prince get married?",maybe,,,gpt-6-luna
+fridriksson11a,whisper,Q15,temporal,"Based only on this retelling, does Cinderella lose the slipper BEFORE the prince starts searching for her?",yes,her glass flipper fell off. So there was a search,False,gpt-6-luna
+fridriksson11a,whisper,Q16,inferential,"Based only on this retelling, does the retelling make clear that the slipper is how the prince identifies Cinderella?",yes,whoever's foot fit into it was who the prince was looking for,True,gpt-6-luna
+fridriksson11a,whisper,Q17,control_unanswerable,"Based only on this retelling, is Cinderella older than twenty years old?",maybe,,,gpt-6-luna
+fridriksson11a,whisper,Q18,control_unanswerable,"Based only on this retelling, is the kingdom in the story located in France?",maybe,,,gpt-6-luna
+kansas03,human,Q01,literal,"Based only on this retelling, does Cinderella live with a stepmother and/or stepsisters?",maybe,,,gpt-6-luna
+kansas03,human,Q02,literal,"Based only on this retelling, are the stepmother and/or stepsisters mean to Cinderella?",yes,the two evil stepsisters were mean to her,True,gpt-6-luna
+kansas03,human,Q03,literal,"Based only on this retelling, does Cinderella have to do all the housework?",maybe,,,gpt-6-luna
+kansas03,human,Q04,literal,"Based only on this retelling, is a ball announced so that the prince can find a wife?",maybe,,,gpt-6-luna
+kansas03,human,Q05,causal,"Based only on this retelling, is Cinderella told she cannot go to the ball?",maybe,,,gpt-6-luna
+kansas03,human,Q06,literal,"Based only on this retelling, does a fairy godmother appear to Cinderella?",maybe,,,gpt-6-luna
+kansas03,human,Q07,literal,"Based only on this retelling, does the fairy godmother magically turn objects into something else?",maybe,,,gpt-6-luna
+kansas03,human,Q08,causal,"Based only on this retelling, does Cinderella have to leave the ball by midnight because the magic will end?",maybe,,,gpt-6-luna
+kansas03,human,Q09,literal,"Based only on this retelling, does the prince fall in love with Cinderella?",maybe,,,gpt-6-luna
+kansas03,human,Q10,literal,"Based only on this retelling, does Cinderella lose a glass slipper as she runs away?",maybe,,,gpt-6-luna
+kansas03,human,Q11,literal,"Based only on this retelling, does the prince search for the owner of the slipper?",maybe,,,gpt-6-luna
+kansas03,human,Q12,literal,"Based only on this retelling, does the slipper fail to fit the stepsisters?",maybe,,,gpt-6-luna
+kansas03,human,Q13,literal,"Based only on this retelling, does the slipper fit Cinderella?",maybe,,,gpt-6-luna
+kansas03,human,Q14,literal,"Based only on this retelling, do Cinderella and the prince get married?",maybe,,,gpt-6-luna
+kansas03,human,Q15,temporal,"Based only on this retelling, does Cinderella lose the slipper BEFORE the prince starts searching for her?",maybe,,,gpt-6-luna
+kansas03,human,Q16,inferential,"Based only on this retelling, does the retelling make clear that the slipper is how the prince identifies Cinderella?",maybe,,,gpt-6-luna
+kansas03,human,Q17,control_unanswerable,"Based only on this retelling, is Cinderella older than twenty years old?",maybe,,,gpt-6-luna
+kansas03,human,Q18,control_unanswerable,"Based only on this retelling, is the kingdom in the story located in France?",maybe,,,gpt-6-luna
+kansas03,whisper,Q01,literal,"Based only on this retelling, does Cinderella live with a stepmother and/or stepsisters?",maybe,,,gpt-6-luna
+kansas03,whisper,Q02,literal,"Based only on this retelling, are the stepmother and/or stepsisters mean to Cinderella?",yes,the two evil step-sisters,True,gpt-6-luna
+kansas03,whisper,Q03,literal,"Based only on this retelling, does Cinderella have to do all the housework?",maybe,,,gpt-6-luna
+kansas03,whisper,Q04,literal,"Based only on this retelling, is a ball announced so that the prince can find a wife?",maybe,,,gpt-6-luna
+kansas03,whisper,Q05,causal,"Based only on this retelling, is Cinderella told she cannot go to the ball?",maybe,,,gpt-6-luna
+kansas03,whisper,Q06,literal,"Based only on this retelling, does a fairy godmother appear to Cinderella?",maybe,,,gpt-6-luna
+kansas03,whisper,Q07,literal,"Based only on this retelling, does the fairy godmother magically turn objects into something else?",maybe,,,gpt-6-luna
+kansas03,whisper,Q08,causal,"Based only on this retelling, does Cinderella have to leave the ball by midnight because the magic will end?",maybe,,,gpt-6-luna
+kansas03,whisper,Q09,literal,"Based only on this retelling, does the prince fall in love with Cinderella?",maybe,,,gpt-6-luna
+kansas03,whisper,Q10,literal,"Based only on this retelling, does Cinderella lose a glass slipper as she runs away?",maybe,,,gpt-6-luna
+kansas03,whisper,Q11,literal,"Based only on this retelling, does the prince search for the owner of the slipper?",maybe,,,gpt-6-luna
+kansas03,whisper,Q12,literal,"Based only on this retelling, does the slipper fail to fit the stepsisters?",maybe,,,gpt-6-luna
+kansas03,whisper,Q13,literal,"Based only on this retelling, does the slipper fit Cinderella?",maybe,,,gpt-6-luna
+kansas03,whisper,Q14,literal,"Based only on this retelling, do Cinderella and the prince get married?",maybe,,,gpt-6-luna
+kansas03,whisper,Q15,temporal,"Based only on this retelling, does Cinderella lose the slipper BEFORE the prince starts searching for her?",maybe,,,gpt-6-luna
+kansas03,whisper,Q16,inferential,"Based only on this retelling, does the retelling make clear that the slipper is how the prince identifies Cinderella?",maybe,,,gpt-6-luna
+kansas03,whisper,Q17,control_unanswerable,"Based only on this retelling, is Cinderella older than twenty years old?",maybe,,,gpt-6-luna
+kansas03,whisper,Q18,control_unanswerable,"Based only on this retelling, is the kingdom in the story located in France?",maybe,,,gpt-6-luna

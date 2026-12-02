@@ -93,7 +93,7 @@ def main() -> int:
     parser.add_argument("--media", required=True, help="Directory containing matching audio/video recordings.")
     parser.add_argument("--workdir", default="cinderella_pipeline", help="Pipeline output folder.")
     parser.add_argument("--clean-script", default="transcription_script.py")
-    parser.add_argument("--whisper-script", default="whisper_transcribe.py")
+    parser.add_argument("--whisper-script", default="run_whisper.py")
     parser.add_argument("--evaluation-script", default="evaluate_wer.py")
     parser.add_argument("--gpt-script", default="gpt_summaries.py")
     parser.add_argument("--python", default=sys.executable)

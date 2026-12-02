@@ -1,0 +1,11 @@
+file,n_concepts,human_coverage,whisper_coverage,concept_jaccard,same_code_rate,lost_in_whisper,gained_in_whisper
+Baycrest10306a,14,0.857,0.786,0.917,0.714,C03,
+Baycrest10347a,14,0.857,0.857,0.846,0.643,C12,C03
+Baycrest10599a,14,0.786,0.857,0.769,0.5,C04,C03;C06
+Baycrest10631a,14,0.571,0.786,0.727,0.714,,C05;C09;C13
+Baycrest10668a,14,0.571,0.5,0.875,0.786,C09,
+NEURAL-2-122-1,14,0.929,0.857,0.923,0.929,C02,
+adler22a,14,0.714,0.5,0.545,0.571,C01;C05;C09;C11,C12
+elman04a,14,0.857,0.714,0.833,0.786,C03;C12,
+fridriksson11a,14,0.571,0.786,0.727,0.643,,C03;C05;C08
+kansas03,14,0.429,0.429,1.0,0.929,,

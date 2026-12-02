@@ -339,46 +339,418 @@ def cmd_score(a):
 # ----------------------------------------------------------------------------
 
 
+
+
+# ----------------------------------------------------------------------------
+# MSSG, transcript-based comprehension, and summary quality evaluation
+# These are AI-assisted first-pass annotations. Human adjudication is required.
+# ----------------------------------------------------------------------------
+
+MSSG_CONCEPTS = [
+    "Dad remarried a woman with two daughters.",
+    "Cinderella lives with stepmother and/or stepsisters.",
+    "Stepmother and/or stepsisters were mean to Cinderella.",
+    "Cinderella was a servant to the stepmother and stepsisters.",
+    "Cinderella has to do all the housework.",
+    "The king thinks the prince should get married.",
+    "King announces there is going to be a ball in honor of son who needs to find wife.",
+    "They got an invitation to the ball.",
+    "They are excited about the ball.",
+    "Cinderella is told by the stepmother she cannot go to the ball unless/because/until (insert reason).",
+    "The stepsisters tore her dress.",
+    "Stepmother and/or stepsisters went to the ball.",
+    "Cinderella was upset.",
+    "A fairy godmother appeared to Cinderella.",
+    "The fairy godmother makes item(s) turn into item(s).",
+    "The fairy godmother makes Cinderella into a beautiful princess.",
+    "Cinderella went to the ball in the coach.",
+    "She knew she had to be home by midnight because everything will turn back at midnight.",
+    "The prince and Cinderella danced around the room.",
+    "Prince falls in love with Cinderella.",
+    "Cinderella realized it is midnight.",
+    "She ran down the stairs.",
+    "As she is running down the stairs she lost one of the glass slippers.",
+    "Everything turns back to its original form.",
+    "Prince finds Cinderella's shoe.",
+    "She returned home in time.",
+    "The prince searched door to door for Cinderella.",
+    "Prince comes to Cinderella's house.",
+    "The stepsisters try on the glass slipper.",
+    "The slipper didn't fit the stepsisters.",
+    "He put the slipper on Cinderella's foot.",
+    "The slipper fits Cinderella perfectly.",
+    "Cinderella and the prince were married.",
+    "Cinderella and the prince lived happily ever after.",
+]
+
+# Fixed story-grammar assignments published by Greenslade et al. (2020).
+# Five concepts require context-sensitive assignment and are decided in the
+# model's first-pass annotation, then must be checked by a trained human rater.
+PREASSIGNED_SG = {
+    1: ("SETTING", None), 2: ("SETTING", None), 3: ("SETTING", None),
+    4: ("SETTING", None), 5: ("SETTING", None),
+    6: ("IE", 1), 7: ("IE", 1), 8: ("IE", 1),
+    9: ("MS", 1), 11: ("A", 1), 12: ("DC", 1), 13: ("MS", 1),
+    14: ("IE", 2), 15: ("A", 2), 16: ("DC", 2),
+    21: ("IE", 4), 22: ("A", 4), 23: ("DC", 4), 24: ("DC", 4),
+    25: ("DC", 4), 26: ("DC", 4),
+    27: ("IE", 5), 28: ("A", 5), 29: ("A", 5), 30: ("DC", 5),
+    31: ("A", 5), 32: ("DC", 5),
+    33: ("CONCLUSION", None), 34: ("CONCLUSION", None),
+}
+MSSG_CODES = {"AC": 3, "AI": 2, "IC": 2, "II": 1, "AB": 0}
+SG_PROMPT = """You are an assistant preparing a FIRST-PASS, human-reviewable annotation
+for the published Cinderella Main Concept, Sequencing, and Story Grammar (MSSG)
+approach. You are not a clinician and must not infer missing content from your
+knowledge of Cinderella. Use only the supplied transcript.
+
+For EACH of the 34 numbered main concepts, return:
+- code: AC, AI, IC, II, or AB
+  AC=all essential elements conveyed accurately;
+  AI=some essential elements omitted but all produced information accurate;
+  IC=all essential elements represented but at least one inaccurate;
+  II=at least one essential element omitted and at least one produced element inaccurate;
+  AB=no portion of the concept produced.
+  The public short descriptions below are NOT the complete official essential-element checklist.
+  When exact element-level evidence is unavailable, be conservative and mark confidence low.
+- evidence: exact short transcript quotation, or empty if AB
+- line: 1-based line number in the transcript, or null if AB. Use first occurrence.
+- sequence_score: 0,1,2,3. 3 logical order; 2 out of order but speaker explicitly signals
+  a repair/backtrack; 1 out of order without such signal; 0 absent.
+  Apply published sequencing exceptions: 3-5 interchangeable; 6-8 interchangeable;
+  9 may follow 7 or 8; 10/11 interchangeable unless 10 is an attempt, then 10 precedes 11;
+  13 may follow 10, 11, or 12; 15/16 interchangeable; 18 can be placed around 17
+  when it functions as episode-2 consequence, or around 21 when it functions as
+  episode-4 initiating event; 19/20 interchangeable; 24-26 interchangeable.
+  An absent concept receives sequence_score 0. Do not penalize omitted preceding concepts.
+- story_grammar: one of SETTING, IE, A, DC, MS, CONCLUSION, or NONE
+- episode: integer 1-5 or null
+- confidence: HIGH, MEDIUM, or LOW
+- note: brief reason for uncertain or context-sensitive decisions.
+
+Preassigned story grammar:
+SETTING: MC 1-5.
+Episode 1: IE 6-8; MS 9 and 13; A 11; DC 12.
+Episode 2: IE 14; A 15; DC 16.
+Episode 4: IE 21; A 22; DC 23-26.
+Episode 5: IE 27; A 28,29,31; DC 30,32.
+CONCLUSION: MC 33-34.
+Context-sensitive MCs:
+10 = Episode 1 A or DC (condition = A; reason = DC; use context if neither);
+17 = Episode 2 DC if departure/goes to ball; Episode 3 IE if arrival; both if both meanings;
+18 = Episode 2 DC if midnight warning is consequence of transformation; Episode 4 IE if remembered
+     at midnight as the next episode begins;
+19 and 20 = Episode 3 A/DC depending on relative order; if both present, earlier is A and later DC.
+For each concept with a fixed assignment, use the assignment above. For absent concepts use NONE/null.
+
+Return ONLY JSON:
+{"concepts":[{"id":1,"code":"AC","evidence":"...","line":12,
+"sequence_score":3,"story_grammar":"SETTING","episode":null,"story_grammar_secondary":"NONE","episode_secondary":null,
+"confidence":"MEDIUM","note":""}, ...]}
+Include exactly 34 entries in numerical order."""
+
+COMPREHENSION_QUESTIONS = [
+    ("Q01","literal","MC02","Who does Cinderella live with?"),
+    ("Q02","literal","MC03","How does the stepfamily treat Cinderella?"),
+    ("Q03","literal","MC05","What work does Cinderella have to do?"),
+    ("Q04","literal","MC06-MC08","Why is a ball being held, and who is invited?"),
+    ("Q05","literal","MC10-MC13","What happens when Cinderella wants to go to the ball?"),
+    ("Q06","literal","MC14-MC16","Who helps Cinderella, and what transformation happens?"),
+    ("Q07","literal","MC17-MC20","What happens when Cinderella gets to the ball?"),
+    ("Q08","causal","MC18-MC21","Why does Cinderella need to leave the ball?"),
+    ("Q09","literal","MC22-MC26","What happens as Cinderella leaves the ball?"),
+    ("Q10","literal","MC27-MC32","How does the prince find Cinderella?"),
+    ("Q11","literal","MC33-MC34","How does the story end?"),
+    ("Q12","temporal","MSSG","What happens immediately before Cinderella loses the slipper?"),
+    ("Q13","causal","MSSG","Why does the prince search for Cinderella?"),
+    ("Q14","inferential","MSSG","What does the slipper reveal to the prince? Answer only if the transcript supports it."),
+    ("Q15","unanswerable_control","MSSG","What is Cinderella's exact age? If the transcript does not say, state that it cannot be determined."),
+]
+
+QUESTION_ANSWER_GUIDE = {
+    "Q01":"She lives with her stepmother and/or stepsisters.",
+    "Q02":"They are mean/cruel to her.",
+    "Q03":"She has to do the housework/chores.",
+    "Q04":"The king holds a ball because the prince should marry/find a wife; an invitation is sent to the household.",
+    "Q05":"Her stepmother tells her she cannot go (the transcript-specific reason must be retained); the dress may be torn and the family leaves.",
+    "Q06":"A fairy godmother helps her and magically transforms things and Cinderella's appearance/clothing.",
+    "Q07":"She attends the ball, dances with the prince, and he falls in love with her.",
+    "Q08":"She must be home by midnight because the magic will turn back/end.",
+    "Q09":"She realizes it is midnight, runs down the stairs, loses a glass slipper, and the magic may reverse.",
+    "Q10":"The prince searches for the owner of the glass slipper, visits homes, and comes to Cinderella's house.",
+    "Q11":"The slipper fits Cinderella; she and the prince marry and live happily ever after.",
+    "Q12":"She runs down the stairs / realizes it is midnight.",
+    "Q13":"He has the slipper and wants to find the woman it fits.",
+    "Q14":"It identifies Cinderella as the woman he danced with / the slipper's owner, only if this is stated or clearly supported.",
+    "Q15":"The transcript normally does not specify an exact age; the correct answer is that it cannot be determined."
+}
+
+QA_ANSWER_PROMPT = """Answer each question using ONLY the transcript below. Do not use outside
+knowledge of Cinderella. If the transcript does not contain enough information, say
+'Not stated in the transcript.' Keep each answer brief. Return JSON:
+{"answers":[{"question_id":"Q01","answer":"...","evidence":"exact quote or empty","answerable":true}]}
+Include every supplied question ID."""
+
+QA_JUDGE_PROMPT = """Evaluate each answer against the transcript and the reference answer guide.
+Do not reward information that comes from general Cinderella knowledge rather than the transcript.
+Use score 2=correct and sufficiently complete, 1=partly correct or underspecified,
+0=incorrect/unsupported, and NA=the transcript genuinely does not provide an answer.
+For the unanswerable-control question, score 2 only if the answer explicitly says it is
+not stated/cannot be determined. Give a short rationale and identify any unsupported detail.
+Return JSON: {"ratings":[{"question_id":"Q01","score":"2","rationale":"...","unsupported":"..."}, ...]}"""
+
+SUMMARY_EVAL_PROMPT = """Evaluate this generated Cinderella retelling summary against its SOURCE transcript.
+Do not reward canonical story details unless supported by the transcript. Assess:
+1) coverage (0-4): important transcript events retained;
+2) faithfulness (0-4): no distortions or unsupported claims;
+3) hallucination_count: count of distinct unsupported factual claims;
+4) coherence (1-4): clear, logically connected summary;
+5) concision (1-4): appropriately concise without omitting key material.
+Provide evidence quotations from the transcript for key judgments and list unsupported claims.
+Return JSON:
+{"coverage":0,"faithfulness":0,"hallucination_count":0,"coherence":1,"concision":1,
+"unsupported_claims":[],"supported_points":[],"rationale":"..."}
+Scores are model-generated screening judgments, not human gold-standard ratings."""
+
+def _line_text(text):
+    # Preserve transcript line boundaries; assign stable 1-based line numbers.
+    return "\n".join(f"{i}: {line}" for i, line in enumerate(text.splitlines(), 1) if line.strip())
+
+def _csv_append(path, rows, fields):
+    p = Path(path)
+    old = read_csv(p)
+    keys = {(r.get("file"), r.get("source"), r.get("concept_id")) for r in old}
+    for row in rows:
+        k = (row.get("file"), row.get("source"), row.get("concept_id"))
+        if k not in keys:
+            old.append(row)
+            keys.add(k)
+    write_csv(p, old, fields)
+
+def _mssg_prompt():
+    concepts = "\n".join(f"MC{i:02d}: {c}" for i,c in enumerate(MSSG_CONCEPTS,1))
+    return SG_PROMPT + "\n\nThe 34 concept descriptions:\n" + concepts
+
+def _mssg_totals(items):
+    mc = sum(MSSG_CODES.get(x["code"],0) for x in items)
+    seq = sum(int(x.get("sequence_score",0)) for x in items)
+    sg = set()
+    for x in items:
+        if x.get("episode") not in ("", None):
+            if x.get("story_grammar") in ("IE","A","DC"):
+                sg.add((int(x["episode"]), x["story_grammar"]))
+        if x.get("episode_secondary") not in ("", None) and x.get("story_grammar_secondary") in ("IE","A","DC"):
+            sg.add((int(x["episode_secondary"]), x["story_grammar_secondary"]))
+    ep = {n: {c for e,c in sg if e == n} for n in range(1,6)}
+    total_epi = sum(len(v) for v in ep.values())
+    complexity = sum(1 for v in ep.values() if len(v) >= 2)
+    essential = sum(1 for x in items if x["code"] != "AB" and
+                    x.get("story_grammar") not in ("NONE",""))
+    # MC17 may contribute two essential story grammar points if both departure
+    # and arrival were explicitly expressed; the model records this in note.
+    if any(int(str(x["concept_id"]).replace("MC","")) == 17 and "both" in x.get("note","").lower()
+           for x in items):
+        essential += 1
+    return {
+        "mc_composite": mc, "sequencing": seq, "mc_plus_sequencing": mc+seq,
+        "essential_story_grammar_components": essential,
+        "total_episodic_components": total_epi, "episodic_complexity": complexity,
+    }
+
+def cmd_mssg(a):
+    refs = {key_of(p):p for p in Path(a.ref).glob("*.txt")}
+    hyps = {key_of(p):p for p in Path(a.hyp).glob("*.txt")}
+    keys = sorted(set(refs) | set(hyps))
+    if a.limit: keys = keys[:a.limit]
+    if not keys: sys.exit("No transcripts found.")
+    if a.dry_run:
+        p = refs.get(keys[0]) or hyps[keys[0]]
+        print("DRY RUN: first-pass MSSG annotation only; no API call.")
+        print(_mssg_prompt() + "\n\nTRANSCRIPT:\n" + _line_text(p.read_text(encoding="utf-8")))
+        return
+    need_model(a); client=get_client()
+    detail_fields=["file","source","concept_id","concept","code","mc_points","evidence",
+                   "line","sequence_score","story_grammar","episode","story_grammar_secondary","episode_secondary","confidence","note",
+                   "human_code","human_sequence_score","human_story_grammar","human_episode"]
+    total_fields=["file","source","mc_composite","sequencing","mc_plus_sequencing",
+                  "essential_story_grammar_components","total_episodic_components",
+                  "episodic_complexity","annotation_status","model"]
+    old=read_csv(a.out); done={(r["file"],r["source"]) for r in old}
+    totals=read_csv(a.summary_out); tdone={(r["file"],r["source"]) for r in totals}
+    for n,k in enumerate(keys,1):
+        for source, folder in (("human",refs),("whisper",hyps)):
+            if k not in folder or (k,source) in done: continue
+            raw=folder[k].read_text(encoding="utf-8").strip()
+            if not raw: continue
+            print(f"[{n}/{len(keys)}] MSSG {k} ({source})")
+            data=ask_json(client,a.model,_mssg_prompt(),
+                          "TRANSCRIPT WITH LINE NUMBERS:\n"+_line_text(raw),a.temperature)
+            got={int(x.get("id")):x for x in data.get("concepts",[]) if str(x.get("id","")).isdigit()}
+            rows=[]
+            for i,concept in enumerate(MSSG_CONCEPTS,1):
+                x=got.get(i,{})
+                code=str(x.get("code","AB")).upper()
+                if code not in MSSG_CODES: code="AB"
+                try: sq=int(x.get("sequence_score",0))
+                except: sq=0
+                if sq not in (0,1,2,3): sq=0
+                if code=="AB": sq=0
+                sg=str(x.get("story_grammar","NONE")).upper()
+                if sg not in ("SETTING","IE","A","DC","MS","CONCLUSION","NONE"): sg="NONE"
+                ep=x.get("episode")
+                if ep not in (1,2,3,4,5): ep=""
+                rows.append({"file":k,"source":source,"concept_id":f"MC{i:02d}",
+                    "concept":concept,"code":code,"mc_points":MSSG_CODES[code],
+                    "evidence":x.get("evidence",""),"line":x.get("line") or "",
+                    "sequence_score":sq,"story_grammar":sg,"episode":ep,
+                    "story_grammar_secondary":str(x.get("story_grammar_secondary","NONE")).upper(),
+                    "episode_secondary":x.get("episode_secondary") or "",
+                    "confidence":x.get("confidence","LOW"),"note":x.get("note",""),
+                    "human_code":"","human_sequence_score":"","human_story_grammar":"",
+                    "human_episode":""})
+            _csv_append(a.out,rows,detail_fields)
+            summary={"file":k,"source":source,**_mssg_totals(rows),
+                     "annotation_status":"AI_FIRST_PASS_REQUIRES_HUMAN_REVIEW","model":a.model}
+            if (k,source) not in tdone:
+                totals.append(summary); tdone.add((k,source))
+                write_csv(a.summary_out,totals,total_fields)
+    print(f"Saved MSSG concept annotations: {a.out}")
+    print(f"Saved provisional MSSG totals: {a.summary_out}")
+    print("IMPORTANT: These are AI first-pass scores. Adjudicate concept codes, line locations, sequencing and story grammar before research analysis.")
+
+def cmd_questions(a):
+    rows=[{"question_id":q[0],"type":q[1],"rubric_link":q[2],"question":q[3],
+           "reference_answer":QUESTION_ANSWER_GUIDE[q[0]]} for q in COMPREHENSION_QUESTIONS]
+    write_csv(a.out,rows,list(rows[0]))
+    print(f"Saved {len(rows)} fixed questions and reference-answer guide to {a.out}. Review before data collection.")
+
+def cmd_comprehension(a):
+    refs={key_of(p):p for p in Path(a.ref).glob("*.txt")}
+    hyps={key_of(p):p for p in Path(a.hyp).glob("*.txt")}
+    keys=sorted(set(refs)|set(hyps))
+    if a.limit: keys=keys[:a.limit]
+    if a.dry_run:
+        print("DRY RUN: no API calls.")
+        print(QA_ANSWER_PROMPT+"\n\n"+str(COMPREHENSION_QUESTIONS))
+        return
+    need_model(a); client=get_client()
+    qlist=[{"id":q[0],"type":q[1],"question":q[3]} for q in COMPREHENSION_QUESTIONS]
+    answer_rows=read_csv(a.answers_out); done={(r["file"],r["source"]) for r in answer_rows}
+    score_rows=read_csv(a.scores_out); sdone={(r["file"],r["source"]) for r in score_rows}
+    for n,k in enumerate(keys,1):
+        for source,folder in (("human",refs),("whisper",hyps)):
+            if k not in folder or (k,source) in done: continue
+            raw=folder[k].read_text(encoding="utf-8").strip()
+            if not raw: continue
+            print(f"[{n}/{len(keys)}] Comprehension {k} ({source})")
+            answers=ask_json(client,a.model,QA_ANSWER_PROMPT,
+                "QUESTIONS:\n"+json.dumps(qlist)+"\nTRANSCRIPT:\n"+_line_text(raw),a.temperature)
+            amap={x.get("question_id"):x for x in answers.get("answers",[])}
+            judge_input={"questions":qlist,"reference_answers":QUESTION_ANSWER_GUIDE,
+                         "model_answers":answers.get("answers",[]),"transcript":_line_text(raw)}
+            ratings=ask_json(client,a.model,QA_JUDGE_PROMPT,json.dumps(judge_input),a.temperature)
+            rmap={x.get("question_id"):x for x in ratings.get("ratings",[])}
+            for q in COMPREHENSION_QUESTIONS:
+                x=amap.get(q[0],{}); y=rmap.get(q[0],{})
+                answer_rows.append({"file":k,"source":source,"question_id":q[0],
+                    "question":q[3],"answer":x.get("answer",""),"evidence":x.get("evidence",""),
+                    "score":y.get("score",""),"rationale":y.get("rationale",""),
+                    "unsupported":y.get("unsupported",""),"rating_status":"MODEL_JUDGMENT_REQUIRES_HUMAN_REVIEW"})
+            write_csv(a.answers_out,answer_rows,["file","source","question_id","question","answer",
+                "evidence","score","rationale","unsupported","rating_status"])
+            done.add((k,source))
+    print(f"Saved model answers and first-pass ratings to {a.answers_out}")
+    print("Ratings are not gold-standard; human scoring is needed to estimate model accuracy.")
+
+def cmd_evaluate_summaries(a):
+    refs={key_of(p):p for p in Path(a.ref).glob("*.txt")}
+    hyps={key_of(p):p for p in Path(a.hyp).glob("*.txt")}
+    summaries=read_csv(a.summaries)
+    if a.limit: summaries=summaries[:a.limit]
+    if not summaries: sys.exit("No summaries found.")
+    if a.dry_run:
+        s=summaries[0]; p=(hyps if s["source"]=="whisper" else refs).get(s["file"])
+        print("DRY RUN: no API calls.")
+        print(SUMMARY_EVAL_PROMPT+"\n\nSOURCE:\n"+(p.read_text(encoding="utf-8") if p else "[missing]")+
+              "\n\nSUMMARY:\n"+s["summary"])
+        return
+    need_model(a); client=get_client()
+    rows=[] if a.overwrite else read_csv(a.out)
+    done={(r["file"],r["source"]) for r in rows}
+    fields=["file","source","model","coverage","faithfulness","hallucination_count",
+            "coherence","concision","unsupported_claims","supported_points","rationale",
+            "evaluation_status"]
+    for n,s in enumerate(summaries,1):
+        k,source=s["file"],s["source"]
+        if (k,source) in done: continue
+        p=(hyps if source=="whisper" else refs).get(k)
+        if p is None:
+            print(f"Skipping {k} ({source}): source transcript not found.")
+            continue
+        print(f"[{n}/{len(summaries)}] Summary evaluation {k} ({source})")
+        data=ask_json(client,a.model,SUMMARY_EVAL_PROMPT,
+            "SOURCE TRANSCRIPT:\n"+p.read_text(encoding="utf-8").strip()+
+            "\n\nGENERATED SUMMARY:\n"+s["summary"],a.temperature)
+        rows.append({"file":k,"source":source,"model":a.model,
+            "coverage":data.get("coverage",""),"faithfulness":data.get("faithfulness",""),
+            "hallucination_count":data.get("hallucination_count",""),
+            "coherence":data.get("coherence",""),"concision":data.get("concision",""),
+            "unsupported_claims":" | ".join(data.get("unsupported_claims",[])),
+            "supported_points":" | ".join(data.get("supported_points",[])),
+            "rationale":data.get("rationale",""),
+            "evaluation_status":"MODEL_JUDGMENT_REQUIRES_HUMAN_REVIEW"})
+        write_csv(a.out,rows,fields)
+    print(f"Saved summary quality evaluations to {a.out}")
+
+
 def main():
-    ap = argparse.ArgumentParser(description=__doc__,
-                                 formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     def common(p):
-        p.add_argument("--model", default=os.environ.get("OPENAI_MODEL"),
-                       help="model name (or set OPENAI_MODEL)")
-        p.add_argument("--temperature", type=float, default=None,
-                       help="optional; omitted by default because some models reject it")
+        p.add_argument("--model", default=os.environ.get("OPENAI_MODEL"))
+        p.add_argument("--temperature", type=float, default=None)
 
-    s = sub.add_parser("summarize", help="summarize every transcript with GPT")
-    s.add_argument("--ref", default="cleaned", help="folder of human reference .txt files")
-    s.add_argument("--hyp", default="whisper_out", help="folder of Whisper .txt files")
-    s.add_argument("--out", default="summaries.csv")
-    s.add_argument("--limit", type=int, help="only the first N recordings")
-    s.add_argument("--dry-run", action="store_true", help="show the prompt, send nothing")
-    s.add_argument("--overwrite", action="store_true")
-    common(s)
-    s.set_defaults(func=cmd_summarize)
+    s=sub.add_parser("summarize",help="summarize every transcript with GPT")
+    s.add_argument("--ref",default="cleaned"); s.add_argument("--hyp",default="whisper_out")
+    s.add_argument("--out",default="summaries.csv"); s.add_argument("--limit",type=int)
+    s.add_argument("--dry-run",action="store_true"); s.add_argument("--overwrite",action="store_true")
+    common(s); s.set_defaults(func=cmd_summarize)
 
-    r = sub.add_parser("rubric", help="create the concepts/rules checklist")
-    r.add_argument("--out", default="rubric.json")
-    r.add_argument("--generate", action="store_true", help="draft the concepts with GPT")
-    r.add_argument("--overwrite", action="store_true")
-    common(r)
-    r.set_defaults(func=cmd_rubric)
+    r=sub.add_parser("rubric",help="create the legacy 14-concept checklist")
+    r.add_argument("--out",default="rubric.json"); r.add_argument("--generate",action="store_true")
+    r.add_argument("--overwrite",action="store_true"); common(r); r.set_defaults(func=cmd_rubric)
 
-    c = sub.add_parser("score", help="code summaries against the rubric and compare")
-    c.add_argument("--summaries", default="summaries.csv")
-    c.add_argument("--rubric", default="rubric.json")
-    c.add_argument("--out", default="concept_scores.csv")
-    c.add_argument("--compare-out", default="concept_comparison.csv")
-    c.add_argument("--limit", type=int, help="only the first N summaries")
-    c.add_argument("--dry-run", action="store_true")
-    c.add_argument("--overwrite", action="store_true")
-    common(c)
-    c.set_defaults(func=cmd_score)
+    c=sub.add_parser("score",help="code legacy summaries against the 14-concept rubric")
+    c.add_argument("--summaries",default="summaries.csv"); c.add_argument("--rubric",default="rubric.json")
+    c.add_argument("--out",default="concept_scores.csv"); c.add_argument("--compare-out",default="concept_comparison.csv")
+    c.add_argument("--limit",type=int); c.add_argument("--dry-run",action="store_true")
+    c.add_argument("--overwrite",action="store_true"); common(c); c.set_defaults(func=cmd_score)
 
-    a = ap.parse_args()
+    m=sub.add_parser("mssg",help="AI-assisted first-pass MSSG coding of source transcripts")
+    m.add_argument("--ref",default="cleaned"); m.add_argument("--hyp",default="whisper_out")
+    m.add_argument("--out",default="mssg_concepts.csv"); m.add_argument("--summary-out",default="mssg_totals.csv")
+    m.add_argument("--limit",type=int); m.add_argument("--dry-run",action="store_true"); common(m); m.set_defaults(func=cmd_mssg)
+
+    q=sub.add_parser("questions",help="write the fixed transcript-comprehension question bank")
+    q.add_argument("--out",default="comprehension_question_bank.csv"); q.set_defaults(func=cmd_questions)
+
+    qa=sub.add_parser("comprehension",help="answer and first-pass score questions using each transcript")
+    qa.add_argument("--ref",default="cleaned"); qa.add_argument("--hyp",default="whisper_out")
+    qa.add_argument("--answers-out",default="comprehension_results.csv")
+    qa.add_argument("--scores-out",default="comprehension_results.csv")
+    qa.add_argument("--limit",type=int); qa.add_argument("--dry-run",action="store_true")
+    common(qa); qa.set_defaults(func=cmd_comprehension)
+
+    ev=sub.add_parser("evaluate-summaries",help="evaluate summary coverage, faithfulness, hallucinations and quality")
+    ev.add_argument("--ref",default="cleaned"); ev.add_argument("--hyp",default="whisper_out"); ev.add_argument("--summaries",default="summaries.csv")
+    ev.add_argument("--out",default="summary_evaluation.csv"); ev.add_argument("--limit",type=int)
+    ev.add_argument("--dry-run",action="store_true"); ev.add_argument("--overwrite",action="store_true")
+    common(ev); ev.set_defaults(func=cmd_evaluate_summaries)
+
+    a=ap.parse_args()
+    if a.cmd=="comprehension" and a.answers_out==a.scores_out:
+        pass
     a.func(a)
 
 

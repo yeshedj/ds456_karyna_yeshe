@@ -1,0 +1,281 @@
+file,source,concept_id,code,evidence
+Baycrest10306a,human,C01,IN,Cinderella lived with her aunt and three stepsisters
+Baycrest10306a,human,C02,AC,made her do the dirty jobs around the house
+Baycrest10306a,human,C03,AI,go to the ball
+Baycrest10306a,human,C04,AB,
+Baycrest10306a,human,C05,AC,A good fairy gave her a wonderful dress and glass slippers
+Baycrest10306a,human,C06,AI,her coach would turn back into a pumpkin
+Baycrest10306a,human,C07,AC,"went to the ball, where she ... danced with him"
+Baycrest10306a,human,C08,AI,she caught the prince’s interest
+Baycrest10306a,human,C09,AC,Cinderella had to leave at midnight
+Baycrest10306a,human,C10,AC,she lost one of her slippers as she ran away
+Baycrest10306a,human,C11,AC,The prince searched the kingdom for the woman who matched the slipper
+Baycrest10306a,human,C12,AC,her stepsisters’ feet were too big
+Baycrest10306a,human,C13,AC,the slipper fit Cinderella
+Baycrest10306a,human,C14,AC,marry the prince and live happily ever after
+Baycrest10306a,whisper,C01,IN,Cinderella lived with her aunt and three step sisters
+Baycrest10306a,whisper,C02,AC,gave her the dirty jobs around the house
+Baycrest10306a,whisper,C03,AB,
+Baycrest10306a,whisper,C04,IN,When the step sisters went to a ball at the castle ... she went too
+Baycrest10306a,whisper,C05,AC,a good fairy gave Cinderella a dress and glass slippers
+Baycrest10306a,whisper,C06,AI,the coach made from a pumpkin and mice would change back
+Baycrest10306a,whisper,C07,AC,"she went too, where the prince danced with her"
+Baycrest10306a,whisper,C08,AC,the prince ... fell in love with her
+Baycrest10306a,whisper,C09,AC,"Cinderella had to leave at midnight, when the coach made from a pumpkin and mice would change back"
+Baycrest10306a,whisper,C10,AC,she lost one slipper as she ran away
+Baycrest10306a,whisper,C11,AI,The prince searched for the woman who fit the slipper
+Baycrest10306a,whisper,C12,AC,it did not fit the step sisters
+Baycrest10306a,whisper,C13,AC,it fit Cinderella
+Baycrest10306a,whisper,C14,AC,she went off to marry him and live happily ever after
+Baycrest10347a,human,C01,AC,a stepmother and two stepsisters who torment her
+Baycrest10347a,human,C02,AC,she does all the work around the house
+Baycrest10347a,human,C03,AB,
+Baycrest10347a,human,C04,AI,the family goes to a ball
+Baycrest10347a,human,C05,AC,a fairy godmother appears
+Baycrest10347a,human,C06,AI,"turns Cinderella’s rags into wonderful clothes, and makes a coach from a pumpkin"
+Baycrest10347a,human,C07,AI,"At the ball, the prince dances with the women but then sees Cinderella"
+Baycrest10347a,human,C08,AB,
+Baycrest10347a,human,C09,AI,she warns Cinderella to be home by midnight
+Baycrest10347a,human,C10,AI,leaves in a hurry when she realizes it is nearly midnight and leaves a shoe behind
+Baycrest10347a,human,C11,AC,The prince searches from home to home with the shoe
+Baycrest10347a,human,C12,AC,the stepsisters fail to fit it
+Baycrest10347a,human,C13,AC,Cinderella tries it on and it fits perfectly
+Baycrest10347a,human,C14,AI,She ends up happily with the prince
+Baycrest10347a,whisper,C01,AC,Cinderella lives with her stepmother and two stepsisters ... and is treated badly.
+Baycrest10347a,whisper,C02,AI,"does the housework, and is treated badly"
+Baycrest10347a,whisper,C03,AI,the family is invited to a ball
+Baycrest10347a,whisper,C04,AI,Cinderella is left behind
+Baycrest10347a,whisper,C05,AC,her fairy godmother gives her fine clothes and a coach
+Baycrest10347a,whisper,C06,AI,gives her fine clothes and a coach
+Baycrest10347a,whisper,C07,AI,"At the ball, Cinderella has a wonderful time with the prince"
+Baycrest10347a,whisper,C08,AB,
+Baycrest10347a,whisper,C09,AI,warning her to be home by midnight
+Baycrest10347a,whisper,C10,AC,rushes away at midnight and leaves a slipper behind
+Baycrest10347a,whisper,C11,AI,The prince searches for the person who fits the slipper
+Baycrest10347a,whisper,C12,AB,
+Baycrest10347a,whisper,C13,AC,"Cinderella tries it on, it fits"
+Baycrest10347a,whisper,C14,AI,she ends up happily with him
+Baycrest10599a,human,C01,AC,Cinderella lives with her cruel stepmother and two stepsisters
+Baycrest10599a,human,C02,AC,make her do the housework and treat her badly
+Baycrest10599a,human,C03,AB,
+Baycrest10599a,human,C04,AC,"When they go to a ball, Cinderella is left behind"
+Baycrest10599a,human,C05,AC,her fairy godmother helps her attend
+Baycrest10599a,human,C06,AB,
+Baycrest10599a,human,C07,AC,She enjoys dancing with the prince
+Baycrest10599a,human,C08,AC,falling in love
+Baycrest10599a,human,C09,AI,warning her to return by midnight
+Baycrest10599a,human,C10,AC,rushes away as the clock strikes twelve and loses a glass slipper
+Baycrest10599a,human,C11,AC,"The prince searches the kingdom with the slipper, finds Cinderella"
+Baycrest10599a,human,C12,AB,
+Baycrest10599a,human,C13,AI,discovers it fits her
+Baycrest10599a,human,C14,AI,agrees to marry him ... living happily ever after
+Baycrest10599a,whisper,C01,AC,"her stepmother and two stepsisters, who treated her badly"
+Baycrest10599a,whisper,C02,AI,"made her do the cleaning, cooking, and washing"
+Baycrest10599a,whisper,C03,AI,a palace ball
+Baycrest10599a,whisper,C04,IN,her fairy godmother helped her go too
+Baycrest10599a,whisper,C05,AC,her fairy godmother helped her go too
+Baycrest10599a,whisper,C06,AC,turning a pumpkin into a carriage
+Baycrest10599a,whisper,C07,AC,danced with the prince
+Baycrest10599a,whisper,C08,AI,he was delighted
+Baycrest10599a,whisper,C09,AI,Cinderella had to return by midnight
+Baycrest10599a,whisper,C10,AC,hurried away as the clock struck twelve and lost one of her glass slippers
+Baycrest10599a,whisper,C11,AC,The prince searched the kingdom with the slipper
+Baycrest10599a,whisper,C12,AB,
+Baycrest10599a,whisper,C13,AC,when it fit Cinderella
+Baycrest10599a,whisper,C14,AC,"she agreed to marry him, and the story ends with a happily ever after"
+Baycrest10631a,human,C01,AI,"Cinderella lived with a problematic stepmother and two vain, uppity sisters"
+Baycrest10631a,human,C02,AC,she did all the work in the house
+Baycrest10631a,human,C03,AB,
+Baycrest10631a,human,C04,AI,The sisters went to a ball and left her behind
+Baycrest10631a,human,C05,AB,
+Baycrest10631a,human,C06,AI,a dress and a magic pumpkin carriage
+Baycrest10631a,human,C07,AI,At the party she impressed everyone
+Baycrest10631a,human,C08,AB,
+Baycrest10631a,human,C09,IN,ran away at midnight
+Baycrest10631a,human,C10,AC,ran away at midnight and left a glass slipper behind
+Baycrest10631a,human,C11,AC,"The prince searched the kingdom with the slipper, found her"
+Baycrest10631a,human,C12,AB,
+Baycrest10631a,human,C13,AB,
+Baycrest10631a,human,C14,AI,"found her, and married her"
+Baycrest10631a,whisper,C01,AI,a problematic stepmother and two vain sisters
+Baycrest10631a,whisper,C02,AC,made her do all the housework
+Baycrest10631a,whisper,C03,AB,
+Baycrest10631a,whisper,C04,AC,left her behind when they went to a fancy event
+Baycrest10631a,whisper,C05,AI,a fairy godmother was the source of the magic
+Baycrest10631a,whisper,C06,AI,a magic pumpkin carriage
+Baycrest10631a,whisper,C07,AI,went to the castle
+Baycrest10631a,whisper,C08,AB,
+Baycrest10631a,whisper,C09,AI,She fled at midnight
+Baycrest10631a,whisper,C10,AC,"fled at midnight, leaving behind a glass slipper"
+Baycrest10631a,whisper,C11,AC,the prince searched the kingdom by trying it on people’s feet until he found her
+Baycrest10631a,whisper,C12,AB,
+Baycrest10631a,whisper,C13,AC,until he found her
+Baycrest10631a,whisper,C14,AI,married her
+Baycrest10668a,human,C01,AI,her stepmother asked her to do more
+Baycrest10668a,human,C02,AI,made to do many unpleasant jobs around the house
+Baycrest10668a,human,C03,AB,
+Baycrest10668a,human,C04,AB,
+Baycrest10668a,human,C05,AB,
+Baycrest10668a,human,C06,AB,
+Baycrest10668a,human,C07,AI,"go to a ball, where she met a handsome prince"
+Baycrest10668a,human,C08,AB,
+Baycrest10668a,human,C09,AI,She had to return home at midnight
+Baycrest10668a,human,C10,AI,returned home at midnight and lost her shoe at the dance
+Baycrest10668a,human,C11,AI,The prince found the shoe
+Baycrest10668a,human,C12,AB,
+Baycrest10668a,human,C13,AC,it fit Cinderella
+Baycrest10668a,human,C14,AI,they lived happily afterward
+Baycrest10668a,whisper,C01,AI,Cinderella’s stepmother gave her many unpleasant tasks around the house.
+Baycrest10668a,whisper,C02,AI,many unpleasant tasks around the house
+Baycrest10668a,whisper,C03,AB,
+Baycrest10668a,whisper,C04,AB,
+Baycrest10668a,whisper,C05,AB,
+Baycrest10668a,whisper,C06,AB,
+Baycrest10668a,whisper,C07,AC,she danced with a handsome prince
+Baycrest10668a,whisper,C08,AB,
+Baycrest10668a,whisper,C09,IN,returned home at midnight
+Baycrest10668a,whisper,C10,AI,She lost a shoe while dancing
+Baycrest10668a,whisper,C11,AI,the prince found that it fit Cinderella
+Baycrest10668a,whisper,C12,AB,
+Baycrest10668a,whisper,C13,AI,the prince found that it fit Cinderella
+Baycrest10668a,whisper,C14,AI,They lived happily ever after.
+NEURAL-2-122-1,human,C01,AI,"Cinderella, who is not cherished"
+NEURAL-2-122-1,human,C02,AI,cleans the house
+NEURAL-2-122-1,human,C03,AI,receives an invitation to a party
+NEURAL-2-122-1,human,C04,AI,"the two girls go, while Cinderella stays behind"
+NEURAL-2-122-1,human,C05,AC,A fairy godmother gives Cinderella a dress and lets her go
+NEURAL-2-122-1,human,C06,AI,A fairy godmother gives Cinderella a dress
+NEURAL-2-122-1,human,C07,AI,Cinderella ... lets her go
+NEURAL-2-122-1,human,C08,AB,
+NEURAL-2-122-1,human,C09,AI,Cinderella leaves at midnight
+NEURAL-2-122-1,human,C10,AI,Cinderella leaves at midnight and loses a shoe
+NEURAL-2-122-1,human,C11,AI,"The gentleman, who may be a prince, searches for her"
+NEURAL-2-122-1,human,C12,AC,the shoe does not fit the two sisters
+NEURAL-2-122-1,human,C13,AC,but fits Cinderella
+NEURAL-2-122-1,human,C14,AI,"She goes with him, and they live happily ever after"
+NEURAL-2-122-1,whisper,C01,AI,"Cinderella, who is not favored while the other girls are cherished"
+NEURAL-2-122-1,whisper,C02,AB,
+NEURAL-2-122-1,whisper,C03,AI,the girls receive an invitation to a party
+NEURAL-2-122-1,whisper,C04,AI,Cinderella cannot go because she has no pretty dress
+NEURAL-2-122-1,whisper,C05,AC,a godmother gives her one so she can attend
+NEURAL-2-122-1,whisper,C06,AI,The dress disappears at midnight
+NEURAL-2-122-1,whisper,C07,AI,Cinderella ... can attend
+NEURAL-2-122-1,whisper,C08,AB,
+NEURAL-2-122-1,whisper,C09,AI,"The dress disappears at midnight, and Cinderella leaves in a hurry"
+NEURAL-2-122-1,whisper,C10,AI,"Cinderella leaves in a hurry, losing a shoe on the stairs"
+NEURAL-2-122-1,whisper,C11,AI,The gentleman or prince searches for her
+NEURAL-2-122-1,whisper,C12,AC,"the sisters try on the shoe, but it fits Cinderella"
+NEURAL-2-122-1,whisper,C13,AC,it fits Cinderella
+NEURAL-2-122-1,whisper,C14,AI,Cinderella ... goes with him and lives happily ever after
+adler22a,human,C01,AI,three domineering stepsisters
+adler22a,human,C02,AB,
+adler22a,human,C03,AB,
+adler22a,human,C04,AB,
+adler22a,human,C05,AI,"With magic, she gets to a ball"
+adler22a,human,C06,AI,the pumpkin turns back and she loses her slipper
+adler22a,human,C07,AI,she gets to a ball
+adler22a,human,C08,AI,The prince wants to see the girl again
+adler22a,human,C09,AI,around midnight the pumpkin turns back
+adler22a,human,C10,AI,around midnight the pumpkin turns back and she loses her slipper
+adler22a,human,C11,AI,people in town try the slipper to see whom it fits
+adler22a,human,C12,AB,
+adler22a,human,C13,AC,It finally fits Cinderella
+adler22a,human,C14,AI,the speaker is unsure whether she lives happily ever after
+adler22a,whisper,C01,AB,
+adler22a,whisper,C02,AB,
+adler22a,whisper,C03,AB,
+adler22a,whisper,C04,AB,
+adler22a,whisper,C05,AB,
+adler22a,whisper,C06,AI,“magic involving a slipper” and “a pumpkin changes back”
+adler22a,whisper,C07,AI,“lets her go to a ball”
+adler22a,whisper,C08,AI,“The prince wants to see the girl again”
+adler22a,whisper,C09,AB,
+adler22a,whisper,C10,AI,“around midnight” and “the girl loses the slipper”
+adler22a,whisper,C11,AB,
+adler22a,whisper,C12,AI,“people in the town try the slipper until it fits Cinderella”
+adler22a,whisper,C13,AI,“until it fits Cinderella”
+adler22a,whisper,C14,AI,“Cinderella lives happily afterward”
+elman04a,human,C01,AI,treated like a servant by her family
+elman04a,human,C02,AC,treated like a servant by her family
+elman04a,human,C03,AI,not invited to the ball
+elman04a,human,C04,AI,not invited to the ball
+elman04a,human,C05,AC,the fairy godmother helps prepare her
+elman04a,human,C06,AI,changing her dress and providing a carriage
+elman04a,human,C07,AC,"At the ball, she dances with the prince"
+elman04a,human,C08,AB,
+elman04a,human,C09,IN,leaves when the clock strikes twelve
+elman04a,human,C10,AC,losing a slipper as she runs home
+elman04a,human,C11,AI,The prince and his servants visit her house to try the glass slipper
+elman04a,human,C12,AI,her stepsister cannot fit it
+elman04a,human,C13,AC,Cinderella tries it and it fits
+elman04a,human,C14,AI,She and the prince get married
+elman04a,whisper,C01,AI,treated like a servant by her family
+elman04a,whisper,C02,AC,treated like a servant by her family and is made to stay home and work
+elman04a,whisper,C03,AB,
+elman04a,whisper,C04,AI,made to stay home and work instead of going to the ball
+elman04a,whisper,C05,AC,A fairy appears and helps prepare her for the ball
+elman04a,whisper,C06,AI,her clothes turn back into rags
+elman04a,whisper,C07,AC,she dances with the prince
+elman04a,whisper,C08,AB,
+elman04a,whisper,C09,IN,"When the clock strikes twelve, Cinderella runs away"
+elman04a,whisper,C10,AI,Cinderella runs away and leaves her slipper behind
+elman04a,whisper,C11,AI,The prince and his servants bring the slipper to her house
+elman04a,whisper,C12,AB,
+elman04a,whisper,C13,AC,it fits Cinderella
+elman04a,whisper,C14,AI,marries the prince
+fridriksson11a,human,C01,AC,a stepmother who were mean to her
+fridriksson11a,human,C02,AI,They made her work
+fridriksson11a,human,C03,AB,
+fridriksson11a,human,C04,AB,
+fridriksson11a,human,C05,AB,
+fridriksson11a,human,C06,AB,
+fridriksson11a,human,C07,AC,"She went to a ball, danced with the prince"
+fridriksson11a,human,C08,AB,
+fridriksson11a,human,C09,AI,had to rush home before midnight
+fridriksson11a,human,C10,AC,"rush home before midnight, leaving a glass slipper behind"
+fridriksson11a,human,C11,AI,A search was made throughout the land
+fridriksson11a,human,C12,AB,
+fridriksson11a,human,C13,AC,Cinderella’s foot fit the shoe
+fridriksson11a,human,C14,AI,they lived happily ever after
+fridriksson11a,whisper,C01,AC,three mean stepsisters and a mean stepmother
+fridriksson11a,whisper,C02,AC,made her work and live in or near the stables
+fridriksson11a,whisper,C03,AI,She had the opportunity to attend a ball
+fridriksson11a,whisper,C04,AB,
+fridriksson11a,whisper,C05,AI,her fairy godmother told her she had to be home by midnight
+fridriksson11a,whisper,C06,AB,
+fridriksson11a,whisper,C07,AC,the prince danced with her
+fridriksson11a,whisper,C08,AC,became enchanted with her
+fridriksson11a,whisper,C09,AI,she had to be home by midnight
+fridriksson11a,whisper,C10,AI,"As she rushed away, she lost a glass slipper"
+fridriksson11a,whisper,C11,AI,The prince searched for the woman whose foot fit it
+fridriksson11a,whisper,C12,AB,
+fridriksson11a,whisper,C13,AC,Cinderella’s foot fit
+fridriksson11a,whisper,C14,AI,they lived happily ever after
+kansas03,human,C01,AI,her two evil stepsisters were mean to her
+kansas03,human,C02,AI,Cinderella worked in the house
+kansas03,human,C03,AB,
+kansas03,human,C04,AB,
+kansas03,human,C05,AB,
+kansas03,human,C06,AI,a fancy dress... a glass slipper
+kansas03,human,C07,AI,went to a ball... danced with a handsome gentleman
+kansas03,human,C08,AB,
+kansas03,human,C09,AI,She had to leave the house or castle by midnight.
+kansas03,human,C10,AI,by midnight... got a glass slipper
+kansas03,human,C11,AB,
+kansas03,human,C12,AB,
+kansas03,human,C13,AB,
+kansas03,human,C14,AB,
+kansas03,whisper,C01,AI,there were two evil stepsisters
+kansas03,whisper,C02,AI,Cinderella worked in the house
+kansas03,whisper,C03,AB,
+kansas03,whisper,C04,IN,She went to a ball
+kansas03,whisper,C05,AB,
+kansas03,whisper,C06,AI,"in a fancy dress, got a glass slipper"
+kansas03,whisper,C07,AI,She went to a ball ... and danced with a handsome gentleman
+kansas03,whisper,C08,AB,
+kansas03,whisper,C09,AI,She had to leave the castle by midnight
+kansas03,whisper,C10,AI,leave the castle by midnight
+kansas03,whisper,C11,AB,
+kansas03,whisper,C12,AB,
+kansas03,whisper,C13,AB,
+kansas03,whisper,C14,AB,

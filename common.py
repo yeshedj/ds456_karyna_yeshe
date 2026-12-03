@@ -7,7 +7,7 @@ import sys
 import time
 from pathlib import Path
 
-import config
+import Other.config as config
 
 # --------------------------------------------------------------------------
 # Files
@@ -135,6 +135,46 @@ def align(ref, hyp):
             ops.append(("I", "", hyp[j - 1]))
             j -= 1
     return d[n][m], ops[::-1]
+
+
+def lcs_len(a, b):
+    if not a or not b:
+        return 0
+    prev = [0] * (len(b) + 1)
+    for x in a:
+        cur = [0]
+        for j, y in enumerate(b, 1):
+            cur.append(prev[j - 1] + 1 if x == y else max(prev[j], cur[j - 1]))
+        prev = cur
+    return prev[-1]
+
+
+def f1(p, r):
+    return 2 * p * r / (p + r) if (p + r) else 0.0
+
+
+def lcs_scores(ref, hyp):
+    """LCS-based precision / recall / F1 (this is also ROUGE-L)."""
+    l = lcs_len(ref, hyp)
+    p = l / len(hyp) if hyp else 0.0
+    r = l / len(ref) if ref else 0.0
+    return p, r, f1(p, r)
+
+
+def jaccard(a, b):
+    a, b = set(a), set(b)
+    return len(a & b) / len(a | b) if (a | b) else 1.0
+
+
+def cohen_kappa(x, y):
+    """Cohen's kappa for two equal-length label lists."""
+    n = len(x)
+    if n == 0:
+        return float("nan")
+    po = sum(a == b for a, b in zip(x, y)) / n
+    labels = set(x) | set(y)
+    pe = sum((x.count(l) / n) * (y.count(l) / n) for l in labels)
+    return 1.0 if pe == 1 else (po - pe) / (1 - pe)
 
 
 # --------------------------------------------------------------------------

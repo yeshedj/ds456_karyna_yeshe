@@ -4,8 +4,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 
-TRANSCRIPTS_DIR = ROOT / "transcripts"
-AUDIO_DIR = ROOT / "audio"          # input recordings:      <key>.wav / .mp3 / .m4a ...
+TRANSCRIPTS_DIR = ROOT / "transcripts"   # raw AphasiaBank transcripts (.cha / .txt / .pdf)
+AUDIO_DIR = ROOT / "audio"          # FULL-session recordings: <key>.wav / .mp3 / .m4a ...
+AUDIO_CUT_DIR = ROOT / "audio_cinderella"   # trimmed to the Cinderella retelling by trim_audio.py
 REF_DIR = ROOT / "cleaned"          # human transcripts:     <key>_cinderella.txt (participant lines only)
 HYP_DIR = ROOT / "whisper_out"      # Whisper transcripts:   <key>_whisper.txt
 GPT_DIR = ROOT / "gpt"              # all GPT outputs (summaries, rubric codes, Q&A)

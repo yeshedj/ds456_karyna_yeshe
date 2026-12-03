@@ -50,23 +50,28 @@ def base_name(path: Path) -> str:
 
 
 def parse_chat(text: str):
-    """Parse raw CHAT transcript into structured utterance objects."""
+    """Parse raw CHAT transcript into structured utterance objects.
+
+    A line that does not start with *, % or @ is a wrapped continuation of the line above it. In PDFs the
+    %mor and %gra tiers wrap onto extra lines, so a continuation must go to the TIER it continues, not to
+    the speaker's words (otherwise morphology/grammar codes such as "1|2|DET" end up in the transcript).
+    """
     # Split merged lines before headers
     text = re.sub(r"(?<=\S)(?=(?:\*[A-Za-z0-9]{3}:|@G:|@Bg:|@Eg:))", "\n", text)
-    
-    utterances, current_gem, current_utt = [], None, None
-    
+
+    utterances, current_gem, current_utt, current_tier = [], None, None, None
+
     for raw_line in text.splitlines():
         line = raw_line.strip()
         if not line:
             continue
-            
+
         if line.startswith(("@G:", "@Bg:")):
             current_gem = line.split(":", 1)[1].strip()
-            current_utt = None
+            current_utt = current_tier = None
         elif line.startswith("@Eg:"):
             current_gem = None
-            current_utt = None
+            current_utt = current_tier = None
         elif line.startswith("@End"):
             break
         elif line.startswith("*"):
@@ -77,11 +82,18 @@ def parse_chat(text: str):
                 "text": body.strip(),
                 "mor": ""
             }
+            current_tier = None                      # main line
             utterances.append(current_utt)
-        elif line.startswith("%mor:") and current_utt:
-            current_utt["mor"] = line[5:].strip()
-        elif not line.startswith("%") and not line.startswith("@") and current_utt:
-            current_utt["text"] += " " + line
+        elif line.startswith("%"):
+            current_tier = line[1:].split(":", 1)[0].strip().lower()
+            if current_tier == "mor" and current_utt:
+                current_utt["mor"] = line.split(":", 1)[1].strip()
+        elif not line.startswith("@") and current_utt:
+            if current_tier is None:                 # wrapped main line: still the speaker's words
+                current_utt["text"] += " " + line
+            elif current_tier == "mor":              # wrapped %mor tier
+                current_utt["mor"] += " " + line
+            # wrapped %gra / other dependent tiers: not speech, ignored
 
     return utterances
 

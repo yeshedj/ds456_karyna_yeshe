@@ -5,7 +5,7 @@
 
 
 import os
-import run_whisper as run_whisper
+import Other.run_whisper as run_whisper
 from whisper.utils import get_writer
 
 

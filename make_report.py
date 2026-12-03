@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""Stage 6: collect the results into one readable report (evaluation/REPORT.md).
+"""Stage 7: collect the results into one readable report (evaluation/REPORT.md).
 
 Reads whatever exists, so it is safe to run after any subset of stages.  If groups.csv
-(columns: file,group) exists, group means are shown next to the overall mean.
+(columns: file,group) exists, group means are shown next to the overall mean.  Metrics that a file does not
+contain are shown as n/a, so the report works with slightly different versions of the stage outputs.
 """
 import argparse
 import os
 import statistics
 from datetime import date
 
-import config
-from common import load_groups, read_csv
+import Other.config as config
+from Other.common import load_groups, read_csv
 
 
 def mean(rows, col):
@@ -42,6 +43,20 @@ def table(title, note, rows, specs, groups):
     return "\n".join(out) + "\n"
 
 
+def by_type_table(rows):
+    if not rows:
+        return ""
+    names = {"SMI": "Stated main idea", "SD": "Stated detail", "IMI": "Implied main idea", "ID": "Implied detail"}
+    out = ["### Comprehension by question type (pooled over recordings)", "",
+           "| Type | Agreement, Whisper vs human | Yes/no flips | Accuracy vs key, human | Accuracy vs key, Whisper |",
+           "|---|---|---|---|---|"]
+    for r in rows:
+        g = lambda c, p=True: fmt(mean([r], c), p)
+        out.append(f"| {names.get(r['type'], r['type'])} | {g('agreement_whisper_vs_human')} | "
+                   f"{r.get('yes_no_flips', 'n/a')} | {g('accuracy_human_vs_key')} | {g('accuracy_whisper_vs_key')} |")
+    return "\n".join(out) + "\n"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--gpt-dir", default=str(config.GPT_DIR))
@@ -49,41 +64,65 @@ def main():
     a = ap.parse_args()
     groups = load_groups()
     tm = read_csv(f"{a.eval_dir}/transcript_metrics.csv")
-    mc = read_csv(f"{a.gpt_dir}/mssg_comparison.csv")
-    sf = read_csv(f"{a.gpt_dir}/summary_fidelity.csv")
-    cc = read_csv(f"{a.gpt_dir}/comprehension_comparison.csv")
+    cc = read_csv(f"{a.gpt_dir}/concept_coverage.csv")
+    se = read_csv(f"{a.gpt_dir}/summary_evaluation.csv")
+    co = read_csv(f"{a.gpt_dir}/comprehension_comparison.csv")
+    bt = read_csv(f"{a.gpt_dir}/comprehension_by_type.csv")
 
     parts = [f"# Whisper on aphasic Cinderella retellings: results ({date.today()})", "",
              "Pilot results, descriptive only. With samples this small, look at individual recordings (the "
              "per-file CSVs) before drawing conclusions. GPT-derived scores are first-pass annotations and "
              "need human adjudication.", "",
              table("1. Transcript accuracy (Whisper vs human transcript)",
-                   "Lenient WER ignores filler words, repeats, punctuation and hyphen/compound variants; "
-                   "strict WER does not.", tm,
+                   "Lenient WER ignores filler words, repeats, punctuation and hyphen/compound variants; strict "
+                   "WER does not. LCS F1, Jaccard and content-word recall show how much content survives even "
+                   "where WER is high.", tm,
                    [("WER, strict", "wer_strict", True), ("WER, lenient", "wer_lenient", True),
-                    ("Substitutions per recording", "subs", False), ("Deletions per recording", "dels", False),
-                    ("Insertions per recording", "ins", False)], groups),
-             table("2. Concept preservation (main concept rubric)",
-                   "Does the Whisper transcript still contain the story concepts the human transcript contains?", mc,
-                   [("Concept recall (human concepts kept by Whisper)", "concept_recall", True),
-                    ("Main concept composite, human (max 102)", "mc_composite_human", False),
-                    ("Main concept composite, Whisper", "mc_composite_whisper", False),
-                    ("Composite difference (Whisper - human)", "mc_composite_diff", False)], groups)]
-    for src, label in (("summary_human", "3a. Summaries written from the human transcript"),
-                       ("summary_whisper", "3b. Summaries written from the Whisper transcript")):
-        parts.append(table(label, "Concepts the summary kept from its transcript, and concepts it invented "
-                           "(in the summary but not in the transcript).",
-                           [r for r in sf if r["summary_source"] == src],
-                           [("Concept recall", "concept_recall", True),
-                            ("Invented concepts per summary", "invented_concepts", False)], groups))
-    parts.append(table("4. Yes/no/maybe comprehension",
-                       "Does the model answer the same way from the Whisper transcript as from the human one?", cc,
-                       [("Agreement, Whisper vs human answers", "agreement_whisper_vs_human", True),
-                        ("Yes/no flips per recording", "yes_no_flips", False),
-                        ("Accuracy vs key, human transcript", "accuracy_human_vs_key", True),
-                        ("Accuracy vs key, Whisper transcript", "accuracy_whisper_vs_key", True),
-                        ("Control questions answered 'maybe', Whisper", "control_pass_whisper", True)], groups))
-    if not any([tm, mc, sf, cc]):
+                    ("Character error rate", "cer_lenient", True),
+                    ("LCS F1 (order-aware overlap)", "lcs_f1", True), ("LCS recall", "lcs_recall", True),
+                    ("Jaccard, word types", "jaccard_words", True), ("Jaccard, word pairs", "jaccard_bigrams", True),
+                    ("Content-word recall", "content_recall", True), ("Noun recall (needs NLTK)", "noun_recall", True),
+                    ("Verb recall (needs NLTK)", "verb_recall", True),
+                    ("Length ratio (Whisper / human)", "length_ratio", False)], groups),
+             table("2. Concept coverage (main concept analysis)",
+                   "Main concept score = 3 x AC + 2 x AI + 2 x IC + 1 x II (max 102). Concept recall = share of "
+                   "the human transcript's concepts that the Whisper transcript also contains.", cc,
+                   [("Main concept score, human", "mc_score_human", False),
+                    ("Main concept score, Whisper", "mc_score_whisper", False),
+                    ("Score difference (Whisper - human)", "mc_score_diff", False),
+                    ("Percent of maximum, human", "mc_percent_human", True),
+                    ("Percent of maximum, Whisper", "mc_percent_whisper", True),
+                    ("Accurate and complete concepts, human", "n_ac_human", False),
+                    ("Accurate and complete concepts, Whisper", "n_ac_whisper", False),
+                    ("Concept recall (human concepts kept by Whisper)", "concept_recall", True)], groups),
+             table("3. Summary quality",
+                   "Faithfulness = share of the summary's claims the transcript supports. Concept recall = "
+                   "share of the transcript's concepts the summary keeps. Invented = concepts in the summary "
+                   "that the transcript lacks. Stability compares the Whisper-based and human-based summaries.", se,
+                   [("Faithfulness, human-based summary", "faithfulness_human", True),
+                    ("Faithfulness, Whisper-based summary", "faithfulness_whisper", True),
+                    ("Unfaithful claims per summary, human-based", "n_unfaithful_human", False),
+                    ("Unfaithful claims per summary, Whisper-based", "n_unfaithful_whisper", False),
+                    ("Concept recall, human-based", "concept_recall_human", True),
+                    ("Concept recall, Whisper-based", "concept_recall_whisper", True),
+                    ("Invented concepts per summary, human-based", "invented_concepts_human", False),
+                    ("Invented concepts per summary, Whisper-based", "invented_concepts_whisper", False),
+                    ("Ungrounded word rate, human-based", "ungrounded_word_rate_human", True),
+                    ("Ungrounded word rate, Whisper-based", "ungrounded_word_rate_whisper", True),
+                    ("Stability: ROUGE-L, human vs Whisper summary", "rouge_l_f1_human_vs_whisper", True),
+                    ("Stability: concept Jaccard, human vs Whisper summary", "concept_jaccard_human_vs_whisper", True)],
+                   groups),
+             table("4. Yes/no/maybe comprehension",
+                   "Does the model answer the same way from the Whisper transcript as from the human one? "
+                   "'Covered' = only questions whose concepts the speaker actually produced.", co,
+                   [("Agreement, Whisper vs human answers", "agreement_whisper_vs_human", True),
+                    ("Yes/no flips per recording", "yes_no_flips", False),
+                    ("Accuracy vs key, human transcript", "accuracy_human_vs_key", True),
+                    ("Accuracy vs key, Whisper transcript", "accuracy_whisper_vs_key", True),
+                    ("Accuracy vs key (covered questions), human", "accuracy_human_vs_key_covered", True),
+                    ("Accuracy vs key (covered questions), Whisper", "accuracy_whisper_vs_key_covered", True)], groups),
+             by_type_table(bt)]
+    if not any([tm, cc, se, co]):
         parts.append("_No result files found yet. Run pipeline_runner.py first._")
     os.makedirs(a.eval_dir, exist_ok=True)
     path = f"{a.eval_dir}/REPORT.md"

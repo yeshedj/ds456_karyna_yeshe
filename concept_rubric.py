@@ -1,42 +1,42 @@
 #!/usr/bin/env python3
-"""Stage 4: main-concept coding (MSSG rubric) of transcripts and summaries, and the comparisons built on it.
+"""Stage 4: main concept analysis (MSSG rubric) of transcripts and summaries.
 
 GPT codes each text against the 34 Cinderella main concepts (AC / AI / IC / II / AB, Dutta et al. 2025,
-Table 4) and gives a 0-3 sequencing score per concept.  Texts coded ("sources"):
+Table 4).  The main concept composite is (3 x AC) + (2 x AI) + (2 x IC) + (1 x II), maximum 102.
+Texts coded ("sources"):
     human            human reference transcript
     whisper          Whisper transcript
     summary_human    GPT summary written from the human transcript
     summary_whisper  GPT summary written from the Whisper transcript
 Every evidence quote is checked against the source text (evidence_verified).
 
-Human adjudication: fill human_code / human_sequence_score in gpt/mssg_concepts.csv. A filled cell
-overrides GPT in every total and comparison; then run  python concept_rubric.py --report-only
+The transcript results go to concept_coverage.csv (below).  The summary rows are used by summary_eval.py.
+
+Human adjudication: fill human_code in gpt/mssg_concepts.csv.  A filled cell overrides GPT everywhere;
+then run  python concept_rubric.py --report-only
 
 Outputs (gpt/)
-  mssg_concepts.csv      one row per text x concept (audit trail; edit this file to adjudicate)
-  mssg_totals.csv        main concept composite, AC / AB counts, sequencing, per text
-  mssg_comparison.csv    Whisper vs human transcript: does Whisper keep the story concepts?
-  summary_fidelity.csv   summary vs its own transcript: concepts kept, concepts invented
+  mssg_concepts.csv     one row per text x concept (the audit trail; edit this file to adjudicate)
+  concept_coverage.csv  per recording, human vs Whisper transcript: composite scores, concept recall, lost/gained
 """
 import argparse
 import sys
 
-import config
+import Other.config as config
+import prompts
 import rubric_data as rd
-from common import (add_gpt_args, ask_json, get_client, index_dir, normalize, numbered, PRIVACY_NOTE,
+from Other.common import (add_gpt_args, ask_json, get_client, index_dir, normalize, numbered, PRIVACY_NOTE,
                     read_csv, read_text, write_csv)
 
 DETAIL_FIELDS = ["file", "source", "concept_id", "concept", "code", "mc_points", "evidence",
-                 "evidence_verified", "line", "sequence_score", "confidence", "note",
-                 "human_code", "human_sequence_score"]
-TOTAL_FIELDS = ["file", "source", "mc_composite", "mc_percent_of_max", "n_accurate_complete",
-                "n_absent", "sequencing", "n_unverified_evidence", "annotation_status"]
+                 "evidence_verified", "line", "confidence", "note", "human_code"]
 SOURCES = ["human", "whisper", "summary_human", "summary_whisper"]
+MAX_SCORE = 3 * len(rd.MSSG_CONCEPTS)
 
 
 def prompt():
     concepts = "\n".join(f"MC{i:02d}: {c}" for i, c in enumerate(rd.MSSG_CONCEPTS, 1))
-    return rd.MSSG_PROMPT + "\n\nThe 34 main concepts:\n" + concepts
+    return prompts.MSSG_PROMPT + "\n\nThe 34 main concepts:\n" + concepts
 
 
 def prep(text):
@@ -53,6 +53,7 @@ def to_int(v, allowed=None):
 
 
 def verified(evidence, text):
+    """True/False: does this quotation really occur in the text? '' if there is no quotation."""
     if not evidence:
         return ""
     ev = " ".join(normalize(evidence, "strict"))
@@ -66,34 +67,28 @@ def build_rows(file, source, data, text):
         x = got.get(i, {})
         code = str(x.get("code", "AB")).strip().upper()
         code = code if code in rd.MSSG_CODES else "AB"
-        seq = 0 if code == "AB" else (to_int(x.get("sequence_score"), {0, 1, 2, 3}) or 0)
         ev = x.get("evidence", "") or ""
         rows.append({"file": file, "source": source, "concept_id": f"MC{i:02d}", "concept": concept,
                      "code": code, "mc_points": rd.MSSG_CODES[code], "evidence": ev,
                      "evidence_verified": verified(ev, text) if code != "AB" else "",
-                     "line": x.get("line") or "", "sequence_score": seq,
-                     "confidence": x.get("confidence", "LOW"), "note": x.get("note", ""),
-                     "human_code": "", "human_sequence_score": ""})
+                     "line": x.get("line") or "", "confidence": x.get("confidence", "LOW"),
+                     "note": x.get("note", ""), "human_code": ""})
     return rows
 
 
 # ---------------------------------------------------------------------------
-# Totals and comparisons (always computed from the CSV, so adjudication is picked up)
+# Scores (always computed from the CSV, so human adjudication is picked up)
 # ---------------------------------------------------------------------------
 
 
 def eff(r, field):
+    """The human's value if they filled it in, otherwise GPT's."""
     h = r.get("human_" + field, "")
     return h if h not in ("", None) else r.get(field, "")
 
 
-def totals(items):
-    codes = [eff(x, "code") for x in items]
-    mc = sum(rd.MSSG_CODES.get(c, 0) for c in codes)
-    return {"mc_composite": mc, "mc_percent_of_max": round(mc / (3 * len(rd.MSSG_CONCEPTS)), 4),
-            "n_accurate_complete": codes.count("AC"), "n_absent": codes.count("AB"),
-            "sequencing": sum(to_int(eff(x, "sequence_score")) or 0 for x in items),
-            "n_unverified_evidence": sum(x.get("evidence_verified") in (False, "False") for x in items)}
+def composite(items):
+    return sum(rd.MSSG_CODES.get(eff(x, "code"), 0) for x in items)
 
 
 def group_rows(rows):
@@ -107,21 +102,25 @@ def present(items):
     return {x["concept_id"] for x in items if eff(x, "code") != "AB"}
 
 
+def n_code(items, code):
+    return sum(eff(x, "code") == code for x in items)
+
+
 def pct(a, b):
     return round(a / b, 4) if b else ""
 
 
-def compare_transcripts(g):
+def concept_coverage(g):
     out = []
     for f in sorted({k[0] for k in g}):
         h, w = g.get((f, "human")), g.get((f, "whisper"))
         if not (h and w):
             continue
-        hp, wp, th, tw = present(h), present(w), totals(h), totals(w)
+        hp, wp, ch, cw = present(h), present(w), composite(h), composite(w)
         out.append({"file": f,
-                    "mc_composite_human": th["mc_composite"], "mc_composite_whisper": tw["mc_composite"],
-                    "mc_composite_diff": tw["mc_composite"] - th["mc_composite"],
-                    "sequencing_human": th["sequencing"], "sequencing_whisper": tw["sequencing"],
+                    "mc_score_human": ch, "mc_score_whisper": cw, "mc_score_diff": cw - ch,
+                    "mc_percent_human": round(ch / MAX_SCORE, 4), "mc_percent_whisper": round(cw / MAX_SCORE, 4),
+                    "n_ac_human": n_code(h, "AC"), "n_ac_whisper": n_code(w, "AC"),
                     "concepts_present_human": len(hp), "concepts_present_whisper": len(wp),
                     "concept_recall": pct(len(hp & wp), len(hp)),     # human concepts that Whisper kept
                     "lost_in_whisper": ";".join(sorted(hp - wp)),
@@ -129,44 +128,19 @@ def compare_transcripts(g):
     return out
 
 
-def summary_fidelity(g):
-    out = []
-    for f, src in sorted(g):
-        if not src.startswith("summary_"):
-            continue
-        s, t = g[(f, src)], g.get((f, src.replace("summary_", "")))
-        if not t:
-            continue
-        sp, tp = present(s), present(t)
-        out.append({"file": f, "summary_source": src,
-                    "concepts_in_transcript": len(tp), "concepts_in_summary": len(sp),
-                    "concept_recall": pct(len(sp & tp), len(tp)),     # kept from the transcript
-                    "invented_concepts": len(sp - tp),                # in summary, absent from transcript
-                    "invented_ids": ";".join(sorted(sp - tp))})
-    return out
-
-
 def report(gpt_dir):
     rows = read_csv(f"{gpt_dir}/mssg_concepts.csv")
     if not rows:
         return print("No concept annotations yet.")
-    g = group_rows(rows)
-    tot = [{"file": f, "source": s, **totals(items),
-            "annotation_status": "ADJUDICATED" if any(x.get("human_code") for x in items)
-            else "AI_FIRST_PASS_REQUIRES_HUMAN_REVIEW"} for (f, s), items in sorted(g.items())]
-    write_csv(f"{gpt_dir}/mssg_totals.csv", tot, TOTAL_FIELDS)
-    comp, fid = compare_transcripts(g), summary_fidelity(g)
-    if comp:
-        write_csv(f"{gpt_dir}/mssg_comparison.csv", comp)
-        print(f"\n{'file':<22}{'MC human':>9}{'MC whisper':>11}{'recall':>8}")
-        for r in comp:
-            print(f"{r['file']:<22}{r['mc_composite_human']:>9}{r['mc_composite_whisper']:>11}"
-                  f"{(r['concept_recall'] or 0):>8.0%}")
-    if fid:
-        write_csv(f"{gpt_dir}/summary_fidelity.csv", fid)
-    bad = sum(t["n_unverified_evidence"] for t in tot)
-    print(f"\nSaved mssg_totals.csv" + (", mssg_comparison.csv" if comp else "") +
-          (", summary_fidelity.csv" if fid else "") + f" in {gpt_dir}/")
+    cov = concept_coverage(group_rows(rows))
+    if cov:
+        write_csv(f"{gpt_dir}/concept_coverage.csv", cov)
+        print(f"\n{'file':<22}{'MC human':>9}{'MC whisper':>11}{'diff':>6}{'recall':>8}   (max {MAX_SCORE})")
+        for r in cov:
+            print(f"{r['file']:<22}{r['mc_score_human']:>9}{r['mc_score_whisper']:>11}"
+                  f"{r['mc_score_diff']:>6}{(r['concept_recall'] or 0):>8.0%}")
+        print(f"\nSaved concept_coverage.csv in {gpt_dir}/")
+    bad = sum(x.get("evidence_verified") in (False, "False") for x in rows)
     if bad:
         print(f"WARNING: {bad} evidence quotes were not found in their source text; see "
               f"evidence_verified=False rows in mssg_concepts.csv.")
@@ -198,7 +172,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     add_gpt_args(ap)
     ap.add_argument("--sources", nargs="+", choices=SOURCES, default=SOURCES)
-    ap.add_argument("--report-only", action="store_true", help="recompute totals/comparisons, no API calls")
+    ap.add_argument("--report-only", action="store_true", help="recompute scores, no API calls")
     a = ap.parse_args()
     detail_path = f"{a.gpt_dir}/mssg_concepts.csv"
 
@@ -206,17 +180,17 @@ def main():
         return report(a.gpt_dir)
     texts = collect_texts(a, set(a.sources))
     if not texts:
-        sys.exit("No texts found to code (run the transcription / summarize stages first).")
+        sys.exit("No texts found to code (run the cleaning / transcription / summarize stages first).")
     if a.dry_run:
         (f, s), t = next(iter(texts.items()))
         print(f"--- DRY RUN: would code {len(texts)} texts. First ({f}, {s}):\n")
         return print(prompt() + "\n\nTEXT:\n" + prep(t))
 
+    print(PRIVACY_NOTE)
     old = read_csv(detail_path)
-    if a.overwrite and any(r.get("human_code") or r.get("human_sequence_score") for r in old):
+    if a.overwrite and any(r.get("human_code") for r in old):
         sys.exit("Refusing --overwrite: mssg_concepts.csv contains your human adjudication. "
                  "Move or rename the file first if you really want to start over.")
-    print(PRIVACY_NOTE)
     client = get_client()
     rows = [] if a.overwrite else old
     done = {(r["file"], r["source"]) for r in rows}

@@ -7,10 +7,9 @@ Default backend is LOCAL openai-whisper (audio never leaves your machine, which 
 the safer choice for clinical recordings).  `--backend api` uses OpenAI's hosted
 whisper-1 instead.
 
-ASSUMPTION: each audio file is the participant's Cinderella retelling only (no
-examiner speech), matching the participant-only human transcripts in cleaned/.
-If your recordings contain the examiner too, trim them first, otherwise WER will
-be inflated by words that are not in the reference.
+By default it reads audio_cinderella/ (made by trim_audio.py): the participant's Cinderella
+retelling only, matching the participant-only human transcripts in cleaned/. Do NOT point it at
+whole-session recordings: the extra speech inflates WER and makes transcription very slow.
 
     pip install openai-whisper        # local backend (also needs ffmpeg)
     python run_whisper.py --model-size small.en
@@ -19,8 +18,8 @@ import argparse
 import sys
 from pathlib import Path
 
-import config
-from common import read_text  # noqa: F401  (kept for symmetry with other stages)
+import Other.config as config
+from Other.common import read_text  # noqa: F401  (kept for symmetry with other stages)
 
 
 def transcribe_local(model_size):
@@ -40,7 +39,7 @@ def transcribe_local(model_size):
 
 
 def transcribe_api():
-    from common import get_client
+    from Other.common import get_client
     client = get_client()
 
     def run(path):
@@ -53,7 +52,8 @@ def transcribe_api():
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--audio", default=str(config.AUDIO_DIR))
+    ap.add_argument("--audio", default=str(getattr(config, "AUDIO_CUT_DIR", config.ROOT / "audio_cinderella")),
+                    help="folder of trimmed recordings (default: audio_cinderella/)")
     ap.add_argument("--out", default=str(config.HYP_DIR))
     ap.add_argument("--backend", choices=["local", "api"], default="local")
     ap.add_argument("--model-size", default=config.WHISPER_MODEL)
@@ -61,11 +61,12 @@ def main():
     ap.add_argument("--overwrite", action="store_true")
     a = ap.parse_args()
 
-    files = sorted(p for p in Path(a.audio).iterdir() if p.suffix.lower() in config.AUDIO_EXTS)
+    files = sorted(p for p in Path(a.audio).iterdir() if p.suffix.lower() in config.AUDIO_EXTS) if Path(a.audio).is_dir() else []
     if a.limit:
         files = files[:a.limit]
     if not files:
-        sys.exit(f"No audio files found in {a.audio}")
+        sys.exit(f"No audio files found in {a.audio}. Run  python trim_audio.py --check  then  python trim_audio.py  "
+                 f"to cut the recordings down to the Cinderella retelling first.")
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
 

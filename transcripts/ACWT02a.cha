@@ -1,0 +1,1027 @@
+@UTF8
+@PID:	11312/t-00017817-1
+@Begin
+@Languages:	eng
+@Participants:	INV Investigator, PAR Participant
+@ID:	eng|ACWT|INV|||||Investigator|||
+@ID:	eng|ACWT|PAR|53;01.|female|TransMotor||Participant||74.6|
+@Comment:	[ba3 morphotag | engine=stanza-1.11.1 ; lang=eng | 2026-05-07T06:35:47-04:00]
+@Comment:	[ba3 align | fa=wave2vec-fa-mms-2.11.0 ; lang=eng | 2026-04-08T16:16:15-04:00]
+@Media:	ACWT02a, video
+@Date:	10-OCT-2012
+@G:	Speech
+*INV:	alright . 2320_2410
+%wor:	alright 2340_2410 .
+%mor:	intj|alright .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	I'm going to be asking you to do some talking . 4302_6524
+%wor:	I'm 4302_4542 going 4542_4782 to 4782_4883 be 4883_5063 asking 5063_5423 you 5423_5543 to 5543_5644 do 5644_5804 some 5804_6024 talking 6024_6505 .
+%mor:	pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S part|to aux|be-Inf-S verb|ask-Part-Pres-S pron|you-Prs-Acc-S2 part|to verb|do-Inf-S det|some-Def-Ind noun|talking-Acc-Ger .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|MARK 5|6|AUX 6|3|XCOMP 7|6|IOBJ 8|9|MARK 9|6|XCOMP 10|11|DET 11|9|OBJ 12|3|PUNCT
+*PAR:	okay . 6765_7080
+%wor:	okay 6765_7025 .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	tell me how you think your speech is these days . 7875_10525
+%wor:	tell 7875_8107 me 8107_8307 how 8307_8547 you 8547_8727 think 8727_8968 your 8968_9128 speech 9128_9548 is 9548_9789 these 9789_10089 days 10089_10429 .
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 adv|how pron|you-Prs-Nom-S2 verb|think-Fin-Ind-Pres-S2 pron|your-Prs-Gen-S2 noun|speech aux|be-Fin-Ind-Pres-S3 det|this-Def-Dem-Plur noun|day-Plur .
+%gra:	1|0|ROOT 2|1|IOBJ 3|1|OBJ 4|5|NSUBJ 5|3|ADVCL-RELCL 6|7|NMOD-POSS 7|10|NSUBJ 8|5|CCOMP 9|10|DET 10|5|OBL-UNMARKED 11|1|PUNCT
+*PAR:	good &=nods &-um not real good but good . 10990_16357
+%wor:	good 10990_11811 um 11811_13433 not 13433_14234 real 14234_14795 good 14795_15576 but 15576_16016 good 16016_16216 .
+%mor:	adj|good-S1 part|not adv|real adj|good-S1 cconj|but adj|good-S1 .
+%gra:	1|0|ROOT 2|4|ADVMOD 3|4|ADVMOD 4|1|CONJ 5|6|CC 6|4|CONJ 7|1|PUNCT
+*INV:	(o)kay . 23824_23914
+%wor:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	Stroke
+*INV:	do you remember when you had your stroke ? 26306_28018
+%wor:	do 26306_26348 you 26348_26549 remember 26549_26929 when 26929_27090 you 27090_27230 had 27230_27410 your 27410_27591 stroke 27591_27971 ?
+%mor:	aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|remember-Inf-S adv|when pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Past-S2-irr pron|your-Prs-Gen-S2 noun|stroke-Acc ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|6|ADVMOD 5|6|NSUBJ 6|3|ADVCL 7|8|NMOD-POSS 8|6|OBJ 9|3|PUNCT
+*PAR:	&=fingers:three &-uh &=raises:hand three &+th years ago . 28884_32490
+%wor:	uh 28884_30436 three 30436_30877 th 30877_31338 years 31338_31999 ago 31999_32300 .
+%mor:	num|three noun|year-Plur adv|ago .
+%gra:	1|2|NUMMOD 2|3|OBL-UNMARKED 3|0|ROOT 4|3|PUNCT
+*INV:	can you tell me about it ? 35035_36132
+%wor:	can 35045_35205 you 35205_35325 tell 35325_35526 me 35526_35646 about 35646_35927 it 35927_36027 ?
+%mor:	aux|can-Fin-S pron|you-Prs-Nom-S2 verb|tell-Inf-S pron|I-Prs-Acc-S1 adp|about pron|it-Prs-Acc-S3 ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|IOBJ 5|6|CASE 6|3|OBL 7|3|PUNCT
+*PAR:	&-uh I &+w &=sighs (..) &=points:down &+s prɔsɪŋ@u [: x@n] [* n:uk] the +//. 36765_42983
+%wor:	uh 37365_38105 I 38105_38245 w 38245_41587 s 41587_42047 prɔsɪŋ 42047_42868 the 42868_42983 +//.
+%mor:	pron|I-Prs-Nom-S1 neo|x det|the-Def-Art +//.
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*PAR:	I was on my Anders pɜ˞swɪθbrɪ@u [: x@n] [* n:uk] . 44071_49429
+%wor:	I 44071_44369 was 44369_45249 on 45249_45989 my 45989_46750 Anders 46750_47590 pɜ˞swɪθbrɪ 47590_49429 .
+%mor:	pron|I-Prs-Nom-S1 aux|be-Fin-Ind-Past-S1-irr adp|on pron|my-Prs-Gen-S1 propn|Anders neo|x .
+%gra:	1|6|NSUBJ 2|6|COP 3|6|CASE 4|6|NMOD-POSS 5|6|COMPOUND 6|0|ROOT 7|6|PUNCT
+*PAR:	and &-uh (.) it screwed up &=laughs . 50556_56221
+%wor:	and 50616_52596 uh 52596_54637 it 54637_54817 screwed 54817_55718 up 55718_55898 .
+%mor:	cconj|and pron|it-Prs-Nom-S3 verb|screw-Fin-Ind-Past-S3 adp|up .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|COMPOUND-PRT 5|3|PUNCT
+*PAR:	&-um but (.) &-uh I went to tree [: the] [* p:w] [//] the ɑspɪtəl@u [: hospital] [* p:n] . 56724_65302
+%wor:	um 57227_58259 but 58259_61420 uh 61420_61560 I 61560_61980 went 61980_62520 to 62520_62861 tree 62861_63401 the 63401_63921 ɑspɪtəl 63921_65001 .
+%mor:	cconj|but pron|I-Prs-Nom-S1 verb|go-Fin-Ind-Past-S1-irr adp|to det|the-Def-Art noun|hospital .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*PAR:	and &-uh &=ges:head my brain stand [: scanned] [* p:w] . 66210_71803
+%wor:	and 66310_68615 uh 68615_69718 my 69718_70260 brain 70260_70821 stand 70821_71803 .
+%mor:	cconj|and pron|my-Prs-Gen-S1 noun|brain verb|scan-Fin-Ind-Past-S3 .
+%gra:	1|4|CC 2|3|NMOD-POSS 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*PAR:	and &-um &=shrugs I don't know . 73032_75894
+%wor:	and 73046_73508 um 73508_75392 I 75392_75452 don't 75452_75593 know 75593_75793 .
+%mor:	cconj|and pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*PAR:	I was there for about &=fingers:two &+t &-uh &=finger:one one week . 76389_84735
+%wor:	I 76429_76629 was 76629_77470 there 77470_79254 for 79254_80135 about 80135_81558 t 81558_83662 uh 83662_83802 one 83802_84243 week 84243_84683 .
+%mor:	pron|I-Prs-Nom-S1 aux|be-Fin-Ind-Past-S1-irr adv|there adp|for adv|about num|one noun|week .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|7|CASE 5|6|ADVMOD 6|7|NUMMOD 7|3|OBL 8|3|PUNCT
+*PAR:	because I got into &+g the &-uh &=traces:circle cen(t)er . 85836_93402
+%wor:	because 85856_87117 I 87117_87417 got 87417_88138 into 88138_88979 g 88979_89399 the 89399_90940 uh 90940_92902 center 92902_93383 .
+%mor:	sconj|because pron|I-Prs-Nom-S1 verb|get-Fin-Ind-Past-S1-irr adp|into det|the-Def-Art noun|center .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*PAR:	&=shrugs so , I was there +/. 95929_98076
+%wor:	so 95929_96966 , I 96966_97086 was 97086_97767 there 97767_98007 +/.
+%mor:	adv|so cm|cm pron|I-Prs-Nom-S1 aux|be-Fin-Ind-Past-S1-irr adv|there +/.
+%gra:	1|5|DISCOURSE 2|1|PUNCT 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|5|PUNCT
+*INV:	+< a rehab center you mean ? 98076_99138
+%wor:	a rehab 98076_98528 center 98528_98828 you 98828_98948 mean 98948_99128 ?
+%mor:	det|a-Ind-Art noun|rehab noun|center pron|you-Prs-Nom-S2 verb|mean-Fin-Ind-Pres-S2 ?
+%gra:	1|3|DET 2|3|COMPOUND 3|0|ROOT 4|5|NSUBJ 5|3|PARATAXIS 6|3|PUNCT
+*PAR:	yeah . 99451_99624
+%wor:	yeah 99451_99609 .
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	uhhuh . 99799_100089
+%wor:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	&-um can you remember the day you had your stroke ? 102494_107331
+%wor:	um 103995_105357 can 105357_105517 you 105517_105658 remember 105658_106038 the 106038_106158 day 106158_106419 you 106419_106559 had 106559_106759 your 106759_106959 stroke 106959_107331 ?
+%mor:	aux|can-Fin-S pron|you-Prs-Nom-S2 verb|remember-Inf-S det|the-Def-Art noun|day-Acc pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Past-S2-irr pron|your-Prs-Gen-S2 noun|stroke-Acc ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|7|NSUBJ 7|5|ACL-RELCL 8|9|NMOD-POSS 9|7|OBJ 10|3|PUNCT
+*PAR:	&=touches:table &-uh &=traces June fourteenth . 108120_113034
+%wor:	uh 108120_110424 June 110424_111866 fourteenth 111866_113047 .
+%mor:	propn|June noun|fourteenth .
+%gra:	1|0|ROOT 2|1|NUMMOD 3|1|PUNCT
+*INV:	mhm . 113034_113534
+%wor:	mhm 113168_113328 .
+%mor:	intj|mhm .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	(o)kay , tell me about your recovery . 115388_117229
+%wor:	okay 115388_115991 , tell 115991_116171 me 116171_116292 about 116292_116552 your 116552_116752 recovery 116752_117229 .
+%mor:	intj|okay cm|cm verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 adp|about pron|your-Prs-Gen-S2 noun|recovery .
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|IOBJ 5|7|CASE 6|7|NMOD-POSS 7|3|OBL 8|3|PUNCT
+*INV:	what kinds of things have you done to try to get better since your stroke ? 118200_122180
+%wor:	what 118200_118440 kinds 118440_118941 of 118941_119142 things 119142_119542 have 119542_119743 you 119743_119903 done 119903_120144 to 120144_120284 try 120284_120545 to 120545_120645 get 120645_120905 better 120905_121286 since 121286_121567 your 121567_121747 stroke 121747_122168 ?
+%mor:	det|what-Def-Int noun|kind-Plur-Acc adp|of noun|thing-Plur aux|have-Fin-Ind-Pres-P3 pron|you-Prs-Nom-S2 verb|do-Part-Past-S-irr part|to verb|try-Inf-S part|to verb|get-Inf-S adj|good-Cmp-S1 adp|since pron|your-Prs-Gen-S2 noun|stroke ?
+%gra:	1|2|DET 2|7|OBJ 3|4|CASE 4|2|NMOD 5|7|AUX 6|7|NSUBJ 7|0|ROOT 8|9|MARK 9|7|ADVCL 10|11|MARK 11|9|XCOMP 12|11|XCOMP 13|15|CASE 14|15|NMOD-POSS 15|11|OBL 16|7|PUNCT
+*PAR:	&-um (.) okay , &-uh whoo . 122846_127901
+%wor:	um 123511_126718 okay 126718_127339 , uh 127339_127480 whoo 127480_127780 .
+%mor:	intj|okay cm|cm intj|whoo .
+%gra:	1|0|ROOT 2|3|PUNCT 3|1|DISCOURSE 4|1|PUNCT
+*PAR:	(.) &+th &+p &-uh (.) okay . 131489_135949
+%wor:	th 131489_131529 p 131529_132710 uh 132710_135674 okay 135674_135949 .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=raises:hand &=fingers:five five &+w &+l weeks &-um I went to di@u [: the] home . 137414_143939
+%wor:	five 137416_138017 w 138017_138197 l 138197_138678 weeks 138678_140140 um 140140_141241 I 141241_141542 went 141542_142203 to 142203_142904 di 142904_143464 home 143464_143865 .
+%mor:	num|five noun|week-Plur pron|I-Prs-Nom-S1 verb|go-Fin-Ind-Past-S1-irr adp|to det|the-Def-Art noun|home .
+%gra:	1|2|NUMMOD 2|4|OBL-UNMARKED 3|4|NSUBJ 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*PAR:	but I got &=fingers:five five weeks &+w worth o(f) &+c care in the hɑpspɪtəl@u [: hospital] [* p:n] . 146195_155145
+%wor:	but 146235_147035 I 147035_147176 got 147176_147957 five 147957_148597 weeks 148597_150319 w 150319_150419 worth 150419_151260 of 151260_151561 c 151561_151781 care 151781_152722 in 152722_153163 the 153163_153643 hɑpspɪtəl 153643_154925 .
+%mor:	cconj|but pron|I-Prs-Nom-S1 verb|get-Fin-Ind-Past-S1-irr num|five noun|week-Plur noun|worth-Acc adp|of noun|care adp|in det|the-Def-Art noun|hospital .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|5|NUMMOD 5|6|NMOD-UNMARKED 6|3|OBJ 7|8|CASE 8|6|NMOD 9|11|CASE 10|11|DET 11|3|OBL 12|3|PUNCT
+*PAR:	&=scratches:head and &-um bend [: then] [* s:ur] I went home . 156381_159723
+%wor:	and 156386_156907 um 156907_157668 bend 157668_158329 I 158329_158609 went 158609_159310 home 159310_159610 .
+%mor:	cconj|and adv|then pron|I-Prs-Nom-S1 verb|go-Fin-Ind-Past-S1-irr adv|home .
+%gra:	1|4|CC 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+*PAR:	and &-uh &=fingers:four four reeks [: weeks] [* p:w] or &=fingers:five five wreaths [: weeks] [* s:ur] I went to &=points the: (.) &=touches:hand sɪptə˞krʊl@u [: physical] [* n:k] and &=touches:head mɛməl@u [: x@n] [* n:uk] and &=fingers:three one more . 160220_183309
+%wor:	and 160260_163321 uh 163321_166302 four 166302_166942 reeks 166942_167742 or 167742_168103 five 168103_168763 wreaths 168763_169963 I 169963_170323 went 170323_170944 to 170944_172104 the 172104_175185 sɪptə˞krʊl 175185_177866 and 177866_178767 mɛməl 178767_178847 and 178847_182468 one 182468_182808 more 182808_183188 .
+%mor:	cconj|and num|four noun|week-Plur cconj|or num|five noun|week-Plur pron|I-Prs-Nom-S1 verb|go-Fin-Ind-Past-S1-irr adp|to det|the-Def-Art adj|physical-S1 cconj|and neo|x cconj|and num|one adj|more-Cmp-S1 .
+%gra:	1|8|CC 2|3|NUMMOD 3|8|OBL-UNMARKED 4|6|CC 5|6|NUMMOD 6|3|CONJ 7|8|NSUBJ 8|0|ROOT 9|11|CASE 10|11|DET 11|8|OBL 12|13|CC 13|11|DEP 14|16|CC 15|16|NUMMOD 16|11|CONJ 17|8|PUNCT
+*INV:	++ occupational ? 185623_186123
+%wor:	occupational 185683_186123 ?
+%mor:	adj|occupational-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	yeah . 186770_187032
+%wor:	yeah 186770_186951 .
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um (.) ðɛnd@u [: then] [* p:n] I went to the &=ges:left other ɸrɪnɪts@u [: clinics] [* n:k] pour [: for] [* p:w] the &=grasps:hand &=lifts:hand &-uh ris@u [: wrist] [* n:k] ʌtrəbrɪzɔrteɪʃən@u [: rehabilitation] [* n:k] . 188231_206183
+%wor:	um 189609_192671 ðɛnd 192671_193472 I 193472_193652 went 193652_194653 to 194653_196755 the 196755_197816 other 197816_198756 ɸrɪnɪts 198756_200418 pour 200418_201559 the 201559_202559 uh 202559_203020 ris 203020_204181 ʌtrəbrɪzɔrteɪʃən 204181_205862 .
+%mor:	adv|then pron|I-Prs-Nom-S1 verb|go-Fin-Ind-Past-S1-irr adp|to det|the-Def-Art adj|other-S1 noun|clinic-Plur adp|for det|the-Def-Art noun|wrist noun|rehabilitation .
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|7|CASE 5|7|DET 6|7|AMOD 7|3|OBL 8|11|CASE 9|11|DET 10|11|COMPOUND 11|3|OBL 12|3|PUNCT
+*PAR:	and &=fans:mouth force [: voice] [* s:ur-rep] [/] &-uh (.) force [: voice] [* s:ur] &-um xxx &-uh +... 206416_223144
+%wor:	and 206696_209479 force 209479_210640 uh 210640_213043 force 213043_221952 um 221952_223133 xxx 223133_223144 uh +...
+%mor:	cconj|and noun|voice +...
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*PAR:	&=sighs I don't know . 223724_224264
+%wor:	I don't know .
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	voice &-uh +... 224885_226634
+%wor:	voice 225206_226634 uh +...
+%mor:	noun|voice +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	voice ? 226943_227373
+%wor:	voice 226943_227349 ?
+%mor:	noun|voice ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	yes . 227563_227875
+%wor:	yes 227569_227875 .
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	mhm . 228203_228391
+%wor:	mhm 228203_228231 .
+%mor:	intj|mhm .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	(o)kay &-um (.) and [/] and what else ? 229771_232801
+%wor:	okay 229771_231235 um 231235_232097 and 232097_232377 and 232377_232517 what 232517_232677 else 232677_232801 ?
+%mor:	intj|okay cconj|and pron|what-Int-S1 adj|else-S1 ?
+%gra:	1|3|DISCOURSE 2|3|CC 3|0|ROOT 4|3|AMOD 5|3|PUNCT
+*INV:	I'm sorry , I interrupted &*PAR:oh you . 232945_233743
+%wor:	I'm 232945_233078 sorry 233078_233298 , I 233298_233338 interrupted 233338_233739 you 233739_233743 .
+%mor:	pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 adj|sorry-S1 cm|cm pron|I-Prs-Nom-S1 verb|interrupt-Fin-Ind-Past-S1 pron|you-Prs-Acc-S2 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|6|PUNCT 5|6|NSUBJ 6|3|PARATAXIS 7|6|OBJ 8|3|PUNCT
+*INV:	what else have you done ? 233926_234617
+%wor:	what 233939_234100 else 234100_234240 have 234240_234360 you 234360_234440 done 234440_234617 ?
+%mor:	pron|what-Int-S1 adv|else aux|have-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|do-Part-Past-S-irr ?
+%gra:	1|5|OBJ 2|1|ADVMOD 3|5|AUX 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*PAR:	I [//] &+c &-uh then I went to &+f sæntmɑrtəz@u [: Saint_Marta's] [* p:n] (.) to go to force [: voice] [* s:ur] &=ges:mouth and hand &=touches:hand . 235987_245971
+%wor:	I 236067_236207 c 236207_236227 uh 236227_237369 then 237369_238070 I 238070_238290 went 238290_238971 to 238971_239713 f 239713_239773 sæntmɑrtəz 239773_242156 to 242156_242798 go 242798_243559 to 243559_244220 force 244220_244901 and 244901_245482 hand 245482_245971 .
+%mor:	adv|then pron|I-Prs-Nom-S1 verb|go-Fin-Ind-Past-S1-irr adp|to propn|SaintMarta~part|s part|to verb|go-Inf-S adp|to noun|voice cconj|and noun|hand .
+%gra:	1|3|ADVMOD 2|3|NSUBJ 3|0|ROOT 4|5|CASE 5|3|OBL 6|5|CASE 7|8|MARK 8|3|ADVCL 9|10|CASE 10|8|OBL 11|12|CC 12|10|CONJ 13|3|PUNCT
+*PAR:	and &-um (..) ðɛnd@u [: then] [* p:n] I came up here to mɪdəlnəɡ@u [: Midland] [* n:k] . 247037_257700
+%wor:	and 247157_251426 um 251426_251646 ðɛnd 251646_252027 I 252027_252228 came 252228_253090 up 253090_253551 here 253551_254493 to 254493_255455 mɪdəlnəɡ 255455_256898 .
+%mor:	cconj|and adv|then pron|I-Prs-Nom-S1 verb|come-Fin-Ind-Past-S1-irr adp|up adv|here adp|to propn|Midland .
+%gra:	1|4|CC 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|4|COMPOUND-PRT 6|4|ADVMOD 7|8|CASE 8|4|OBL 9|4|PUNCT
+*PAR:	&-um and ðɛnd@u [: then] [* p:n] &=points:table I foe [: go] [* p:w] to əfeɪfzə@u [: aphasia] [* p:n] cen(t)er . 257704_264436
+%wor:	um 258044_259305 and 259305_259485 ðɛnd 259485_260506 I 260506_260827 foe 260827_261568 to 261568_261728 əfeɪfzə 261728_263590 center 263590_264130 .
+%mor:	cconj|and adv|then pron|I-Prs-Nom-S1 verb|go-Fin-Ind-Pres-S1 adp|to noun|aphasia noun|center .
+%gra:	1|4|CC 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|7|CASE 6|7|COMPOUND 7|4|OBL 8|4|PUNCT
+*INV:	(o)kay . 265395_265685
+%wor:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	Important_Event
+*INV:	I'm (g)onna ask you to do a few more things where you needta talk . 266525_269065
+%wor:	I'm 266553_266633 gonna 266633_266793 ask 266793_266953 you 266953_267053 to 267053_267153 do 267153_267314 a 267314_267394 few 267394_267594 more 267594_267814 things 267814_268114 where 268114_268295 you 268295_268395 needta 268395_268695 talk 268695_268995 .
+%mor:	pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S~part|to verb|ask-Inf-S pron|you-Prs-Acc-S2 part|to verb|do-Inf-S det|a-Ind-Art adj|few-S1 adj|more-Cmp-S1 noun|thing-Plur-Acc adv|where pron|you-Prs-Nom-S2 verb|needta-Fin-Ind-Pres-S2 verb|talk-Inf-S .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|IOBJ 7|8|MARK 8|5|XCOMP 9|12|DET 10|12|AMOD 11|12|AMOD 12|8|OBJ 13|15|ADVMOD 14|15|NSUBJ 15|12|ACL-RELCL 16|15|XCOMP 17|3|PUNCT
+*INV:	and say as much as you can about each one because we wanna know <how your> [/] how your language is . 269408_273895
+%wor:	and 269448_269588 say 269588_269788 as 269788_269928 much 269928_270169 as 270169_270289 you 270289_270409 can 270409_270649 about 270649_270950 each 270950_271250 one 271250_271410 because 271410_271651 we 271651_271751 wanna 271751_271991 know 271991_272392 how 272392_272612 your 272612_273033 how 273033_273193 your 273193_273353 language 273353_273774 is 273774_273895 .
+%mor:	cconj|and verb|say-Fin-Imp-S adv|as adj|much-S1 sconj|as pron|you-Prs-Nom-S2 aux|can-Fin-S adp|about det|each-Def-Tot noun|one sconj|because pron|we-Prs-Nom-P1 verb|want-Fin-Ind-Pres-P1~part|to verb|know-Inf-S adv|how pron|your-Prs-Gen-S2 noun|language aux|be-Fin-Ind-Pres-S3 .
+%gra:	1|2|CC 2|0|ROOT 3|4|ADVMOD 4|2|ADVMOD 5|7|MARK 6|7|NSUBJ 7|4|ADVCL 8|10|CASE 9|10|DET 10|7|OBL 11|13|MARK 12|13|NSUBJ 13|2|ADVCL 14|15|MARK 15|13|XCOMP 16|15|OBJ 17|18|NMOD-POSS 18|16|NSUBJ 19|16|COP 20|2|PUNCT
+*PAR:	okay . 274355_274568
+%wor:	okay 274355_274568 .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	(o)kay ? 274915_275205
+%wor:	okay 275115_275205 ?
+%mor:	intj|okay ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	thinking back can you tell me a story about something important that happened to you in your life ? 276097_282967
+%wor:	thinking 276097_276517 back 276517_278280 can 278280_278580 you 278580_278781 tell 278781_279121 me 279121_279381 a 279381_279582 story 279582_280303 about 280303_280623 something 280623_281024 important 281024_281625 that 281625_281825 happened 281825_282225 to 282225_282346 you 282346_282506 in 282506_282606 your 282606_282786 life 282786_282967 ?
+%mor:	verb|think-Part-Pres-S adv|back aux|can-Fin-S pron|you-Prs-Nom-S2 verb|tell-Inf-S pron|I-Prs-Acc-S1 det|a-Ind-Art noun|story-Acc adp|about pron|something-Ind-S1 adj|important-S1 pron|that-Rel verb|happen-Fin-Ind-Past-S3 adp|to pron|you-Prs-Acc-S2 adp|in pron|your-Prs-Gen-S2 noun|life ?
+%gra:	1|5|ADVCL 2|1|ADVMOD 3|5|AUX 4|5|NSUBJ 5|0|ROOT 6|5|IOBJ 7|8|DET 8|5|OBJ 9|10|CASE 10|8|NMOD 11|10|AMOD 12|13|NSUBJ 13|10|ACL-RELCL 14|15|CASE 15|13|OBL 16|18|CASE 17|18|NMOD-POSS 18|13|OBL 19|5|PUNCT
+*INV:	it could be happy sad from any time , from when you were a child or more recently . 283115_287697
+%wor:	it 283135_283175 could 283175_283336 be 283336_283476 happy 283476_284280 sad 284280_284783 from 284783_285024 any 285024_285265 time 285265_285627 , from 285627_285807 when 285807_286008 you 286008_286129 were 286129_286310 a 286310_286410 child 286410_286873 or 286873_286993 more 286993_287214 recently 287214_287656 .
+%mor:	pron|it-Prs-Nom-S3 aux|could-Fin-S aux|be-Inf-S adj|happy-S1 adj|sad-S1 adp|from det|any-Def-Ind noun|time cm|cm adp|from adv|when pron|you-Prs-Nom-S2 aux|be-Fin-Ind-Past-S2-irr det|a-Ind-Art noun|child cconj|or adv|more adv|recently .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|COP 4|0|ROOT 5|4|XCOMP 6|8|CASE 7|8|DET 8|4|OBL 9|15|PUNCT 10|15|MARK 11|15|ADVMOD 12|15|NSUBJ 13|15|COP 14|15|DET 15|4|ADVCL 16|18|CC 17|18|ADVMOD 18|15|CONJ 19|4|PUNCT
+*PAR:	&-um (.) &+th &=points:table &-uh <my tɔbə˞z@u [: daughter] [* n:k-ret] &-uh &=shakes:head no> [//] m:y &+p son board [: was] [* n:k] prawn [: born] [* s:ur] . 291261_302266
+%wor:	um 293684_295547 th 295547_295607 uh 295607_296428 my 296428_296909 tɔbə˞z 296909_297730 uh 297730_298431 no 298431_299733 my 299733_300054 p 300054_300534 son 300534_301335 board 301335_301756 prawn 301756_302266 .
+%mor:	pron|my-Prs-Gen-S1 noun|son aux|be-Fin-Ind-Past-S3-irr verb|bear-Part-Past-S .
+%gra:	1|2|NMOD-POSS 2|4|NSUBJ-PASS 3|4|AUX-PASS 4|0|ROOT 5|4|PUNCT
+*PAR:	and then my daughter &+s was born . 303130_307280
+%wor:	and 303190_303611 then 303611_304513 my 304513_305315 daughter 305315_305956 s 305956_306177 was 306177_306838 born 306838_307159 .
+%mor:	cconj|and adv|then pron|my-Prs-Gen-S1 noun|daughter aux|be-Fin-Ind-Past-S3-irr verb|bear-Part-Past-S .
+%gra:	1|6|CC 2|6|ADVMOD 3|4|NMOD-POSS 4|6|NSUBJ-PASS 5|6|AUX-PASS 6|0|ROOT 7|6|PUNCT
+*PAR:	&-um (.) &=shakes:head golly I can't tell chew [: you] [* p:w] æf@u [: how] [* n:k] happy I was . 307681_318370
+%wor:	um 308441_311704 golly 311704_312985 I 312985_313265 can't 313265_314246 tell 314246_314947 chew 314947_316047 æf 316047_316668 happy 316668_317569 I 317569_317869 was 317869_318329 .
+%mor:	intj|golly pron|I-Prs-Nom-S1 aux|can-Fin-S~part|not verb|tell-Inf-S pron|you-Prs-Acc-S2 adv|how adj|happy-S1 pron|I-Prs-Nom-S1 aux|be-Fin-Ind-Past-S1-irr .
+%gra:	1|5|DISCOURSE 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|5|IOBJ 7|8|ADVMOD 8|5|CCOMP 9|10|NSUBJ 10|8|COP 11|5|PUNCT
+*PAR:	&-um (.) but [//] okay &=raises:finger see &-uh &=traces Robrie [: Robbie] [* p:n-ret] [//] &=points:table (.) Robbie , he was &=finger:one one year olz@u [: old] [* p:n] when tea [: he] [* p:w] hævz@u [: had] [* p:n] is [: his] [* p:w] first ʃivlə˞@u [: seizure] [* n:k-ret] [//] &-uh &=traces:letters sivðə˞@u [: seizure] [* n:k] . 318910_346389
+%wor:	um 319549_322911 but 322911_324672 okay 324672_325953 see 325953_326434 uh 326434_329816 Robrie 329816_332898 Robbie 332898_335040 , he 335040_335500 was 335500_336721 one 336721_337442 year 337442_338062 olz 338062_338983 when 338983_339704 tea 339704_340464 hævz 340464_341545 is 341545_342526 first 342526_343827 ʃivlə˞ 343827_345528 uh 345528_345988 sivðə˞ 345988_346368 .
+%mor:	intj|okay verb|see-Fin-Imp-S propn|Robbie-Acc cm|cm pron|he-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr num|one noun|year adj|old-S1 adv|when pron|he-Prs-Nom-S3 verb|have-Fin-Ind-Past-S3-irr pron|his-Prs-Gen-S3 adj|first-S1 noun|seizure-Acc .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|OBJ 4|9|PUNCT 5|9|NSUBJ 6|9|COP 7|8|NUMMOD 8|9|OBL-UNMARKED 9|2|PARATAXIS 10|12|ADVMOD 11|12|NSUBJ 12|9|ADVCL 13|15|NMOD-POSS 14|15|AMOD 15|12|OBJ 16|2|PUNCT
+*PAR:	and &=sighs ɛbrɪ@u [: every] [* p:n] time after that he was more and more &=hand:wheels &-uh &-uh plɪksɛpə˞bəl@u [: susceptible] [* n:k] &=taps:table to the sidə˞@u [: seizure] [* n:k] . 349535_366294
+%wor:	and 349595_350636 ɛbrɪ 350636_351276 time 351276_352097 after 352097_352958 that 352958_354120 he 354120_354520 was 354520_355461 more 355461_356162 and 356162_356623 more 356623_359266 uh 359266_361949 uh 361949_362049 plɪksɛpə˞bəl 362049_364532 to 364532_365192 the 365192_365793 sidə˞ 365793_366294 .
+%mor:	cconj|and det|every-Def-Tot noun|time adp|after sconj|that pron|he-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr adv|more cconj|and adv|more adj|susceptible-S1 adp|to det|the-Def-Art noun|seizure .
+%gra:	1|11|CC 2|3|DET 3|11|OBL-UNMARKED 4|5|CASE 5|11|OBL 6|11|NSUBJ 7|11|COP 8|11|ADVMOD 9|10|CC 10|8|CONJ 11|0|ROOT 12|14|CASE 13|14|DET 14|11|OBL 15|11|PUNCT
+*PAR:	and golly &=fingers:four okay four jeers [: years] [* p:w] hold [: old] [* p:w] he xxx . 367587_374247
+%wor:	and 367627_368469 golly 368469_370654 okay 370654_371717 four 371717_372298 jeers 372298_372819 hold 372819_373762 he 373762_374247 xxx .
+%mor:	cconj|and intj|golly intj|okay num|four noun|year-Plur adj|old-S1 pron|he-Prs-Nom-S3 .
+%gra:	1|6|CC 2|6|DISCOURSE 3|6|DISCOURSE 4|5|NUMMOD 5|6|OBL-UNMARKED 6|0|ROOT 7|6|NSUBJ 8|6|PUNCT
+*PAR:	&=shrugs but (.) &=points:head he w(a)s so &+m mark [: smart] [* s:ur-ret] [//] &-uh smɑrk@u [: smart] [* p:n] . 379786_387519
+%wor:	but 379886_383093 he 383093_383433 was 383433_384035 so 384035_384255 m 384255_385217 mark 385217_386039 uh 386039_386359 smɑrk 386359_387519 .
+%mor:	cconj|but pron|he-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr adv|so adj|smart-S1 .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|COP 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*PAR:	&=groans <he's go to> [//] (.) &-uh in the hɑɪs:ul@u [: high_school] [* p:n] he goes to +... 389972_398235
+%wor:	he's 390012_390353 go 390353_390593 to 390593_390914 uh 390914_391195 in 391195_391235 the 391235_391315 hɑɪsul 391315_397673 he 397673_397753 goes 397753_397974 to 397974_398074 +...
+%mor:	adp|in det|the-Def-Art noun|highschool pron|he-Prs-Nom-S3 verb|go-Fin-Ind-Pres-S3 adp|to +...
+%gra:	1|3|CASE 2|3|DET 3|5|OBL 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT 7|5|PUNCT
+*PAR:	&=strikes:table I don('t) know . 407360_408059
+%wor:	I 407420_407440 don't 407440_407560 know 407560_407920 .
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	&-um (.) &=traces ðeɪdə@u [: x@n] [* n:uk] [//] &-uh &=points aɪstəgi@u [: IT] [* n:k-ret] [//] aɪsti@u [: IT] [* p:w] . 408131_418666
+%wor:	um 408341_408882 ðeɪdə 408882_415771 uh 415771_416251 aɪstəgi 416251_417052 aɪsti 417052_418666 .
+%mor:	pron|it-Prs-Nom-S3 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	and he &+t &+s &=points:head n:o [: so] [* p:w] &-uh mark [: smart] [* s:ur-ret] [//] &-uh smɑrk@u [: smart] [* p:n] . 420407_426901
+%wor:	and 420467_421488 he 421488_421769 t 421769_422410 s 422410_423031 no 423031_423712 uh 423712_424534 mark 424534_425435 uh 425435_425776 smɑrk 425776_426901 .
+%mor:	cconj|and pron|he-Prs-Nom-S3 adv|so adj|smart-S1 .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	now heɾəlɪ@u [: Haley] [* n:k] , she's snɑrt@u [: smart] [* p:n] too . 431298_436005
+%wor:	now 431338_431798 heɾəlɪ 431798_433962 , she's 433962_434462 snɑrt 434462_435504 too 435504_435825 .
+%mor:	adv|now propn|Haley cm|cm pron|she-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adj|smart-S1 adv|too .
+%gra:	1|6|ADVMOD 2|6|VOCATIVE 3|2|PUNCT 4|6|NSUBJ 5|6|COP 6|0|ROOT 7|6|ADVMOD 8|6|PUNCT
+*PAR:	tsʌs@u [: just] [* p:n] like &=raises:hand me &=laughs . 437000_439010
+%wor:	tsʌs 437127_437808 like 437808_438509 me 438509_438629 .
+%mor:	adv|just adp|like pron|I-Prs-Acc-S1 .
+%gra:	1|3|ADVMOD 2|3|CASE 3|0|ROOT 4|3|PUNCT
+*PAR:	but (.) tʃi [: she] [* p:n] &=taps:table is in xxx &+sc steɪtʃɪn@u [: Station] [* p:n] right n:ow . 442803_451293
+%wor:	but 442823_445246 tʃi 445246_445887 is 445887_446608 in 446608_447310 xxx 447310_448031 sc 448031_448892 steɪtʃɪn 448892_450254 right 450254_450915 now 450915_451156 .
+%mor:	cconj|but pron|she-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 adp|in propn|Station adv|right adv|now .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|COP 4|5|CASE 5|0|ROOT 6|7|ADVMOD 7|5|ADVMOD 8|5|PUNCT
+*PAR:	&-uh a@l and m@l &=traces:letters . 451582_452887
+%wor:	uh 451582_451937 a 451937_453019 and 453019_454421 m 454421_454441 .
+%mor:	n:let|a cconj|and n:let|m .
+%gra:	1|0|ROOT 2|3|CC 3|1|DEP 4|1|PUNCT
+*INV:	a@l n@l m@l ? 452887_454047
+%wor:	a n m ?
+%mor:	n:let|a n:let|n n:let|m ?
+%gra:	1|0|ROOT 2|3|DEP 3|1|DEP 4|1|PUNCT
+*PAR:	yeah &=nods . 457208_457347
+%wor:	yeah 457225_457425 .
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	(o)kay . 457347_457847
+%wor:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	Window
+*INV:	okay , I am going to show you some pictures . 462085_465127
+%wor:	okay 462472_462632 , I 462632_462652 am 462652_462793 going 462793_463213 to 463213_464014 show 464014_464214 you 464214_464374 some 464374_464635 pictures 464635_465127 .
+%mor:	intj|okay cm|cm pron|I-Prs-Nom-S1 aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S part|to verb|show-Inf-S pron|you-Prs-Acc-S2 det|some-Def-Ind noun|picture-Plur-Acc .
+%gra:	1|5|DISCOURSE 2|1|PUNCT 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|7|MARK 7|5|XCOMP 8|7|IOBJ 9|10|DET 10|7|OBJ 11|5|PUNCT
+*PAR:	okay . [+ exc] 466028_466427
+%wor:	okay 466028_466337 .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	and (.) these pictures tell a story . 467969_472412
+%wor:	and 468049_470230 these 470230_470511 pictures 470511_471211 tell 471211_471772 a 471772_471912 story 471912_472332 .
+%mor:	cconj|and det|this-Def-Dem-Plur noun|picture-Plur verb|tell-Fin-Ind-Pres-P3 det|a-Ind-Art noun|story-Acc .
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|DET 6|4|OBJ 7|4|PUNCT
+*INV:	take a look at all of (th)em and when you're ready tell me a story about what you see with a beginning , a middle , and an end . 473779_479879
+%wor:	take 473779_473994 a 473994_474074 look 474074_474274 at 474274_474474 all 474474_474654 of 474654_474754 them 474754_474934 and 474934_475054 when 475054_475215 you're 475215_475515 ready 475515_475955 tell 475955_476235 me 476235_476376 a 476376_476496 story 476496_476876 about 476876_477136 what 477136_477316 you 477316_477456 see 477456_477617 with 477617_477797 a 477797_477877 beginning 477877_478778 , a 478778_478878 middle 478878_479258 , and 479258_479398 an 479398_479598 end 479598_479798 .
+%mor:	verb|take-Fin-Imp-S det|a-Ind-Art noun|look-Acc adp|at det|all-Def-Tot adp|of pron|they-Prs-Acc-P3 cconj|and adv|when pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 adj|ready-S1 verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 det|a-Ind-Art noun|story-Acc adp|about pron|what-Rel-S1 pron|you-Prs-Nom-S2 verb|see-Fin-Ind-Pres-S2 adp|with det|a-Ind-Art noun|beginning-Ger cm|cm det|a-Ind-Art noun|middle cm|cm cconj|and det|a-Ind-Art noun|end .
+%gra:	1|0|ROOT 2|3|DET 3|1|OBJ 4|5|CASE 5|1|OBL 6|7|CASE 7|5|NMOD 8|13|CC 9|12|ADVMOD 10|12|NSUBJ 11|12|COP 12|13|ADVCL 13|1|CONJ 14|13|IOBJ 15|16|DET 16|13|OBJ 17|18|CASE 18|16|NMOD 19|20|NSUBJ 20|18|ACL-RELCL 21|23|CASE 22|23|DET 23|20|OBL 24|26|PUNCT 25|26|DET 26|23|CONJ 27|30|PUNCT 28|30|CC 29|30|DET 30|23|CONJ 31|1|PUNCT
+*INV:	and you can follow along with the pictures &=taps:comic as you tell the story . 480308_483278
+%wor:	and 480328_480428 you 480428_480528 can 480528_480768 follow 480768_481148 along 481148_481469 with 481469_481609 the 481609_481729 pictures 481729_482230 as 482230_482370 you 482370_482510 tell 482510_482730 the 482730_482871 story 482871_483211 .
+%mor:	cconj|and pron|you-Prs-Nom-S2 aux|can-Fin-S verb|follow-Inf-S adv|along adp|with det|the-Def-Art noun|picture-Plur sconj|as pron|you-Prs-Nom-S2 verb|tell-Fin-Ind-Pres-S2 det|the-Def-Art noun|story-Acc .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|ADVMOD 6|8|CASE 7|8|DET 8|4|OBL 9|11|MARK 10|11|NSUBJ 11|4|ADVCL 12|13|DET 13|11|OBJ 14|4|PUNCT
+*PAR:	&=points:picture he's [//] &+kif &+kif &=sighs he &+f kɪptɪn@u [: kicking] [* p:n] a &+b gall [: ball] [* p:w] . 484713_494575
+%wor:	he's 485273_490439 kif 490439_490500 kif 490500_490740 he 490740_491080 f 491080_492362 kɪptɪn 492362_493403 a 493403_493583 b 493583_493823 gall 493823_494204 .
+%mor:	pron|he-Prs-Nom-S3 verb|kick-Part-Pres-S det|a-Ind-Art noun|ball-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*PAR:	&=points:picture and its [: it] [* s:r:gc:pro] dove in the wɪndə˞@u [: window] [* p:n] . 494835_498965
+%wor:	and 494895_495656 its 495656_496376 dove 496376_497258 in 497258_497498 the 497498_497858 wɪndə˞ 497858_498965 .
+%mor:	cconj|and pron|it-Prs-Nom-S3 verb|dove-Fin-Ind-Past-S3 adp|in det|the-Def-Art noun|window .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*PAR:	&=points:picture and (..) &+h &-uh hits the lænt@u [: lamp] [* n:k] . 499488_506531
+%wor:	and 499488_504226 h 504226_504267 uh 504267_504927 hits 504927_505628 the 505628_506029 lænt 506029_506531 .
+%mor:	cconj|and verb|hit-Fin-Ind-Pres-S3 det|the-Def-Art noun|lamp-Acc .
+%gra:	1|2|CC 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*PAR:	an(d) (.) father said +"/. 508252_512164
+%wor:	and 508312_510874 father 510874_511816 said 511816_512156 +"/.
+%mor:	cconj|and noun|father verb|say-Fin-Ind-Past-S3-irr +"/.
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*PAR:	+" what's bowin(g) [: going] [* p:w] on ? 512873_514683
+%wor:	what's 512873_513497 bowing 513497_514318 on 514318_514559 ?
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S adp|on ?
+%gra:	1|3|OBJ 2|3|AUX 3|0|ROOT 4|3|COMPOUND-PRT 5|3|PUNCT
+*PAR:	&=shrugs .
+%wor:	.
+*INV:	(o)kay . 514692_515192
+%wor:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	okay [=! muttering] . [+ exc] 515652_516152
+%wor:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	Umbrella
+*INV:	here's another group of pictures that tell a story . 518977_521357
+%wor:	here's 518977_519344 another 519344_519905 group 519905_520145 of 520145_520265 pictures 520265_520666 that 520666_520846 tell 520846_521066 a 521066_521166 story 521166_521357 .
+%mor:	adv|here~aux|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|group adp|of noun|picture-Plur pron|that-Rel verb|tell-Fin-Ind-Pres-P3 det|a-Ind-Art noun|story-Acc .
+%gra:	1|0|ROOT 2|1|COP 3|4|DET 4|1|NSUBJ 5|6|CASE 6|4|NMOD 7|8|NSUBJ 8|6|ACL-RELCL 9|10|DET 10|8|OBJ 11|1|PUNCT
+*INV:	take a look at these and when you're ready tell me the story you see with a beginning , a middle , and an end . 521578_526401
+%wor:	take 521618_521838 a 521838_521918 look 521918_522158 at 522158_522378 these 522378_523138 and 523138_523238 when 523238_523398 you're 523398_523538 ready 523538_523799 tell 523799_524019 me 524019_524119 the 524119_524279 story 524279_524559 you 524559_524699 see 524699_524859 with 524859_525019 a 525019_525099 beginning 525099_525599 , a 525599_525699 middle 525699_526020 , and 526020_526120 an 526120_526300 end 526300_526401 .
+%mor:	verb|take-Fin-Imp-S det|a-Ind-Art noun|look-Acc adp|at pron|this-Dem-P1 cconj|and adv|when pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 adj|ready-S1 verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 det|the-Def-Art noun|story-Acc pron|you-Prs-Nom-S2 verb|see-Fin-Ind-Pres-S2 adp|with det|a-Ind-Art noun|beginning-Ger cm|cm det|a-Ind-Art noun|middle cm|cm cconj|and det|a-Ind-Art noun|end .
+%gra:	1|0|ROOT 2|3|DET 3|1|OBJ 4|5|CASE 5|1|OBL 6|11|CC 7|10|ADVMOD 8|10|NSUBJ 9|10|COP 10|11|ADVCL 11|1|CONJ 12|11|IOBJ 13|14|DET 14|11|OBJ 15|16|NSUBJ 16|14|ACL-RELCL 17|19|CASE 18|19|DET 19|16|OBL 20|22|PUNCT 21|22|DET 22|19|CONJ 23|26|PUNCT 24|26|CC 25|26|DET 26|19|CONJ 27|1|PUNCT
+*INV:	and again you can follow along . 526560_527953
+%wor:	and 526560_526640 again 526640_526980 you 526980_527080 can 527080_527280 follow 527280_527580 along 527580_527900 .
+%mor:	cconj|and adv|again pron|you-Prs-Nom-S2 aux|can-Fin-S verb|follow-Inf-S adv|along .
+%gra:	1|5|CC 2|5|ADVMOD 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|5|ADVMOD 7|5|PUNCT
+*PAR:	okay . [+ exc] 528701_529149
+%wor:	okay 528701_529041 .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=points:picture he said +"/. 534544_536485
+%wor:	he 534544_536104 said 536104_536444 +"/.
+%mor:	pron|he-Prs-Nom-S3 verb|say-Fin-Ind-Past-S3-irr +"/.
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	+" &=points:picture &=shakes:head I don't want any . 537351_539512
+%wor:	I 537431_537531 don't 537531_538151 want 538151_539011 any 539011_539332 .
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|want-Inf-S det|any-Def-Ind .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*PAR:	+" &=points:picture okay but +... 541919_543659
+%wor:	okay 541919_543254 but 543254_543474 +...
+%mor:	intj|okay cconj|but +...
+%gra:	1|0|ROOT 2|1|CC 3|1|PUNCT
+*PAR:	+" &=points:picture &=waves bye ! 545755_546255
+%wor:	bye 545755_546255 !
+%mor:	intj|bye !
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=points:picture and +"/. 547837_548336
+%wor:	and 548156_548336 +"/.
+%mor:	cconj|and +"/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" &=points:picture oh it's raining ! 549163_550958
+%wor:	oh 549163_549877 it's 549877_550457 raining 550457_550937 !
+%mor:	intj|oh pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|rain-Part-Pres-S !
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|PUNCT
+*PAR:	+" &=points:picture and it's pɔrdɪŋ@u [: pouring] [* p:n] ! 552159_554343
+%wor:	and 552199_552720 it's 552720_553221 pɔrdɪŋ 553221_554343 !
+%mor:	cconj|and pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|pour-Part-Pres-S !
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|PUNCT
+*PAR:	&=points:picture and he gets all ðʌtsɛt@u [: upset] [* n:k] &=chuckles . 555691_560455
+%wor:	and 555691_557669 he 557669_558250 gets 558250_559352 all 559352_559974 ðʌtsɛt 559974_560214 .
+%mor:	cconj|and pron|he-Prs-Nom-S3 aux|get-Fin-Ind-Pres-S3 det|all-Def-Tot adj|upset-S1 .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|COP 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*PAR:	&=sighs now &=taps:picture it's take is [: his] [* p:w] rainbow [: umbrella] [* s:r-ret] [//] &-uh &=raises:fist umbrella . 566722_571483
+%wor:	now 566782_567683 it's 567683_568064 take 568064_568945 is 568945_569806 rainbow 569806_571128 uh 571128_571483 umbrella .
+%mor:	adv|now pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|take-Inf-S pron|his-Prs-Gen-S3 noun|umbrella-Acc .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|NMOD-POSS 6|4|OBJ 7|4|PUNCT
+*INV:	(o)kay . 574082_574582
+%wor:	okay 574414_574494 .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	whoo ! [+ exc] 577042_577542
+%wor:	whoo !
+%mor:	intj|whoo !
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	whoo . 577902_578402
+%wor:	whoo .
+%mor:	intj|whoo .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	Cat
+*INV:	(o)kay here's another picture . 579701_580701
+%wor:	okay 579701_579902 here's 579902_580102 another 580102_580443 picture 580443_580701 .
+%mor:	intj|okay adv|here~aux|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|picture .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|COP 4|5|DET 5|2|NSUBJ 6|2|PUNCT
+*INV:	take a look at everything that's happening . 580787_582669
+%wor:	take 580807_581007 a 581007_581067 look 581067_581227 at 581227_581407 everything 581407_581928 that's 581928_582148 happening 582148_582669 .
+%mor:	verb|take-Fin-Imp-S det|a-Ind-Art noun|look-Acc adp|at pron|everything-Tot-S1 pron|that-Rel~aux|be-Fin-Ind-Pres-S3 verb|happen-Part-Pres-S .
+%gra:	1|0|ROOT 2|3|DET 3|1|OBJ 4|5|CASE 5|3|NMOD 6|8|NSUBJ 7|8|AUX 8|5|ACL-RELCL 9|1|PUNCT
+*INV:	and tell me a story about what you see going on there with a beginning , a middle , and an end . 583130_588813
+%wor:	and 583130_583310 tell 583310_583630 me 583630_583991 a 583991_584171 story 584171_584892 about 584892_585212 what 585212_585392 you 585392_585573 see 585573_585753 going 585753_586093 on 586093_586233 there 586233_586454 with 586454_586654 a 586654_586714 beginning 586714_587335 , a 587335_587455 middle 587455_587916 , and 587916_588056 an 588056_588376 end 588376_588697 .
+%mor:	cconj|and verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 det|a-Ind-Art noun|story-Acc adp|about pron|what-Rel-S1 pron|you-Prs-Nom-S2 verb|see-Fin-Ind-Pres-S2 verb|go-Ger-S adp|on adv|there adp|with det|a-Ind-Art noun|beginning-Ger cm|cm det|a-Ind-Art noun|middle cm|cm cconj|and det|a-Ind-Art noun|end .
+%gra:	1|2|CC 2|0|ROOT 3|2|IOBJ 4|5|DET 5|2|OBJ 6|7|CASE 7|5|NMOD 8|9|NSUBJ 9|7|ACL-RELCL 10|9|XCOMP 11|10|COMPOUND-PRT 12|10|ADVMOD 13|15|CASE 14|15|DET 15|10|OBL 16|18|PUNCT 17|18|DET 18|15|CONJ 19|22|PUNCT 20|22|CC 21|22|DET 22|15|CONJ 23|2|PUNCT
+*PAR:	okay: . [+ exc] 592763_593263
+%wor:	okay 592763_593202 .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=points:picture &-uh (.) she &+c takes her cat &=taps:picture wɪdz@u [: x@n] [* n:uk] in the tree and hold &=raises:hand it up . 596488_611227
+%wor:	uh 596628_601730 she 601730_602410 c 602410_602630 takes 602630_603570 her 603570_604070 cat 604070_605211 wɪdz 605211_611227 in the tree and hold it up .
+%mor:	pron|she-Prs-Nom-S3 verb|take-Fin-Ind-Pres-S3 pron|her-Prs-Gen-S3 noun|cat neo|x adp|in det|the-Def-Art noun|tree cconj|and verb|hold-Fin-Ind-Pres-P3 pron|it-Prs-Acc-S3 adp|up .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|NMOD-POSS 4|5|COMPOUND 5|2|DEP 6|8|CASE 7|8|DET 8|2|OBL 9|10|CC 10|2|CONJ 11|10|OBJ 12|10|COMPOUND-PRT 13|2|PUNCT
+*PAR:	&=points:picture a dog prɑrkɪn@u [: barking] [* n:k] and prid@u [: x@n] [* n:uk] &=head:no &-uh fell down bgɪpʌz@u [: because] [* n:k] he kwʌz@u [: was] [* p:n] up ɜ˞@u [: in] [* n:k] dɛm@u [: the] [* n:k] tree (.) hanging on . 612921_635681
+%wor:	a 613921_615162 dog 615162_615883 prɑrkɪn 615883_616984 and 616984_618085 prid 618085_618485 uh 618485_623870 fell 623870_624571 down 624571_625892 bgɪpʌz 625892_627894 he 627894_628594 kwʌz 628594_629355 up 629355_629695 ɜ˞ 629695_629996 dɛm 629996_630496 tree 630496_634239 hanging 634239_635200 on 635200_635440 .
+%mor:	det|a-Ind-Art noun|dog noun|barking-Ger cconj|and neo|x verb|fall-Fin-Ind-Past-S3-irr adp|down sconj|because pron|he-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr adv|up adp|in det|the-Def-Art noun|tree verb|hang-Part-Pres-S adp|on .
+%gra:	1|3|DET 2|3|COMPOUND 3|6|NSUBJ 4|5|CC 5|3|DEP 6|0|ROOT 7|6|COMPOUND-PRT 8|11|MARK 9|11|NSUBJ 10|11|COP 11|6|ADVCL 12|14|CASE 13|14|DET 14|11|OBL 15|11|ADVCL 16|15|COMPOUND-PRT 17|6|PUNCT
+*PAR:	&=points:picture but sɪdʒɪ@u [: city] [* p:n] firem:en come an(d) get him out a big ladder . 637572_647503
+%wor:	but 637612_638513 sɪdʒɪ 638513_639674 firemen 639674_641356 come 641356_642237 and 642237_642897 get 642897_643478 him 643478_644479 out 644479_645220 a 645220_645801 big 645801_647002 ladder 647002_647482 .
+%mor:	cconj|but noun|city noun|firemen-Plur verb|come-Fin-Ind-Pres-P3 cconj|and verb|get-Fin-Ind-Pres-P3 pron|he-Prs-Acc-S3 adp|out det|a-Ind-Art adj|big-S1 noun|ladder-Acc .
+%gra:	1|4|CC 2|3|COMPOUND 3|4|NSUBJ 4|0|ROOT 5|6|CC 6|4|CONJ 7|6|OBJ 8|6|COMPOUND-PRT 9|11|DET 10|11|AMOD 11|6|OBJ 12|4|PUNCT
+*INV:	(o)kay . 653563_654063
+%wor:	okay 653743_654063 .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=clears:throat . [+ exc]
+%wor:	.
+@G:	Cinderella_Intro
+*INV:	do you know the story of Cinderella ? 655012_657194
+%wor:	do 655012_655224 you 655224_655565 know 655565_655925 the 655925_656085 story 656085_656505 of 656505_656686 Cinderella 656686_657194 ?
+%mor:	aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|know-Inf-S det|the-Def-Art noun|story-Acc adp|of propn|Cinderella ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|7|CASE 7|5|NMOD 8|3|PUNCT
+*PAR:	yes . 657640_657920
+%wor:	yes 657640_657867 .
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	&-um do you remember much about it ? 658571_661186
+%wor:	um 659228_660149 do 660149_660229 you 660229_660309 remember 660309_660570 much 660570_660770 about 660770_661050 it 661050_661130 ?
+%mor:	aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|remember-Inf-S adj|much-S1 adp|about pron|it-Prs-Acc-S3 ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|6|CASE 6|4|OBL 7|3|PUNCT
+*PAR:	yeah &=nods . 661464_661738
+%wor:	yeah 661471_661631 .
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	yeah ? 662005_662204
+%wor:	yeah 662005_662131 ?
+%mor:	intj|yeah ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	this book will remind you of some of the details . 662666_665316
+%wor:	this 662672_663493 book 663493_663733 will 663733_663933 remind 663933_664333 you 664333_664474 of 664474_664594 some 664594_664754 of 664754_664814 the 664814_664934 details 664934_665316 .
+%mor:	det|this-Def-Dem-Sing noun|book aux|will-Fin-S verb|remind-Inf-S pron|you-Prs-Acc-S2 adp|of det|some-Def-Ind adp|of det|the-Def-Art noun|detail-Plur .
+%gra:	1|2|DET 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|IOBJ 6|7|CASE 7|4|OBL 8|10|CASE 9|10|DET 10|7|NMOD 11|4|PUNCT
+*INV:	take a look and once you've finished looking through it , I will take the book away and ask you to tell me the story of Cinderella . 665435_672445
+%wor:	take 665515_665755 a 665755_665875 look 665875_666295 and 666295_666535 once 666535_666755 you've 666755_666955 finished 666955_667335 looking 667335_667655 through 667655_667976 it 667976_669116 , I 669116_669156 will 669156_669316 take 669316_669536 the 669536_669656 book 669656_669856 away 669856_670156 and 670156_670336 ask 670336_670597 you 670597_670757 to 670757_670897 tell 670897_671137 me 671137_671277 the 671277_671437 story 671437_671777 of 671777_671897 Cinderella 671897_672417 .
+%mor:	verb|take-Fin-Imp-S det|a-Ind-Art noun|look-Acc cconj|and sconj|once pron|you-Prs-Nom-S2~aux|have-Fin-Ind-Pres-S2 verb|finish-Part-Past-S verb|look-Ger-S adp|through pron|it-Prs-Acc-S3 cm|cm pron|I-Prs-Nom-S1 aux|will-Fin-S verb|take-Inf-S det|the-Def-Art noun|book-Acc adv|away cconj|and verb|ask-Inf-S pron|you-Prs-Acc-S2 part|to verb|tell-Inf-S pron|I-Prs-Acc-S1 det|the-Def-Art noun|story-Acc adp|of propn|Cinderella .
+%gra:	1|0|ROOT 2|3|DET 3|1|OBJ 4|15|CC 5|8|MARK 6|8|NSUBJ 7|8|AUX 8|15|ADVCL 9|8|XCOMP 10|11|CASE 11|9|OBL 12|8|PUNCT 13|15|NSUBJ 14|15|AUX 15|1|CONJ 16|17|DET 17|15|OBJ 18|15|ADVMOD 19|20|CC 20|15|CONJ 21|20|IOBJ 22|23|MARK 23|20|XCOMP 24|23|IOBJ 25|26|DET 26|23|OBJ 27|28|CASE 28|26|NMOD 29|1|PUNCT
+*INV:	(o)kay ? 673017_673500
+%wor:	okay 673078_673338 ?
+%mor:	intj|okay ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	okay . 673500_673988
+%wor:	okay 673558_673878 .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	d(o) you want me foo [: to] [* p:n] look at it ? 675068_678708
+%wor:	do 675118_675178 you 675178_675659 want 675659_676379 me 676379_676679 foo 676679_677519 look 677519_678120 at 678120_678460 it 678460_678640 ?
+%mor:	aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|want-Inf-S pron|I-Prs-Acc-S1 part|to verb|look-Inf-S adp|at pron|it-Prs-Acc-S3 ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|6|MARK 6|3|XCOMP 7|8|CASE 8|6|OBL 9|3|PUNCT
+*INV:	yes . 679599_679689
+%wor:	yes 679599_679689 .
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	okay . 679860_680161
+%wor:	okay 679860_680120 .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	okay . 752489_752809
+%wor:	okay 752549_752919 .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	thank you . 752809_756209
+%wor:	thank you .
+%mor:	verb|thank-Fin-Ind-Pres-S1 pron|you-Prs-Acc-S2 .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|PUNCT
+*INV:	you're welcome . 757297_757847
+%com:	the investigator has given the participant a bottle of water .
+%wor:	you're 757297_757450 welcome 757450_757847 .
+%mor:	pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 adj|welcome-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*INV:	do you need me to open it ? 761958_762838
+%wor:	do 762352_762472 you 762472_762692 need 762692_762838 me to open it ?
+%mor:	aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|need-Inf-S pron|I-Prs-Acc-S1 part|to verb|open-Inf-S pron|it-Prs-Acc-S3 ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|6|MARK 6|3|XCOMP 7|6|OBJ 8|3|PUNCT
+*PAR:	yeah [//] no . 763746_763874
+%wor:	yeah no .
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	okay . 768235_768525
+%wor:	okay 768335_768525 .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	okay , now tell me as much as you can of the story of Cinderella . 769641_773382
+%wor:	okay 769641_769916 , now 769916_770156 tell 770156_770436 me 770436_770676 as 770676_770977 much 770977_771457 as 771457_771617 you 771617_771737 can 771737_772117 of 772117_772238 the 772238_772398 story 772398_772738 of 772738_772878 Cinderella 772878_773382 .
+%mor:	intj|okay cm|cm adv|now verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 adv|as adj|much-S1 sconj|as pron|you-Prs-Nom-S2 aux|can-Fin-S adp|of det|the-Def-Art noun|story adp|of propn|Cinderella .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|ADVMOD 4|0|ROOT 5|4|IOBJ 6|7|ADVMOD 7|4|ADVMOD 8|10|MARK 9|10|NSUBJ 10|7|ADVCL 11|13|CASE 12|13|DET 13|10|OBL 14|15|CASE 15|13|NMOD 16|4|PUNCT
+*INV:	and you can use anything you know about Cinderella besides what you saw in the book . 773742_778028
+%wor:	and 773759_774539 you 774539_774679 can 774679_774920 use 774920_775100 anything 775100_775480 you 775480_775580 know 775580_775740 about 775740_776000 Cinderella 776000_776501 besides 776501_777001 what 777001_777181 you 777181_777321 saw 777321_777541 in 777541_777642 the 777642_777742 book 777742_777942 .
+%mor:	cconj|and pron|you-Prs-Nom-S2 aux|can-Fin-S verb|use-Inf-S pron|anything-Ind-S1 pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 adp|about propn|Cinderella adp|besides pron|what-Rel-S1 pron|you-Prs-Nom-S2 verb|see-Fin-Ind-Past-S2-irr adp|in det|the-Def-Art noun|book .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|OBJ 6|7|NSUBJ 7|5|ACL-RELCL 8|9|CASE 9|7|OBL 10|11|CASE 11|7|OBL 12|13|NSUBJ 13|11|ACL-RELCL 14|16|CASE 15|16|DET 16|13|OBL 17|4|PUNCT
+*INV:	so , just tell me the story of Cinderella as you know it . 779064_782220
+%wor:	so 779064_779223 , just 779223_779423 tell 779423_779623 me 779623_780424 the 780424_780564 story 780564_780884 of 780884_781004 Cinderella 781004_781544 as 781544_781705 you 781705_781825 know 781825_782065 it 782065_782145 .
+%mor:	adv|so cm|cm adv|just verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 det|the-Def-Art noun|story-Acc adp|of propn|Cinderella sconj|as pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 pron|it-Prs-Acc-S3 .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|ADVMOD 4|0|ROOT 5|4|IOBJ 6|7|DET 7|4|OBJ 8|9|CASE 9|7|NMOD 10|12|MARK 11|12|NSUBJ 12|4|ADVCL 13|12|OBJ 14|4|PUNCT
+*PAR:	okay . 782625_782886
+%wor:	okay 782625_782805 .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	Cinderella
+*PAR:	sɪndərɛrlə@u [: Cinderella] [* n:k] pʌz@u [: was] &=ges:face pretty curl [: girl] [* p:w] . 783816_789856
+%wor:	sɪndərɛrlə 784337_785421 pʌz 785421_788511 pretty 788511_789394 curl 789394_789755 .
+%mor:	propn|Cinderella aux|be-Fin-Ind-Past-S3-irr adv|pretty noun|girl .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	and her stsɛpsəmʌðə˞@u [: stepmother] [* n:k] and stɛt@u [: step] [* p:n] <father [* s:r-ret] no> [//] &-uh mother [: sisters] [* s:r] was all these ʌðəlɪ@u [: ugly] [* n:k] wɪnmɪm@u [: women] [* n:k] . 791463_808472
+%wor:	and 791523_792303 her 792303_792823 stsɛpsəmʌðə˞ 792823_795064 and 795064_795605 stɛt 795605_798766 father 798766_799687 no 799687_799847 uh 799847_800607 mother 800607_802809 was 802809_803609 all 803609_804229 these 804229_805010 ʌðəlɪ 805010_806611 wɪnmɪm 806611_807891 .
+%mor:	cconj|and pron|her-Prs-Gen-S3 noun|stepmother cconj|and noun|step noun|sister-Plur aux|be-Fin-Ind-Past-S3-irr det|all-Def-Tot det|this-Def-Dem-Plur adj|ugly-S1 noun|woman-Plur .
+%gra:	1|11|CC 2|3|NMOD-POSS 3|11|NSUBJ 4|6|CC 5|6|COMPOUND 6|3|CONJ 7|11|COP 8|11|DET-PREDET 9|11|DET 10|11|AMOD 11|0|ROOT 12|11|PUNCT
+*PAR:	and +... 809333_809833
+%wor:	and 809393_809814 +...
+%mor:	cconj|and +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=sighs okay . [+ exc] 815425_815715
+%wor:	okay 815430_815710 .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	and she &=flourishes wanted to get &=flourishes all tɑld@u [: dolled] [* p:n] up for tea [: the] [* p:w] prince's sɛləbweʃən@u [: celebration] [* p:n] . 819387_831561
+%wor:	and 819427_820027 she 820027_820608 wanted 820608_821629 to 821629_822310 get 822310_823031 all 823031_823812 tɑld 823812_824753 up 824753_825674 for 825674_826254 tea 826254_827035 prince's 827035_829278 sɛləbweʃən 829278_831240 .
+%mor:	cconj|and pron|she-Prs-Nom-S3 verb|want-Fin-Ind-Past-S3 part|to verb|get-Inf-S det|all-Def-Tot verb|doll-Part-Past-S adp|up adp|for det|the-Def-Art noun|prince~part|s noun|celebration .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|7|ADVMOD 7|5|XCOMP 8|7|COMPOUND-PRT 9|13|CASE 10|11|DET 11|13|NMOD-POSS 12|11|CASE 13|7|OBL 14|3|PUNCT
+*PAR:	and (.) she [//] &-uh &-um mice &=ges:small &+k tsɪstə˞z@u [: sisters] [* p:n] &-um pretty &=ges tore &-uh &=ges:high &+s drɛʃ@u [: dress] [* p:n] that she &=points:self love . 833235_853174
+%wor:	and 833295_836778 she 836778_839881 uh 839881_841103 um 841103_841923 mice 841923_842924 k 842924_843205 tsɪstə˞z 843205_844626 um 844626_845607 pretty 845607_846808 tore 846808_847409 uh 847409_848250 s 848250_849731 drɛʃ 849731_851313 that 851313_852254 she 852254_852694 love 852694_853115 .
+%mor:	cconj|and noun|mouse-Plur noun|sister-Plur adv|pretty verb|tore-Fin-Ind-Past-P3 noun|dress-Acc pron|that-Rel pron|she-Prs-Nom-S3 verb|love-Fin-Ind-Pres-S3 .
+%gra:	1|5|CC 2|3|COMPOUND 3|5|NSUBJ 4|5|ADVMOD 5|0|ROOT 6|5|OBJ 7|9|OBJ 8|9|NSUBJ 9|6|ACL-RELCL 10|5|PUNCT
+*PAR:	and show [: so] [* p:w] &+t she &+ga &-uh put it on in skeɪs@u [: case] [* p:n] (.) &=touches:table her &+t &-uh &=traces:letters sɛθpsɪstə˞z@u [: stepsisters] [* n:k] &-uh &+n &-mm &-uh +... 854178_880468
+%wor:	and 854218_854758 show 854758_855838 t 855838_856478 she 856478_857199 ga 857199_857859 uh 857859_859019 put 859019_859419 it 859419_859860 on 859860_861100 in 861100_861560 skeɪs 861560_864882 her 864882_865322 t 865322_866982 uh 866982_868303 sɛθpsɪstə˞z 868303_879807 uh 879807_879847 n 879847_879887 mm 879887_880107 uh 880107_880167 +...
+%mor:	cconj|and adv|so pron|she-Prs-Nom-S3 verb|put-Fin-Ind-Past-S3-irr pron|it-Prs-Acc-S3 adp|on adp|in noun|case pron|her-Prs-Gen-S3 noun|stepsister-Plur +...
+%gra:	1|4|CC 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|4|COMPOUND-PRT 7|10|CASE 8|7|FIXED 9|10|NMOD-POSS 10|4|OBL 11|4|PUNCT
+*PAR:	+" no no no ! 880468_883085
+%wor:	no 881229_881809 no 881809_882310 no 882310_882430 !
+%mor:	intj|no intj|no intj|no !
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|DISCOURSE 4|1|PUNCT
+*PAR:	she [//] &-uh &=traces:letters Cinderella got it all gfɔrnd@u [: torn] [* n:k] up . 883085_891863
+%wor:	she 883532_884192 uh 884192_885754 Cinderella 885754_888378 got 888378_889099 it 889099_889700 all 889700_890501 gfɔrnd 890501_891322 up 891322_891542 .
+%mor:	propn|Cinderella verb|get-Fin-Ind-Past-S3-irr pron|it-Prs-Acc-S3 det|all-Def-Tot verb|tear-Part-Past-S-irr adp|up .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|3|DET 5|2|XCOMP 6|5|COMPOUND-PRT 7|2|PUNCT
+*PAR:	and so she &+l locks ɜ˞s^sɛlf@u [: herself] [* p:n] in &+th the beɪsəmɪnt@u [: basement] [* p:n] . 891863_905605
+%wor:	and 893886_894988 so 894988_896390 she 896390_897552 l 897552_897592 locks 897592_898092 ɜ˞ssɛlf 898092_901318 in 901318_901558 th 901558_902940 the 902940_903962 beɪsəmɪnt 903962_905264 .
+%mor:	cconj|and adv|so pron|she-Prs-Nom-S3 verb|lock-Fin-Ind-Pres-S3 pron|herself-Prs-Acc-reflx-S3 adp|in det|the-Def-Art noun|basement .
+%gra:	1|4|CC 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|8|CASE 7|8|DET 8|4|OBL 9|4|PUNCT
+*PAR:	and &=ges:face she's krɑɪmɪn@u [: crying] [* p:n] . 905605_909252
+%wor:	and 907067_907508 she's 907508_908210 krɑɪmɪn 908210_909071 .
+%mor:	cconj|and pron|she-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|cry-Part-Pres-S .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|PUNCT
+*PAR:	and (.) &+ts &+t her: (..) &=ges:wand Beepity_Bopperdy_Boo [: bippety_boppety_boo] [* n:k] . 909252_924211
+%wor:	and 909832_910092 ts 910092_910373 t 910373_910393 her 910393_910473 Beepity_Bopperdy_Boo 910473_924211 .
+%mor:	cconj|and pron|her-Prs-Gen-S3 propn|bippetyboppetyboo .
+%gra:	1|3|CC 2|3|NMOD-POSS 3|0|ROOT 4|3|PUNCT
+*PAR:	&-um her: +... 925883_930692
+%wor:	um 926764_929089 her 929089_930272 +...
+%mor:	pron|her-Prs-Acc-S3 +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	I don't know . [+ exc] 930692_931786
+%wor:	I 931254_931314 don't 931314_931514 know 931514_931786 .
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	&-um anyway &+s her (.) &=ges:wand +... 932066_935667
+%wor:	um 932356_933378 anyway 933378_934761 s 934761_935182 her 935182_935483 +...
+%mor:	intj|anyway pron|her-Prs-Acc-S3 +...
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*INV:	sorry , can't help you . 942292_943042
+%wor:	sorry 942992_943042 , can't help you .
+%mor:	intj|sorry cm|cm aux|can-Fin-S~part|not verb|help-Inf-S pron|you-Prs-Acc-S2 .
+%gra:	1|5|DISCOURSE 2|1|PUNCT 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|5|OBJ 7|5|PUNCT
+*PAR:	+< I know . [+ exc] 943132_943672
+%wor:	I know .
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	&-um &=ges:wand (.) oh &=points her wand &=ges:wand . 947207_951750
+%wor:	um 950298_950419 oh 950419_950839 her 950839_951259 wand 951259_951750 .
+%mor:	intj|oh pron|her-Prs-Gen-S3 noun|wand .
+%gra:	1|3|DISCOURSE 2|3|NMOD-POSS 3|0|ROOT 4|3|PUNCT
+*PAR:	and she mades [: made] [* m:+3s] her all prudɪsbʊl@u [: beautiful] [* n:k] . 953492_958672
+%wor:	and 953572_954072 she 954072_954653 mades 954653_955193 her 955193_955914 all 955914_956694 prudɪsbʊl 956694_958416 .
+%mor:	cconj|and pron|she-Prs-Nom-S3 verb|make-Fin-Ind-Past-S3-irr pron|her-Prs-Acc-S3 det|all-Def-Tot adj|beautiful-S1 .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|6|ADVMOD 6|3|XCOMP 7|3|PUNCT
+*PAR:	and she [//] &+s &-uh (.) her +//. 959099_963623
+%wor:	and 959099_959457 she 959457_960297 s 960297_960418 uh 960418_963060 her 963060_963623 +//.
+%mor:	cconj|and pron|her-Prs-Acc-S3 +//.
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*PAR:	&=shrugs I don't know . [+ exc] 964885_965406
+%wor:	I 964901_964962 don't 964962_965142 know 965142_965322 .
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	&-um (.) okay . [+ exc] 965644_968345
+%wor:	um 965644_967824 okay 967824_968104 .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" mimɛnθə˞@u [: remember] [* n:k] &=finger:waggles dʒu@u [: you] [* p:n] hafta get dæt@u [: back] [* n:k] by twelve &=traces:digits oʊkwɒt@u [: o'clock] [* n:k] . 968345_978507
+%wor:	mimɛnθə˞ 970048_971832 dʒu 971832_972333 hafta 972333_973375 get 973375_974197 dæt 974197_975400 by 975400_976061 twelve 976061_977304 oʊkwɒt 977304_978086 .
+%mor:	verb|remember-Fin-Imp-S pron|you-Prs-Nom-S2 aux|hafta-Fin-Ind-Pres-S2 verb|get-Inf-S adv|back adp|by num|twelve noun|oclock .
+%gra:	1|0|ROOT 2|4|NSUBJ 3|4|AUX 4|1|CCOMP 5|4|ADVMOD 6|8|CASE 7|8|NUMMOD 8|4|OBL 9|1|PUNCT
+*PAR:	+" and dʒu@u [: you] [* p:n] don't &=points hiɪts@u [: it's] [* p:n] all &=arm:sweeps a:ll change &+bl back to (.) the other person . 978507_991923
+%wor:	and 979227_979768 dʒu 979768_980309 don't 980309_982071 hiɪts 982071_982752 all 982752_983553 all 983553_984474 change 984474_985455 bl 985455_986276 back 986276_986957 to 986957_989680 the 989680_990241 other 990241_991002 person 991002_991663 .
+%mor:	cconj|and pron|you-Prs-Nom-S2 aux|do-Fin-Ind-Pres-S2~part|not pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|all-Def-Tot det|all-Def-Tot noun|change adv|back adp|to det|the-Def-Art adj|other-S1 noun|person .
+%gra:	1|9|CC 2|3|NSUBJ 3|9|REPARANDUM 4|3|ADVMOD 5|9|NSUBJ 6|9|COP 7|9|ADVMOD 8|9|DET 9|0|ROOT 10|9|ADVMOD 11|14|CASE 12|14|DET 13|14|AMOD 14|9|OBL 15|9|PUNCT
+*PAR:	&+s well &=sighs so , she goes . 993046_997927
+%wor:	s 993647_993708 well 993708_995935 so 995935_997119 , she 997119_997420 goes 997420_997921 .
+%mor:	intj|well adv|so cm|cm pron|she-Prs-Nom-S3 verb|go-Fin-Ind-Pres-S3 .
+%gra:	1|5|DISCOURSE 2|5|DISCOURSE 3|2|PUNCT 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*PAR:	and oh: (..) prɪŋks@u [: prince] [* p:n] &+t fall in [/] in &+d love prɪs@u [: with] [* n:k] her . 998117_1008913
+%wor:	and 998157_999179 oh 999179_1002806 prɪŋks 1002806_1003808 t 1003808_1004410 fall 1004410_1005131 in 1005131_1006093 in 1006093_1006394 d 1006394_1006775 love 1006775_1007696 prɪs 1007696_1008398 her 1008398_1008679 .
+%mor:	cconj|and intj|oh noun|prince verb|fall-Fin-Imp-S adp|in noun|love adp|with pron|her-Prs-Acc-S3 .
+%gra:	1|4|CC 2|4|DISCOURSE 3|4|NSUBJ 4|0|ROOT 5|6|CASE 6|4|OBL 7|8|CASE 8|4|OBL 9|4|PUNCT
+*PAR:	and she &=arm:rocks &+g dance and &+g dance and dance all night . 1010330_1015996
+%wor:	and 1010390_1011250 she 1011250_1011650 g 1011650_1012011 dance 1012011_1012791 and 1012791_1013192 g 1013192_1013432 dance 1013432_1014032 and 1014032_1014372 dance 1014372_1015093 all 1015093_1015633 night 1015633_1015934 .
+%mor:	cconj|and pron|she-Prs-Nom-S3 verb|dance-Fin-Ind-Pres-S cconj|and verb|dance-Fin-S cconj|and verb|dance-Fin-Imp-S det|all-Def-Tot noun|night .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|5|CC 5|3|CONJ 6|7|CC 7|3|CONJ 8|9|DET 9|7|OBL-UNMARKED 10|3|PUNCT
+*PAR:	and &=finger:one her one +//. 1016689_1018589
+%wor:	and 1016694_1017395 her 1017395_1018195 one 1018195_1018515 +//.
+%mor:	cconj|and pron|her-Prs-Gen-S3 num|one +//.
+%gra:	1|3|CC 2|3|NMOD-POSS 3|0|ROOT 4|3|PUNCT
+*PAR:	oh then she rəmɛnðrə˞@u [: remembered] [* n:k] +"/. 1018690_1022673
+%wor:	oh 1018695_1019636 then 1019636_1020557 she 1020557_1020917 rəmɛnðrə˞ 1020917_1022673 +"/.
+%mor:	intj|oh adv|then pron|she-Prs-Nom-S3 verb|remember-Fin-Ind-Past-S3 +"/.
+%gra:	1|4|DISCOURSE 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*PAR:	+" oh , I hafta get back brɑɪ@u [: by] [* p:n] &+f &=traces:digits fwɛlv@u [: twelve] [* p:n] okɑt@u [: o'clock] [* n:k] . 1023126_1031027
+%wor:	oh 1023206_1023947 , I 1023947_1024187 hafta 1024187_1025129 get 1025129_1025729 back 1025729_1027592 brɑɪ 1027592_1029195 f 1029195_1029235 fwɛlv 1029235_1029936 okɑt 1029936_1030677 .
+%mor:	intj|oh cm|cm pron|I-Prs-Nom-S1 aux|hafta-Fin-Ind-Pres-S1 verb|get-Inf-S adv|back adp|by num|twelve noun|oclock .
+%gra:	1|5|DISCOURSE 2|1|PUNCT 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|5|ADVMOD 7|9|CASE 8|9|NUMMOD 9|5|OBL 10|5|PUNCT
+*PAR:	and she's runnin(g) and &-uh wʌnɪn@u [: running] [* p:n] . 1031577_1034658
+%wor:	and 1031578_1032139 she's 1032139_1033040 running 1033040_1033862 and 1033862_1034062 uh 1034062_1034102 wʌnɪn 1034102_1034658 .
+%mor:	cconj|and pron|she-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|run-Part-Pres-S cconj|and verb|run-Part-Pres-S .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|CC 6|4|CONJ 7|4|PUNCT
+*PAR:	and &=ges:slipper she lɛfs@u [: left] [* p:n] her (.) glass tʃudz@u [: shoes] [* n:k] bikaɪm@u [: behind] [* n:k] . 1035550_1043425
+%wor:	and 1035590_1037330 she 1037330_1037750 lɛfs 1037750_1038551 her 1038551_1040431 glass 1040431_1041472 tʃudz 1041472_1042312 bikaɪm 1042312_1043093 .
+%mor:	cconj|and pron|she-Prs-Nom-S3 verb|leave-Fin-Ind-Past-S3-irr pron|her-Prs-Gen-S3 noun|glass noun|shoe-Plur-Acc adv|behind .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|6|NMOD-POSS 5|6|COMPOUND 6|3|OBJ 7|3|ADVMOD 8|3|PUNCT
+*PAR:	and &-um (..) &-uh +... 1044614_1046475
+%wor:	and 1044614_1046475 um uh +...
+%mor:	cconj|and +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	I don't know . [+ exc] 1053199_1053780
+%wor:	I 1053259_1053299 don't 1053299_1053459 know 1053459_1053639 .
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	but sʌməmdɑdɪ@u [: somebody] [* n:k] else camed [: came] [* m:++ed:i] and showed hurt [: her] [* p:w] the glass prɪkpə˞@u [: slipper] [* n:k] . 1054152_1063753
+%wor:	but 1054159_1055459 sʌməmdɑdɪ 1055459_1057440 else 1057440_1058400 camed 1058400_1059220 and 1059220_1059741 showed 1059741_1060481 hurt 1060481_1061501 the 1061501_1061961 glass 1061961_1062962 prɪkpə˞ 1062962_1063753 .
+%mor:	cconj|but pron|somebody-Ind-S1 adj|else-S1 verb|come-Fin-Ind-Past-S3-irr cconj|and verb|show-Fin-Ind-Past-S3 pron|her-Prs-Acc-S3 det|the-Def-Art noun|glass noun|slipper-Acc .
+%gra:	1|4|CC 2|4|NSUBJ 3|2|AMOD 4|0|ROOT 5|6|CC 6|4|CONJ 7|6|IOBJ 8|10|DET 9|10|COMPOUND 10|6|OBJ 11|4|PUNCT
+*PAR:	and she &+g was away &=points:left . 1065038_1067979
+%wor:	and 1065038_1066003 she 1066003_1066363 g 1066363_1066963 was 1066963_1067463 away 1067463_1067979 .
+%mor:	cconj|and pron|she-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr adv|away .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|PUNCT
+*PAR:	but &-uh &=head:no the other shoes they don't fit . 1070430_1076252
+%wor:	but 1070450_1071574 uh 1071574_1072015 the 1072015_1072537 other 1072537_1073240 shoes 1073240_1074204 they 1074204_1074766 don't 1074766_1075770 fit 1075770_1076011 .
+%mor:	cconj|but det|the-Def-Art adj|other-S1 noun|shoe-Plur pron|they-Prs-Nom-P3 aux|do-Fin-Ind-Pres-P3~part|not verb|fit-Inf-S .
+%gra:	1|4|CC 2|4|DET 3|4|AMOD 4|0|ROOT 5|8|NSUBJ 6|8|AUX 7|8|ADVMOD 8|4|ACL-RELCL 9|4|PUNCT
+*PAR:	&-uh &=raises:finger but the &=points other shoe seemed to &=points:down fit on krɪnbərɛlə@u [: Cinderella] [* n:k] . 1077793_1087597
+%wor:	uh 1079293_1079333 but 1079333_1080436 the 1080436_1081579 other 1081579_1082301 shoe 1082301_1084327 seemed 1084327_1084969 to 1084969_1085711 fit 1085711_1086473 on 1086473_1086834 krɪnbərɛlə 1086834_1087597 .
+%mor:	cconj|but det|the-Def-Art adj|other-S1 noun|shoe verb|seem-Fin-Ind-Past-S3 part|to verb|fit-Inf-S adp|on propn|Cinderella .
+%gra:	1|5|CC 2|4|DET 3|4|AMOD 4|5|NSUBJ 5|0|ROOT 6|7|MARK 7|5|XCOMP 8|9|CASE 9|7|OBL 10|5|PUNCT
+*PAR:	and she got mæmrə˞d@u [: married] [* n:k] to di@u [: the] [* p:n] prɪŋks@u [: prince] [* p:n] . 1089357_1096565
+%wor:	and 1089417_1091018 she 1091018_1091778 got 1091778_1092599 mæmrə˞d 1092599_1093659 to 1093659_1094540 di 1094540_1095440 prɪŋks 1095440_1096161 .
+%mor:	cconj|and pron|she-Prs-Nom-S3 aux|get-Fin-Ind-Past-S3-irr verb|marry-Part-Past-S adp|to det|the-Def-Art noun|prince .
+%gra:	1|4|CC 2|4|NSUBJ-PASS 3|4|AUX-PASS 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|4|PUNCT
+*PAR:	okay . [+ exc] 1096662_1097004
+%wor:	okay 1096662_1096941 .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	alright . 1098123_1098399
+%wor:	alright 1098123_1098399 .
+%mor:	intj|alright .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+< whoo: . [+ exc] 1098463_1098963
+%wor:	whoo 1098522_1098963 .
+%mor:	intj|whoo .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	Sandwich
+*INV:	now we're gonna move on to something just a little different . 1102066_1104367
+%wor:	now 1102086_1102246 we're 1102246_1102346 gonna 1102346_1102526 move 1102526_1102726 on 1102726_1102826 to 1102826_1102946 something 1102946_1103267 just 1103267_1103507 a 1103507_1103587 little 1103587_1103847 different 1103847_1104247 .
+%mor:	adv|now pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 verb|go-Part-Pres-S~part|to verb|move-Inf-S adp|on adp|to pron|something-Ind-S1 adv|just det|a-Ind-Art adj|little-S1 adj|different-S1 .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|COMPOUND-PRT 8|9|CASE 9|6|OBL 10|13|ADVMOD 11|12|DET 12|13|OBL-UNMARKED 13|9|AMOD 14|4|PUNCT
+*INV:	I'm gonna ask you to tell me how you would make a peanut butter and jelly sandwich . 1105007_1109748
+%wor:	I'm 1105008_1105128 gonna 1105128_1105469 ask 1105469_1105769 you 1105769_1105929 to 1105929_1106109 tell 1106109_1106349 me 1106349_1106570 how 1106570_1106850 you 1106850_1106990 would 1106990_1107270 make 1107270_1107791 a 1107791_1107931 peanut 1107931_1108311 butter 1108311_1108691 and 1108691_1108852 jelly 1108852_1109252 sandwich 1109252_1109748 .
+%mor:	pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S~part|to verb|ask-Inf-S pron|you-Prs-Acc-S2 part|to verb|tell-Inf-S pron|I-Prs-Acc-S1 adv|how pron|you-Prs-Nom-S2 aux|would-Fin-S verb|make-Inf-S det|a-Ind-Art noun|peanut noun|butter-Acc cconj|and noun|jelly noun|sandwich .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|IOBJ 7|8|MARK 8|5|XCOMP 9|8|IOBJ 10|13|ADVMOD 11|13|NSUBJ 12|13|AUX 13|8|CCOMP 14|16|DET 15|16|COMPOUND 16|13|OBJ 17|19|CC 18|19|COMPOUND 19|16|CONJ 20|3|PUNCT
+*PAR:	well , &=raises:palm &+br &-uh bread . 1111268_1116910
+%wor:	well 1111294_1114537 , br 1114537_1115117 uh 1115117_1116418 bread 1116418_1116910 .
+%mor:	intj|well cm|cm noun|bread .
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|PUNCT
+*PAR:	and &=points:right get out də@u [: the] bread . 1118690_1121491
+%wor:	and 1118730_1119111 get 1119111_1119533 out 1119533_1120337 də 1120337_1120980 bread 1120980_1121442 .
+%mor:	cconj|and verb|get-Fin-Imp-S adp|out det|the-Def-Art noun|bread-Acc .
+%gra:	1|2|CC 2|0|ROOT 3|2|COMPOUND-PRT 4|5|DET 5|2|OBJ 6|2|PUNCT
+*PAR:	&=fingers:two two slices . 1122331_1123451
+%wor:	two 1122346_1122968 slices 1122968_1123451 .
+%mor:	num|two noun|slice-Plur .
+%gra:	1|2|NUMMOD 2|0|ROOT 3|2|PUNCT
+*PAR:	and (.) &=raises:fist now I kæs@u [: have] [* n:k] tuf@u [: to] [* p:n] to [: do] [* p:w] dɪs@u [: this] [* p:n] &+i wɪs@u [: with] [* p:n] my less [: left] [* p:w] hand . 1124614_1134421
+%wor:	and 1124674_1127959 now 1127959_1128681 I 1128681_1128821 kæs 1128821_1129582 tuf 1129582_1130023 to 1130023_1130824 dɪs 1130824_1131666 i 1131666_1132006 wɪs 1132006_1132647 my 1132647_1133228 less 1133228_1133930 hand 1133930_1134270 .
+%mor:	cconj|and adv|now pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Pres-S1 part|to verb|do-Inf-S pron|this-Dem-S1 adp|with pron|my-Prs-Gen-S1 adj|left-S1 noun|hand .
+%gra:	1|4|CC 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|OBJ 8|11|CASE 9|11|NMOD-POSS 10|11|AMOD 11|6|OBL 12|4|PUNCT
+*PAR:	an(d) I &-uh bit [: get] [* s:ur] out pea [: the] [* p:w] &=ges:scooping pinək@u [: peanut] [* p:n] bʌðə˞@u [: butter] [* p:n] . 1135683_1143368
+%wor:	and 1135783_1136723 I 1136723_1137684 uh 1137684_1138545 bit 1138545_1139165 out 1139165_1139805 pea 1139805_1141307 pinək 1141307_1142367 bʌðə˞ 1142367_1143368 .
+%mor:	cconj|and pron|I-Prs-Nom-S1 verb|get-Fin-Ind-Pres-S1 adp|out det|the-Def-Art noun|peanut noun|butter-Acc .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|COMPOUND-PRT 5|7|DET 6|7|COMPOUND 7|3|OBJ 8|3|PUNCT
+*PAR:	and &=ges:spreading &+t prɛd@u [: spread] [* p:n] it on tə@u [: the] [* p:n] srændvə˞t@u [: sandwich] [* n:k] . 1143672_1147151
+%wor:	and 1143672_1143969 t 1143969_1144129 prɛd 1144129_1144709 it 1144709_1145169 on 1145169_1145510 tə 1145510_1146030 srændvə˞t 1146030_1147111 .
+%mor:	cconj|and verb|spread-Fin-Imp-S pron|it-Prs-Acc-S3 adp|on det|the-Def-Art noun|sandwich .
+%gra:	1|2|CC 2|0|ROOT 3|2|OBJ 4|6|CASE 5|6|DET 6|2|OBL 7|2|PUNCT
+*PAR:	&=ges:closing and crows [: close] [* p:w] it up . 1147295_1149270
+%wor:	and 1147311_1147631 crows 1147631_1148532 it 1148532_1148972 up 1148972_1149132 .
+%mor:	cconj|and verb|close-Fin-Imp-S pron|it-Prs-Acc-S3 adp|up .
+%gra:	1|2|CC 2|0|ROOT 3|2|OBJ 4|2|COMPOUND-PRT 5|2|PUNCT
+*PAR:	and &=ges:slicing ðɛnd@u [: then] [* p:n] cut it in half . 1149637_1152833
+%wor:	and 1149657_1150437 ðɛnd 1150437_1151078 cut 1151078_1151618 it 1151618_1152059 in 1152059_1152359 half 1152359_1152739 .
+%mor:	cconj|and adv|then verb|cut-Fin-Imp-S pron|it-Prs-Acc-S3 adp|in noun|half .
+%gra:	1|3|CC 2|3|ADVMOD 3|0|ROOT 4|3|OBJ 5|6|CASE 6|3|OBL 7|3|PUNCT
+*PAR:	and &=raises:hand I heat [: eat] [* p:w] it ! 1153280_1154713
+%wor:	and 1153280_1153980 I 1153980_1154281 heat 1154281_1154521 it 1154521_1154641 !
+%mor:	cconj|and pron|I-Prs-Nom-S1 verb|eat-Fin-Ind-Pres-S1 pron|it-Prs-Acc-S3 !
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*INV:	okay . 1155202_1155847
+%wor:	okay 1155202_1155562 .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	alright . 1155847_1157264
+%wor:	alright 1155847_1156243 .
+%mor:	intj|alright .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	www . 1159749_1162753
+%exp:	transition to BNT not transcribed
+%wor:	www 1159749_1162753 .
+@G:	BNT
+*PAR:	house . 1170425_1170775
+%wor:	house .
+%mor:	noun|house .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	comb . 1179118_1179879
+%wor:	comb 1179118_1179878 .
+%mor:	noun|comb .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-uh &+s &+t &+f &+s (.) &+f &+ch &+ch &=head:no toothbrush . 1181665_1183385
+%wor:	uh 1181665_1182281 s 1182281_1182441 t 1182441_1183042 f 1183042_1183222 s 1183222_1183262 f 1183262_1183385 ch ch toothbrush .
+%mor:	noun|toothbrush .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	ɔs^pɹoʊkpʊs@u [: octopus] [* n:k] . 1193608_1195749
+%wor:	ɔspɹoʊkpʊs 1193608_1195749 .
+%mor:	noun|octopus .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	(..) you wants [* m:+3s:a] me to xxx ? [+ exc] 1201413_1202634
+%wor:	you 1201413_1201855 wants 1201855_1202516 me 1202516_1202634 to xxx ?
+%mor:	pron|you-Prs-Nom-S2 verb|want-Fin-Ind-Pres-S3 pron|I-Prs-Acc-S1 part|to ?
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|XCOMP 5|2|PUNCT
+*INV:	if you will , sure . 1203948_1204513
+%wor:	if you 1203948_1203997 will 1203997_1204257 , sure 1204257_1204537 .
+%mor:	sconj|if pron|you-Prs-Nom-S2 aux|will-Fin-S cm|cm adj|sure-S1 .
+%gra:	1|3|MARK 2|3|NSUBJ 3|0|ROOT 4|5|PUNCT 5|3|CONJ 6|3|PUNCT
+*PAR:	+< okay . [+ exc] 1204513_1205013
+%wor:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	okay . [+ exc] 1205473_1205482
+%wor:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-uh bench . 1206028_1207521
+%wor:	uh 1206980_1207540 bench 1207540_1208020 .
+%mor:	noun|bench .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	pɔlkleɪnɹoʊ@u [: volcano] [* n:k] . 1207521_1214703
+%wor:	pɔlkleɪnɹoʊ 1207521_1214703 .
+%mor:	noun|volcano .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	kʊlnju@u [: canoe] [* n:k-ret] [//] &-uh &+kuln &=head:no no [//] kʊlnu@u [: canoe] [* n:k] . 1223087_1226208
+%wor:	kʊlnju 1224007_1225147 uh 1225147_1225708 kuln 1225708_1226208 no kʊlnu .
+%mor:	noun|canoe .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	beeper [: beaver] [* p:w] . 1227369_1233032
+%wor:	beeper .
+%mor:	propn|beaver .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	that's right . 1240092_1240592
+%wor:	that's 1240572_1240592 right .
+%mor:	pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adj|right-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*PAR:	beaver . 1240858_1241337
+%wor:	beaver 1240892_1241253 .
+%mor:	propn|beaver .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	you're good . 1241966_1242316
+%wor:	you're good .
+%mor:	pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 adj|good-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*PAR:	+< &-um kætʃtʊs@u [: cactus] [* p:n] . 1242662_1244068
+%wor:	um 1242662_1243555 kætʃtʊs 1243555_1244068 .
+%mor:	noun|cactus .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-uh hæməp@u [: hammock] [* p:n] +... 1250798_1253919
+%wor:	uh 1252305_1253426 hæməp 1253426_1253919 +...
+%mor:	noun|hammock +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	golly . [+ exc] 1254898_1255398
+%wor:	golly .
+%mor:	intj|golly .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	skɛθsoʊk^oʊp@u [: stethoscope] [* n:k] . 1257625_1263481
+%wor:	skɛθsoʊkoʊp 1257625_1263481 .
+%mor:	noun|stethoscope .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	junəntkɔɹn@u [: unicorn] [* n:k] . 1274249_1276031
+%wor:	junəntkɔɹn 1274289_1276031 .
+%mor:	noun|unicorn .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=sighs oh god . [+ exc] 1284778_1285309
+%wor:	oh 1284781_1285001 god 1285001_1285241 .
+%mor:	intj|oh propn|god .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*INV:	+< let me give you the first sound . 1285309_1285725
+%wor:	let 1285309_1285361 me 1285361_1285501 give 1285501_1285642 you 1285642_1285722 the 1285722_1285842 first 1285842_1286082 sound 1286082_1286322 .
+%mor:	verb|let-Fin-Imp-S pron|I-Prs-Acc-S1 verb|give-Inf-S pron|you-Prs-Acc-S2 det|the-Def-Art adj|first-S1 noun|sound-Acc .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|XCOMP 4|3|IOBJ 5|7|DET 6|7|AMOD 7|3|OBJ 8|1|PUNCT
+*PAR:	pod [: tripod] . 1285725_1288387
+%wor:	pod 1287764_1288387 .
+%mor:	noun|tripod .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=chuckles what is that &=taps:picture ? [+ exc] 1300300_1301621
+%wor:	what 1300340_1300700 is 1300700_1301121 that 1301121_1301541 ?
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 pron|that-Dem ?
+%gra:	1|0|ROOT 2|1|COP 3|1|NSUBJ 4|1|PUNCT
+*PAR:	&-uh sfɪŋk@u [: sphinx] [* p:n] ? 1301765_1309555
+%wor:	uh 1301765_1302623 sfɪŋk 1302623_1309555 ?
+%mor:	noun|sphinx ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=head:yes &=chuckles . [+ exc]
+%wor:	.
+*PAR:	palette . 1311379_1311879
+%wor:	palette 1311379_1311879 .
+%mor:	noun|palette .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	okay . 1312941_1312961
+%wor:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	okay . [+ exc] 1340841_1341341
+%wor:	okay 1340924_1341278 .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	www . 1356682_1426467
+%exp:	VNT not transcribed
+%wor:	www 1356682_1426467 .
+@G:	repetition
+*INV:	well (.) alright , the next thing we're gonna do is <repeat some> [//] have you repeat some things . 1618441_1624321
+%wor:	well 1618461_1620261 alright 1620261_1620522 , the 1620522_1620622 next 1620622_1620862 thing 1620862_1621002 we're 1621002_1621122 gonna 1621122_1621382 do 1621382_1621682 is 1621682_1622342 repeat 1622342_1622863 some 1622863_1623083 have 1623083_1623243 you 1623243_1623383 repeat 1623383_1623823 some 1623823_1624023 things 1624023_1624321 .
+%mor:	intj|well intj|alright cm|cm det|the-Def-Art adj|next-S1 noun|thing-Ger pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 verb|go-Part-Pres-S~part|to verb|do-Inf-S aux|be-Fin-Ind-Pres-S3 aux|have-Fin-Ind-S pron|you-Prs-Nom-S2 verb|repeat-Inf-S det|some-Def-Ind noun|thing-Plur-Acc .
+%gra:	1|15|DISCOURSE 2|15|DISCOURSE 3|2|PUNCT 4|6|DET 5|6|AMOD 6|15|NSUBJ-OUTER 7|9|NSUBJ 8|9|AUX 9|6|ACL-RELCL 10|11|MARK 11|9|XCOMP 12|15|COP 13|15|AUX 14|15|NSUBJ 15|0|ROOT 16|17|DET 17|15|OBJ 18|15|PUNCT
+*PAR:	okay . [+ exc] 1624781_1625190
+%wor:	okay 1624781_1625190 .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	okay . 1625781_1626039
+%wor:	okay 1625781_1625924 .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	&-um the first thing I'm gonna do is read you some lists of words . 1626366_1630667
+%wor:	um 1626692_1627405 the 1627405_1627505 first 1627505_1627765 thing 1627765_1627985 I'm 1627985_1628085 gonna 1628085_1628345 do 1628345_1628666 is 1628666_1628866 read 1628866_1629166 you 1629166_1629446 some 1629446_1629746 lists 1629746_1630086 of 1630086_1630226 words 1630226_1630626 .
+%mor:	det|the-Def-Art adj|first-S1 noun|thing-Ger pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S~part|to verb|do-Inf-S aux|be-Fin-Ind-Pres-S3 verb|read-Inf-S pron|you-Prs-Acc-S2 det|some-Def-Ind noun|list-Plur-Acc adp|of noun|word-Plur .
+%gra:	1|3|DET 2|3|AMOD 3|10|NSUBJ-OUTER 4|6|NSUBJ 5|6|AUX 6|3|ACL-RELCL 7|8|MARK 8|6|XCOMP 9|10|COP 10|0|ROOT 11|10|IOBJ 12|13|DET 13|10|OBJ 14|15|CASE 15|13|NMOD 16|10|PUNCT
+*INV:	it'll start with one word and then go up to two , three , four , five . 1630758_1635145
+%wor:	it'll 1630758_1630978 start 1630978_1631399 with 1631399_1631759 one 1631759_1632020 word 1632020_1632520 and 1632520_1632641 then 1632641_1632801 go 1632801_1632981 up 1632981_1633121 to 1633121_1633282 two 1633282_1633642 , three 1633642_1634123 , four 1634123_1634744 , five 1634744_1635145 .
+%mor:	pron|it-Prs-Nom-S3~aux|will-Fin-S verb|start-Inf-S adp|with num|one noun|word cconj|and adv|then verb|go-Inf-S adp|up adp|to num|two cm|cm num|three cm|cm num|four cm|cm num|five .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|NUMMOD 6|3|OBL 7|9|CC 8|9|ADVMOD 9|3|CONJ 10|9|COMPOUND-PRT 11|12|CASE 12|9|OBL 13|14|PUNCT 14|12|CONJ 15|16|PUNCT 16|12|CONJ 17|18|PUNCT 18|16|CONJ 19|3|PUNCT
+*INV:	and &-um all I want you to do is say exactly what I say in the order I say it (.) back to me . 1636200_1642258
+%wor:	and 1636207_1636547 um 1636547_1637208 all 1637208_1637449 I 1637449_1637489 want 1637489_1637709 you 1637709_1637829 to 1637829_1637970 do 1637970_1638190 is 1638190_1638350 say 1638350_1638510 exactly 1638510_1639031 what 1639031_1639332 I 1639332_1639452 say 1639452_1640013 in 1640013_1640133 the 1640133_1640353 order 1640353_1640874 I 1640874_1640995 say 1640995_1641255 it 1641255_1641756 back 1641756_1642056 to 1642056_1642136 me 1642136_1642197 .
+%mor:	cconj|and det|all-Def-Tot pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 pron|you-Prs-Acc-S2 part|to verb|do-Inf-S aux|be-Fin-Ind-Pres-S3 verb|say-Inf-S adv|exactly pron|what-Rel-S1 pron|I-Prs-Nom-S1 verb|say-Fin-Ind-Pres-S1 adp|in det|the-Def-Art noun|order pron|I-Prs-Nom-S1 verb|say-Fin-Ind-Pres-S1 pron|it-Prs-Acc-S3 adv|back adp|to pron|I-Prs-Acc-S1 .
+%gra:	1|9|CC 2|9|NSUBJ-OUTER 3|4|NSUBJ 4|2|ACL-RELCL 5|4|OBJ 6|7|MARK 7|4|XCOMP 8|9|COP 9|0|ROOT 10|11|ADVMOD 11|9|OBJ 12|13|NSUBJ 13|11|ACL-RELCL 14|16|CASE 15|16|DET 16|13|OBL 17|18|NSUBJ 18|9|PARATAXIS 19|18|OBJ 20|18|ADVMOD 21|22|CASE 22|18|OBL 23|9|PUNCT
+*PAR:	+< mkay &=head:yes . [+ exc] 1642258_1642758
+%wor:	mkay 1642258_1642758 .
+%mor:	intj|mkay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	and I can only say these lists once so listen carefully . 1642984_1647444
+%wor:	and 1643024_1643664 I 1643664_1643704 can 1643704_1643904 only 1643904_1644184 say 1644184_1644425 these 1644425_1644705 lists 1644705_1645245 once 1645245_1646166 so 1646166_1646726 listen 1646726_1647067 carefully 1647067_1647507 .
+%mor:	cconj|and pron|I-Prs-Nom-S1 aux|can-Fin-S adv|only verb|say-Inf-S det|this-Def-Dem-Plur noun|list-Plur-Acc adv|once adv|so verb|listen-Fin-Imp-S adv|carefully .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|7|DET 7|5|OBJ 8|5|ADVMOD 9|10|ADVMOD 10|5|PARATAXIS 11|10|ADVMOD 12|5|PUNCT
+*PAR:	+< okay [/] okay &=head:yes . [+ exc] 1647444_1647844
+%wor:	okay 1647527_1647647 okay 1647647_1647747 .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	let's try a couple for practice . 1647844_1649169
+%wor:	let's 1647844_1647967 try 1647967_1648207 a 1648207_1648267 couple 1648267_1648548 for 1648548_1648708 practice 1648708_1649169 .
+%mor:	verb|let-Fin-Imp-S~pron|we-Prs-Acc-P1 verb|try-Inf-S det|a-Ind-Art noun|couple-Acc adp|for noun|practice .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|XCOMP 4|5|DET 5|3|OBJ 6|7|CASE 7|5|NMOD 8|1|PUNCT
+*INV:	say duck@q . 1649849_1650746
+%wor:	say 1649849_1650349 duck 1650349_1650649 .
+%mor:	verb|say-Fin-Imp-S meta|duck .
+%gra:	1|0|ROOT 2|1|DEP 3|1|PUNCT
+*PAR:	duck . 1652431_1652931
+%wor:	duck 1652431_1652831 .
+%mor:	noun|duck .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	okay . 1653272_1653437
+%wor:	okay 1653272_1653437 .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	say bird@q , can@q . 1653952_1655574
+%wor:	say 1653952_1654272 bird 1654272_1655072 , can 1655072_1655473 .
+%mor:	verb|say-Fin-Imp-S meta|bird cm|cm meta|can .
+%gra:	1|0|ROOT 2|1|DEP 3|4|PUNCT 4|2|DEP 5|1|PUNCT
+*PAR:	pɝp@u [: bird] [* n:k] , can . 1656293_1657935
+%wor:	pɝp 1656293_1657454 , can 1657454_1657874 .
+%mor:	noun|bird cm|cm aux|can-Fin-S .
+%gra:	1|0|ROOT 2|3|PUNCT 3|1|PARATAXIS 4|1|PUNCT
+*INV:	okay . 1658557_1658707
+%wor:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	(..) food@q . 1669818_1670318
+%wor:	food 1669826_1670267 .
+%mor:	meta|food .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	food . 1671190_1671678
+%wor:	food 1671190_1671678 .
+%mor:	noun|food .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	food@q , sock@q . 1673060_1674799
+%wor:	food , sock .
+%mor:	meta|food cm|cm meta|sock .
+%gra:	1|0|ROOT 2|3|PUNCT 3|1|DEP 4|1|PUNCT
+*PAR:	food , &+ko chock [: sock] [* p:w] . 1676118_1678459
+%wor:	food , ko chock .
+%mor:	noun|food cm|cm noun|sock .
+%gra:	1|0|ROOT 2|3|PUNCT 3|1|CONJ 4|1|PUNCT
+*INV:	food@q , sock@q , night@q . 1683035_1685984
+%wor:	food , sock , night .
+%mor:	meta|food cm|cm meta|sock cm|cm meta|night .
+%gra:	1|0|ROOT 2|3|PUNCT 3|1|DEP 4|5|PUNCT 5|1|DEP 6|1|PUNCT
+*PAR:	food , &+k &+s &+f &+k chock [: sock] [* p:w] , &-uh (.) night . 1687311_1691875
+%wor:	food 1687331_1688272 , k 1688272_1688553 s 1688553_1688873 f 1688873_1689434 k 1689434_1690777 chock 1690777_1691298 , uh 1691298_1691358 night 1691358_1691458 .
+%mor:	noun|food cm|cm noun|sock cm|cm noun|night .
+%gra:	1|0|ROOT 2|3|PUNCT 3|1|CONJ 4|5|PUNCT 5|1|PARATAXIS 6|1|PUNCT
+*INV:	okay . 1696051_1696551
+%wor:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	food@q , sock@q , night@q , thumb@q . 1699430_1704410
+%wor:	food 1699450_1700891 , sock 1700891_1702473 , night 1702473_1703915 , thumb 1703915_1704255 .
+%mor:	meta|food cm|cm meta|sock cm|cm meta|night cm|cm meta|thumb .
+%gra:	1|0|ROOT 2|3|PUNCT 3|1|DEP 4|5|PUNCT 5|1|DEP 6|7|PUNCT 7|1|DEP 8|1|PUNCT
+*PAR:	food , s:ock , night , &+th &+f &=thumb:up thumb . 1706442_1713548
+%wor:	food 1706442_1708120 , sock 1708120_1710222 , night 1710222_1711884 , th 1711884_1711944 f 1711944_1713045 thumb 1713045_1713548 .
+%mor:	noun|food cm|cm noun|sock cm|cm noun|night cm|cm noun|thumb .
+%gra:	1|0|ROOT 2|3|PUNCT 3|1|CONJ 4|5|PUNCT 5|1|CONJ 6|7|PUNCT 7|1|PARATAXIS 8|1|PUNCT
+*INV:	food@q , sock@q , night@q , thumb@q , jail@q . 1718413_1725460
+%wor:	food 1718433_1720074 , sock 1720074_1721656 , night 1721656_1723377 , thumb 1723377_1724939 , jail 1724939_1725379 .
+%mor:	meta|food cm|cm meta|sock cm|cm meta|night cm|cm meta|thumb cm|cm meta|jail .
+%gra:	1|0|ROOT 2|3|PUNCT 3|1|DEP 4|5|PUNCT 5|1|DEP 6|7|PUNCT 7|1|DEP 8|9|PUNCT 9|1|DEP 10|1|PUNCT
+*PAR:	food , sock , night , &=thumb:up &+f thum:b , jail . 1727510_1736119
+%wor:	food 1727530_1728831 , sock 1728831_1730753 , night 1730753_1733217 , f 1733217_1733657 thumb 1733657_1735619 , jail 1735619_1736000 .
+%mor:	noun|food cm|cm noun|sock cm|cm noun|night cm|cm noun|thumb cm|cm noun|jail .
+%gra:	1|0|ROOT 2|3|PUNCT 3|1|CONJ 4|5|PUNCT 5|1|CONJ 6|7|PUNCT 7|1|LIST 8|9|PUNCT 9|1|LIST 10|1|PUNCT
+*INV:	food@q , sock@q , night@q , thumb@q , jail@q , rose@q . 1738405_1747334
+%wor:	food 1738425_1740086 , sock 1740086_1741748 , night 1741748_1743530 , thumb 1743530_1745251 , jail 1745251_1746833 , rose 1746833_1747313 .
+%mor:	meta|food cm|cm meta|sock cm|cm meta|night cm|cm meta|thumb cm|cm meta|jail cm|cm meta|rose .
+%gra:	1|0|ROOT 2|3|PUNCT 3|1|DEP 4|5|PUNCT 5|1|DEP 6|7|PUNCT 7|1|DEP 8|9|PUNCT 9|1|DEP 10|11|PUNCT 11|1|DEP 12|1|PUNCT
+*PAR:	food , sock , night , &=thumb:up thum:b , jail , rose . 1749451_1758269
+%wor:	food 1749491_1750533 , sock 1750533_1751715 , night 1751715_1753599 , thumb 1753599_1756144 , jail 1756144_1757747 , rose 1757747_1758269 .
+%mor:	noun|food cm|cm noun|sock cm|cm noun|night cm|cm noun|thumb cm|cm noun|jail cm|cm noun|rose .
+%gra:	1|0|ROOT 2|3|PUNCT 3|1|CONJ 4|5|PUNCT 5|1|CONJ 6|7|PUNCT 7|1|CONJ 8|9|PUNCT 9|1|LIST 10|11|PUNCT 11|1|LIST 12|1|PUNCT
+*INV:	food@q , sock@q , night@q , thumb@q , jail@q , rose@q , coin@q . 1760943_1770441
+%wor:	food 1760963_1762445 , sock 1762445_1763928 , night 1763928_1765631 , thumb 1765631_1767254 , jail 1767254_1768737 , rose 1768737_1769940 , coin 1769940_1770420 .
+%mor:	meta|food cm|cm meta|sock cm|cm meta|night cm|cm meta|thumb cm|cm meta|jail cm|cm meta|rose cm|cm meta|coin .
+%gra:	1|0|ROOT 2|3|PUNCT 3|1|DEP 4|5|PUNCT 5|1|DEP 6|7|PUNCT 7|1|DEP 8|9|PUNCT 9|1|DEP 10|11|PUNCT 11|1|DEP 12|13|PUNCT 13|1|DEP 14|1|PUNCT
+*PAR:	food , sɑpθ@u [: sock] [* p:n] , &+n &-uh night , jail , &-uh no [//] (.) two &=thumb:up &+f thumb , jail , rose , &=sighs (.) corn [: coin] [* p:w] ? 1772419_1798108
+%wor:	food 1772439_1773439 , sɑpθ 1773439_1774139 , n 1774139_1775600 uh 1775600_1776240 night 1776240_1779121 , jail 1779121_1782142 , uh 1782142_1782962 no 1782962_1785863 two 1785863_1787924 f 1787924_1787964 thumb 1787964_1789544 , jail 1789544_1790965 , rose 1790965_1797607 , corn 1797607_1798087 ?
+%mor:	noun|food cm|cm noun|sock cm|cm noun|night cm|cm noun|jail cm|cm num|two noun|thumb cm|cm noun|jail cm|cm noun|rose cm|cm noun|coin ?
+%gra:	1|0|ROOT 2|3|PUNCT 3|1|CONJ 4|5|PUNCT 5|1|CONJ 6|7|PUNCT 7|1|CONJ 8|10|PUNCT 9|10|NUMMOD 10|1|CONJ 11|12|PUNCT 12|1|CONJ 13|14|PUNCT 14|1|CONJ 15|16|PUNCT 16|1|LIST 17|1|PUNCT
+*INV:	&=chuckles one more . 1801259_1801639
+%wor:	one 1801299_1801399 more 1801399_1801579 .
+%mor:	num|one adj|more-Cmp-S1 .
+%gra:	1|2|NUMMOD 2|0|ROOT 3|2|PUNCT
+*INV:	food@q , sock@q , night@q , thumb@q , jail@q , rose@q , coin@q , witch@q . 1802661_1814197
+%wor:	food 1802661_1804102 , sock 1804102_1805544 , night 1805544_1807047 , thumb 1807047_1808609 , jail 1808609_1810411 , rose 1810411_1811993 , coin 1811993_1813696 , witch 1813696_1814096 .
+%mor:	meta|food cm|cm meta|sock cm|cm meta|night cm|cm meta|thumb cm|cm meta|jail cm|cm meta|rose cm|cm meta|coin cm|cm meta|witch .
+%gra:	1|0|ROOT 2|3|PUNCT 3|1|DEP 4|5|PUNCT 5|1|DEP 6|7|PUNCT 7|1|DEP 8|9|PUNCT 9|1|DEP 10|11|PUNCT 11|1|DEP 12|13|PUNCT 13|1|DEP 14|15|PUNCT 15|1|DEP 16|1|PUNCT
+*PAR:	food , (.) sock , (.) &=head:no night , &=thumb:up &+su (.) &+f &+th &+s thumb , jail , rose , coin , witch . 1816337_1841197
+%wor:	food 1816377_1820280 , sock 1820280_1827485 , night 1827485_1829567 , su 1829567_1830328 f 1830328_1830728 th 1830728_1831949 s 1831949_1832930 thumb 1832930_1834831 , jail 1834831_1836673 , rose 1836673_1838795 , coin 1838795_1840836 , witch 1840836_1841156 .
+%mor:	noun|food cm|cm noun|sock cm|cm noun|night cm|cm noun|thumb cm|cm noun|jail cm|cm noun|rose cm|cm noun|coin cm|cm noun|witch .
+%gra:	1|0|ROOT 2|3|PUNCT 3|1|CONJ 4|5|PUNCT 5|1|CONJ 6|7|PUNCT 7|1|CONJ 8|9|PUNCT 9|1|CONJ 10|11|PUNCT 11|1|CONJ 12|13|PUNCT 13|1|LIST 14|15|PUNCT 15|1|LIST 16|1|PUNCT
+*INV:	www . 1854237_2524365
+%exp:	remainder of repetition task not transcribed
+%wor:	www 1854237_2524365 .
+@End

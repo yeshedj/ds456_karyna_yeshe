@@ -1,0 +1,5 @@
+file,summary_source,concepts_in_transcript,concepts_in_summary,concept_recall,invented_concepts,invented_ids
+Baycrest10306a,summary_human,28,21,0.75,0,
+Baycrest10306a,summary_whisper,27,23,0.8148,1,MC01
+Baycrest10347a,summary_human,24,24,0.875,3,MC10;MC16;MC25
+Baycrest10347a,summary_whisper,29,17,0.5862,0,

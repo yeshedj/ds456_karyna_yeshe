@@ -1,21 +1,20 @@
 #!/usr/bin/env python3
 """Stage 5: yes / no / maybe comprehension questions.
 
-GPT reads ONE transcript at a time (the human one, then the Whisper one) and answers 16 questions with
+GPT reads ONE transcript at a time (the human one, then the Whisper one) and answers every question with
 yes / no / maybe:  yes = the text says so, no = the text contradicts it, maybe = not stated / unclear.
-14 content questions are each tied to one main concept of the rubric; 2 control questions can never be
-answered from a retelling, so the right answer is always "maybe" (a model that says yes is answering from
-memory of the fairy tale, not from the transcript).
+Each question has a segment, a type (SMI, SD, IMI, ID), the rubric concepts it relies on, and an expected
+answer (the key written in rubric_data.QUESTIONS).
 
 Does Whisper's transcript change what the model understands?
   agreement_whisper_vs_human   share of questions answered the same from both transcripts
   yes_no_flips                 questions where one gave yes and the other no (the serious disagreement)
-  accuracy_*_vs_key            answers vs an answer key, in this priority order:
-                                 1. gpt/comprehension_gold.csv (your own answers; columns file,question_id,gold)
-                                 2. "maybe" for the control questions
-                                 3. PROVISIONAL key from the main-concept coding of the human transcript
-                                    (AC/AI -> yes, IC/II -> no, AB -> maybe); needs concept_rubric.py first
-  control_pass_*               share of control questions answered "maybe" (should be 100%)
+  accuracy_*_vs_key            share of answers equal to the key. The key is the expected answer in
+                               rubric_data.QUESTIONS, unless gpt/comprehension_gold.csv (columns file,question_id,gold)
+                               gives your own answer for that recording.
+  accuracy_*_vs_key_covered    the same, only for questions whose linked concepts the speaker actually produced
+                               (coded AC or AI in the HUMAN transcript; needs concept_rubric.py first). A wrong
+                               answer on an uncovered question is the speaker's omission, not a comprehension error.
 
 Outputs (gpt/)
   comprehension_answers.csv      every answer, with its evidence quote and evidence_verified
@@ -32,13 +31,12 @@ from common import (add_gpt_args, ask_json, get_client, index_dir, numbered, PRI
 from concept_rubric import eff, verified
 
 ANS_FIELDS = ["file", "source", "question_id", "segment", "question_type", "concept_ids", "question", "answer", "evidence", "evidence_verified", "model"]
-QINFO = {q[0]: {"mc": q[1], "expected": q[2], "text": q[3]} for q in rd.QUESTIONS}
+QINFO = {q[0]: {"segment": q[1], "type": q[2], "concepts": q[3], "expected": q[4], "text": q[5]} for q in rd.QUESTIONS}
 QIDS = [q[0] for q in rd.QUESTIONS]
-CONTROLS = [q for q in QIDS if QINFO[q]["expected"]]
 
 
 def ask_questions(client, model, text, temperature):
-    qlist = [{"id": q[0], "question": q[3]} for q in rd.QUESTIONS]
+    qlist = [{"id": q[0], "question": q[5]} for q in rd.QUESTIONS]
     data = ask_json(client, model, rd.QA_PROMPT,
                     "QUESTIONS:\n" + json.dumps(qlist, indent=1) + "\n\nTEXT:\n" + numbered(text), temperature)
     return {x.get("id"): x for x in data.get("answers", []) if isinstance(x, dict)}
@@ -53,7 +51,7 @@ def run(a):
         sys.exit("No matching human/Whisper transcript pairs found.")
     if a.dry_run:
         print(f"--- DRY RUN: would ask {len(QIDS)} questions about each of {len(items)} transcripts.\n")
-        return print(rd.QA_PROMPT + "\n\n" + "\n".join(f"{q[0]}: {q[3]}" for q in rd.QUESTIONS))
+        return print(rd.QA_PROMPT + "\n\n" + "\n".join(f"{q[0]}: {q[5]}" for q in rd.QUESTIONS))
 
     print(PRIVACY_NOTE)
     client = get_client()
@@ -72,7 +70,8 @@ def run(a):
             ans = str(x.get("answer", "maybe")).strip().lower()
             ans = ans if ans in rd.ANSWERS else "maybe"
             ev = x.get("evidence", "") or ""
-            rows.append({"file": k, "source": s, "question_id": q[0], "question": q[3], "answer": ans,
+            rows.append({"file": k, "source": s, "question_id": q[0], "segment": q[1], "question_type": q[2],
+                         "concept_ids": ";".join(str(c) for c in q[3]), "question": q[5], "answer": ans,
                          "evidence": ev, "evidence_verified": verified(ev, text) if ans != "maybe" else "",
                          "model": a.model})
         write_csv(out, rows, ANS_FIELDS)
@@ -82,26 +81,32 @@ def run(a):
 # ---------------------------------------------------------------------------
 
 
-def build_key(gpt_dir, files):
-    key = {}
-    for r in read_csv(f"{gpt_dir}/mssg_concepts.csv"):            # provisional, from the human transcript
-        if r["source"] == "human":
-            for qid, q in QINFO.items():
-                if q["mc"] and r["concept_id"] == f"MC{q['mc']:02d}":
-                    c = eff(r, "code")
-                    key[(r["file"], qid)] = "yes" if c in ("AC", "AI") else "no" if c in ("IC", "II") else "maybe"
-    for f in files:                                               # controls
-        for qid in CONTROLS:
-            key[(f, qid)] = QINFO[qid]["expected"]
-    for r in read_csv(f"{gpt_dir}/comprehension_gold.csv"):       # your own answers win
+def build_key(gpt_dir):
+    """Own answers from comprehension_gold.csv override the expected answers in rubric_data.QUESTIONS."""
+    gold = {}
+    for r in read_csv(f"{gpt_dir}/comprehension_gold.csv"):
         g = (r.get("gold") or "").strip().lower()
         if g in rd.ANSWERS:
-            key[(r["file"], r["question_id"])] = g
-    return key
+            gold[(r["file"], r["question_id"])] = g
+    return gold
+
+
+def covered_questions(gpt_dir):
+    """{file: set of question ids whose linked concepts are ALL produced (AC/AI) in the human transcript}."""
+    present = {}
+    for r in read_csv(f"{gpt_dir}/mssg_concepts.csv"):
+        if r["source"] == "human" and eff(r, "code") in ("AC", "AI"):
+            present.setdefault(r["file"], set()).add(r["concept_id"])
+    return {f: {q for q, i in QINFO.items() if i["concepts"] and all(f"MC{c:02d}" in ids for c in i["concepts"])}
+            for f, ids in present.items()}
 
 
 def rate(num, den):
     return round(num / den, 4) if den else ""
+
+
+def pct(x):
+    return "n/a" if x == "" else f"{x:.0%}"
 
 
 def report(gpt_dir):
@@ -111,37 +116,53 @@ def report(gpt_dir):
     ans = {(r["file"], r["source"], r["question_id"]): r["answer"] for r in rows}
     have = {(r["file"], r["source"]) for r in rows}
     files = sorted(f for f, s in have if s == "human" and (f, "whisper") in have)
-    key = build_key(gpt_dir, files)
+    gold, cov = build_key(gpt_dir), covered_questions(gpt_dir)
+    key = lambda f, q: gold.get((f, q), QINFO[q]["expected"])
 
-    out = []
+    def stats(f, qs):
+        return {"agreement_whisper_vs_human": rate(sum(ans[(f, "human", q)] == ans[(f, "whisper", q)] for q in qs), len(qs)),
+                "yes_no_flips": sum({ans[(f, "human", q)], ans[(f, "whisper", q)]} == {"yes", "no"} for q in qs),
+                "accuracy_human_vs_key": rate(sum(ans[(f, "human", q)] == key(f, q) for q in qs), len(qs)),
+                "accuracy_whisper_vs_key": rate(sum(ans[(f, "whisper", q)] == key(f, q) for q in qs), len(qs))}
+
+    out, bytype = [], {}
     for f in files:
-        h = [ans[(f, "human", q)] for q in QIDS]
-        w = [ans[(f, "whisper", q)] for q in QIDS]
-        keyed = [q for q in QIDS if (f, q) in key]
-        out.append({
-            "file": f, "n_questions": len(QIDS),
-            "agreement_whisper_vs_human": rate(sum(a == b for a, b in zip(h, w)), len(QIDS)),
-            "yes_no_flips": sum({a, b} == {"yes", "no"} for a, b in zip(h, w)),
-            "n_keyed": len(keyed),
-            "accuracy_human_vs_key": rate(sum(ans[(f, "human", q)] == key[(f, q)] for q in keyed), len(keyed)),
-            "accuracy_whisper_vs_key": rate(sum(ans[(f, "whisper", q)] == key[(f, q)] for q in keyed), len(keyed)),
-            "control_pass_human": rate(sum(ans[(f, "human", q)] == "maybe" for q in CONTROLS), len(CONTROLS)),
-            "control_pass_whisper": rate(sum(ans[(f, "whisper", q)] == "maybe" for q in CONTROLS), len(CONTROLS)),
-            "disagreeing_questions": ";".join(q for q, a, b in zip(QIDS, h, w) if a != b)})
+        c = [q for q in QIDS if q in cov.get(f, set())]
+        row = {"file": f, "n_questions": len(QIDS), **stats(f, QIDS), "n_covered": len(c)}
+        cs = stats(f, c)
+        row["accuracy_human_vs_key_covered"] = cs["accuracy_human_vs_key"]
+        row["accuracy_whisper_vs_key_covered"] = cs["accuracy_whisper_vs_key"]
+        row["disagreeing_questions"] = ";".join(q for q in QIDS if ans[(f, "human", q)] != ans[(f, "whisper", q)])
+        out.append(row)
     write_csv(f"{gpt_dir}/comprehension_comparison.csv", out)
 
-    print(f"\n{'file':<22}{'agree':>7}{'flips':>7}{'acc human':>11}{'acc whisper':>13}{'controls':>10}")
+    types = sorted({i["type"] for i in QINFO.values()}, key=lambda t: ["SMI", "SD", "IMI", "ID"].index(t) if t in ("SMI", "SD", "IMI", "ID") else 9)
+    bt = []
+    for t in types:
+        qs = [q for q in QIDS if QINFO[q]["type"] == t]
+        n = len(files) * len(qs)
+        agree = sum(ans[(f, "human", q)] == ans[(f, "whisper", q)] for f in files for q in qs)
+        flips = sum({ans[(f, "human", q)], ans[(f, "whisper", q)]} == {"yes", "no"} for f in files for q in qs)
+        ah = sum(ans[(f, "human", q)] == key(f, q) for f in files for q in qs)
+        aw = sum(ans[(f, "whisper", q)] == key(f, q) for f in files for q in qs)
+        bt.append({"type": t, "n_answers": n, "agreement_whisper_vs_human": rate(agree, n), "yes_no_flips": flips,
+                   "accuracy_human_vs_key": rate(ah, n), "accuracy_whisper_vs_key": rate(aw, n)})
+    write_csv(f"{gpt_dir}/comprehension_by_type.csv", bt)
+
+    print(f"\n{'file':<22}{'agree':>7}{'flips':>7}{'acc human':>11}{'acc whisper':>13}{'covered':>9}")
     for r in out:
-        print(f"{r['file']:<22}{(r['agreement_whisper_vs_human'] or 0):>7.0%}{r['yes_no_flips']:>7}"
-              f"{(r['accuracy_human_vs_key'] or 0):>11.0%}{(r['accuracy_whisper_vs_key'] or 0):>13.0%}"
-              f"{(r['control_pass_whisper'] or 0):>10.0%}")
-    if not any(k[1] not in CONTROLS for k in key):
-        print("\nOnly control questions have a key. Run concept_rubric.py (or add comprehension_gold.csv) "
-              "to get accuracy on the content questions.")
+        print(f"{r['file']:<22}{pct(r['agreement_whisper_vs_human']):>7}{r['yes_no_flips']:>7}"
+              f"{pct(r['accuracy_human_vs_key']):>11}{pct(r['accuracy_whisper_vs_key']):>13}{r['n_covered']:>9}")
+    print(f"\n{'type':<8}{'agree':>7}{'flips':>7}{'acc human':>11}{'acc whisper':>13}")
+    for r in bt:
+        print(f"{r['type']:<8}{pct(r['agreement_whisper_vs_human']):>7}{r['yes_no_flips']:>7}"
+              f"{pct(r['accuracy_human_vs_key']):>11}{pct(r['accuracy_whisper_vs_key']):>13}")
+    if not cov:
+        print("\n'covered' is 0 because gpt/mssg_concepts.csv has no human-transcript concept codes yet (run concept_rubric.py).")
     unv = sum(r["evidence_verified"] in ("False", False) for r in rows)
     if unv:
         print(f"WARNING: {unv} evidence quotes were not found in their transcripts.")
-    print(f"Saved comprehension_comparison.csv in {gpt_dir}/")
+    print(f"Saved comprehension_comparison.csv and comprehension_by_type.csv in {gpt_dir}/")
 
 
 def main():

@@ -1,0 +1,5 @@
+type,n_answers,agreement_whisper_vs_human,yes_no_flips,accuracy_human_vs_key,accuracy_whisper_vs_key
+SMI,80,0.85,2,0.5625,0.5875
+SD,80,0.8625,3,0.375,0.3875
+IMI,80,0.9625,0,0.6375,0.625
+ID,80,0.8625,0,0.6375,0.6125

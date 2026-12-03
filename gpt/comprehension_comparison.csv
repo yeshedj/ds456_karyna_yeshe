@@ -1,3 +1,11 @@
-file,n_questions,agreement_whisper_vs_human,yes_no_flips,n_keyed,accuracy_human_vs_key,accuracy_whisper_vs_key,control_pass_human,control_pass_whisper,disagreeing_questions
-Baycrest10306a,32,1.0,0,32,0.0,0.0,1.0,1.0,
-Baycrest10347a,32,1.0,0,32,0.0,0.0,1.0,1.0,
+file,n_questions,agreement_whisper_vs_human,yes_no_flips,accuracy_human_vs_key,accuracy_whisper_vs_key,n_covered,accuracy_human_vs_key_covered,accuracy_whisper_vs_key_covered,disagreeing_questions
+Baycrest10306a,32,0.8125,1,0.7188,0.75,30,0.7333,0.7667,Q03;Q10;Q12;Q25;Q27;Q28
+Baycrest10347a,32,0.8438,2,0.75,0.8125,23,0.8261,0.8696,Q05;Q06;Q12;Q13;Q28
+Baycrest10599a,32,1.0,0,0.7812,0.7812,30,0.8,0.8,
+Baycrest10631a,32,0.8125,1,0.5312,0.375,19,0.6316,0.4737,Q05;Q14;Q16;Q20;Q25;Q28
+Baycrest10668a,32,0.875,0,0.375,0.5,7,0.4286,0.7143,Q01;Q03;Q08;Q23
+NEURAL-2-122-1,32,0.8438,1,0.5938,0.5625,19,0.5789,0.4737,Q02;Q03;Q11;Q12;Q14
+adler22a,32,0.9062,0,0.25,0.2812,8,0.125,0.125,Q02;Q25;Q28
+elman04a,32,0.875,0,0.6875,0.6562,28,0.7143,0.6786,Q06;Q14;Q15;Q25
+fridriksson11a,32,0.9062,0,0.5625,0.5312,10,0.8,0.8,Q06;Q21;Q28
+kansas03,32,0.9688,0,0.2812,0.2812,5,0.2,0.2,Q25

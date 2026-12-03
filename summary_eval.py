@@ -31,13 +31,13 @@ Run order: summarize -> rubric -> summary_eval  (coverage needs the rubric codes
 import argparse
 import sys
 
-import Other.config as config
+import config
 import prompts
 import rubric_data as rd
-from Other.common import (add_gpt_args, ask_json, get_client, index_dir, lcs_scores, normalize, PRIVACY_NOTE,
+from common import (add_gpt_args, ask_json, get_client, index_dir, lcs_scores, normalize, PRIVACY_NOTE,
                     read_csv, read_text, write_csv)
-from Other.concept_rubric import group_rows, present, verified
-from Other.evaluate_transcripts import STOP
+from concept_rubric import group_rows, present, verified
+from evaluate_transcripts import STOP
 
 CLAIM_FIELDS = ["file", "source", "claim_id", "claim", "verdict", "evidence", "evidence_verified",
                 "note", "human_verdict"]

@@ -23,7 +23,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-import Other.config as config
+import config
 
 PY = sys.executable
 STAGES = ["clean", "trim", "transcribe", "transcripts", "summarize", "rubric", "summary_eval", "questions", "report"]

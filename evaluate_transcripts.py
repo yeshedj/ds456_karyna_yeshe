@@ -28,8 +28,8 @@ import argparse
 import statistics
 from collections import Counter
 
-import Other.config as config
-from Other.common import (align, jaccard, lcs_scores, load_groups, load_pairs, normalize, read_text, write_csv)
+import config
+from common import (align, jaccard, lcs_scores, load_groups, load_pairs, normalize, read_text, write_csv)
 
 STOP = set("""a an the and or but if so then than that this these those of in on at to for from by with
 as is are was were be been being am do does did have has had i you he she it we they me him her us them

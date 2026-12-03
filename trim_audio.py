@@ -29,8 +29,8 @@ import sys
 import tempfile
 from pathlib import Path
 
-import Other.config as config
-import Other.transcription_script as ts        # load_text, parse_chat, gem_matches, process_transcript, base_name
+import config
+import transcription_script as ts        # load_text, parse_chat, gem_matches, process_transcript, base_name
 
 AUDIO_CUT_DIR = getattr(config, "AUDIO_CUT_DIR", config.ROOT / "audio_cinderella")
 TS = re.compile(r"(\d+)_(\d+)")

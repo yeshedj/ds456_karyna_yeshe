@@ -7,7 +7,7 @@ import sys
 import time
 from pathlib import Path
 
-import Other.config as config
+import config
 
 # --------------------------------------------------------------------------
 # Files

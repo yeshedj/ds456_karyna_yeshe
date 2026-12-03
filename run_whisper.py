@@ -18,8 +18,8 @@ import argparse
 import sys
 from pathlib import Path
 
-import Other.config as config
-from Other.common import read_text  # noqa: F401  (kept for symmetry with other stages)
+import config
+from common import read_text  # noqa: F401  (kept for symmetry with other stages)
 
 
 def transcribe_local(model_size):
@@ -39,7 +39,7 @@ def transcribe_local(model_size):
 
 
 def transcribe_api():
-    from Other.common import get_client
+    from common import get_client
     client = get_client()
 
     def run(path):

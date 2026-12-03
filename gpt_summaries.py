@@ -13,7 +13,7 @@ import argparse
 import sys
 
 import rubric_data as rd
-from Other.common import add_gpt_args, ask, get_client, index_dir, PRIVACY_NOTE, read_csv, read_text, write_csv
+from common import add_gpt_args, ask, get_client, index_dir, PRIVACY_NOTE, read_csv, read_text, write_csv
 
 FIELDS = ["file", "source", "transcript_words", "model", "summary"]
 

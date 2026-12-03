@@ -22,10 +22,10 @@ Outputs (gpt/)
 import argparse
 import sys
 
-import Other.config as config
+import config
 import prompts
 import rubric_data as rd
-from Other.common import (add_gpt_args, ask_json, get_client, index_dir, normalize, numbered, PRIVACY_NOTE,
+from common import (add_gpt_args, ask_json, get_client, index_dir, normalize, numbered, PRIVACY_NOTE,
                     read_csv, read_text, write_csv)
 
 DETAIL_FIELDS = ["file", "source", "concept_id", "concept", "code", "mc_points", "evidence",

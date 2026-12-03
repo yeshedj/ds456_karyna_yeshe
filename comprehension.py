@@ -27,9 +27,9 @@ import json
 import sys
 
 import rubric_data as rd
-from Other.common import (add_gpt_args, ask_json, get_client, index_dir, numbered, PRIVACY_NOTE, read_csv,
+from common import (add_gpt_args, ask_json, get_client, index_dir, numbered, PRIVACY_NOTE, read_csv,
                     read_text, write_csv)
-from Other.concept_rubric import eff, verified
+from concept_rubric import eff, verified
 
 ANS_FIELDS = ["file", "source", "question_id", "segment", "question_type", "concept_ids", "question", "answer", "evidence", "evidence_verified", "model"]
 QINFO = {q[0]: {"mc": q[1], "expected": q[2], "text": q[3]} for q in rd.QUESTIONS}

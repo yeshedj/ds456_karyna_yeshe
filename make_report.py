@@ -10,8 +10,8 @@ import os
 import statistics
 from datetime import date
 
-import Other.config as config
-from Other.common import load_groups, read_csv
+import config
+from common import load_groups, read_csv
 
 
 def mean(rows, col):

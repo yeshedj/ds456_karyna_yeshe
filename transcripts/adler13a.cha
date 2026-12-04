@@ -1,0 +1,1461 @@
+@UTF8
+@PID:	11312/t-00017839-1
+@Begin
+@Languages:	eng
+@Participants:	INV Investigator, PAR Participant
+@ID:	eng|Adler|INV|||||Investigator|||
+@ID:	eng|Adler|PAR|52;04.|male|Broca||Participant||55.8|
+@Comment:	[ba3 morphotag | engine=stanza-1.11.1 ; lang=eng | 2026-05-07T07:26:45-04:00]
+@Media:	adler13a, video
+@G:	Speech
+*INV:	I'm gonna be asking you to do some talking . 160_2183
+%mor:	pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S~part|to aux|be-Inf-S verb|ask-Part-Pres-S pron|you-Prs-Acc-S2 part|to verb|do-Inf-S det|some-Def-Ind noun|talking-Acc-Ger .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|MARK 5|6|AUX 6|3|XCOMP 7|6|IOBJ 8|9|MARK 9|6|XCOMP 10|11|DET 11|9|OBJ 12|3|PUNCT
+*INV:	how do you think your speech is these days ? 2701_4471
+%mor:	adv|how aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|think-Inf-S pron|your-Prs-Gen-S2 noun|speech aux|be-Fin-Ind-Pres-S3 det|this-Def-Dem-Plur noun|day-Plur ?
+%gra:	1|4|ADVMOD 2|4|AUX 3|4|NSUBJ 4|0|ROOT 5|6|NMOD-POSS 6|9|NSUBJ 7|9|COP 8|9|DET 9|4|CCOMP 10|4|PUNCT
+*PAR:	&=ges:thumbs_down yes I know &=head:no . 7436_8559
+%mor:	intj|yes pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*PAR:	&-um (.) &-uh (.) &-uh (.) very (.) &-um (.) very +... 9333_22723
+%mor:	adv|very adv|very +...
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|PUNCT
+*PAR:	I know [/] know [/] know &=taps:table . 26166_27804
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*INV:	take your time . 28088_28507
+%mor:	verb|take-Fin-Imp-S pron|your-Prs-Gen-S2 noun|time-Acc .
+%gra:	1|0|ROOT 2|3|NMOD-POSS 3|1|OBJ 4|1|PUNCT
+*PAR:	oh . 31220_31720
+%mor:	intj|oh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	good ? 32980_33443
+%mor:	adj|good-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	yes &=ges:thumbs_up . 33701_34201
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	and [/] and I (.) &-um +... 35722_39342
+%mor:	cconj|and pron|I-Prs-Nom-S1 +...
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*PAR:	&=head:no I don't know &=taps:table . 43445_43799
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	&=ges:unsure I don't know . 44686_45058
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*INV:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	Stroke
+*INV:	do you remember when you had your stroke ? 46286_48070
+%mor:	aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|remember-Inf-S adv|when pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Past-S2-irr pron|your-Prs-Gen-S2 noun|stroke-Acc ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|6|ADVMOD 5|6|NSUBJ 6|3|ADVCL 7|8|NMOD-POSS 8|6|OBJ 9|3|PUNCT
+*PAR:	yes &=head:yes . 48467_48967
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	can you tell me about it ? 49748_50889
+%mor:	aux|can-Fin-S pron|you-Prs-Nom-S2 verb|tell-Inf-S pron|I-Prs-Acc-S1 adp|about pron|it-Prs-Acc-S3 ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|IOBJ 5|6|CASE 6|3|OBL 7|3|PUNCT
+*PAR:	March [//] April +//. 52816_54358
+%mor:	propn|April +//.
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	no &=head:no . 54899_55270
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	March [//] April +... 56722_58364
+%mor:	propn|April +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=sighs April two thousand (.) &+f (.) &+n &+s +//. 64115_66798
+%mor:	propn|April num|two num|thousand +//.
+%gra:	1|0|ROOT 2|3|COMPOUND 3|1|NUMMOD 4|1|PUNCT
+*PAR:	&=head:shake no . 74258_74558
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um (.) ayayayayay [: ayayay] . 75779_79982
+%mor:	propn|ayayay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	(.) March two thousand five . 84287_90163
+%mor:	propn|March num|two num|thousand num|five .
+%gra:	1|0|ROOT 2|3|COMPOUND 3|1|NUMMOD 4|1|APPOS 5|1|PUNCT
+*PAR:	&*INV:xxx yes &=head:yes . 90912_90973
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	what do you remember about it ? 92901_94470
+%mor:	pron|what-Int-S1 aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|remember-Inf-S adp|about pron|it-Prs-Acc-S3 ?
+%gra:	1|4|OBJ 2|4|AUX 3|4|NSUBJ 4|0|ROOT 5|6|CASE 6|4|OBL 7|4|PUNCT
+*PAR:	oh , &=sighs &=head:no I don't know . 96005_98046
+%mor:	intj|oh cm|cm pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|6|DISCOURSE 2|1|PUNCT 3|6|NSUBJ 4|6|AUX 5|6|ADVMOD 6|0|ROOT 7|6|PUNCT
+*PAR:	I know (.) night &=hand:raise &=ges:sleep &=snores yes . 99069_105930
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 noun|night-Acc intj|yes .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|DISCOURSE 5|2|PUNCT
+*PAR:	yeah , I know &=shrugs . 106498_107179
+%mor:	intj|yeah cm|cm pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*PAR:	and &-um &-um &-um &-um +... 108310_118038
+%mor:	cconj|and +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	damn &=head:no &=laughs . 119199_119520
+%mor:	intj|damn .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um (.) &=ges:two two weeks &=ges:three &=head:no &=hand:no no no no . 123684_133254
+%mor:	num|two noun|week-Plur intj|no intj|no intj|no .
+%gra:	1|2|NUMMOD 2|0|ROOT 3|2|DISCOURSE 4|2|DISCOURSE 5|2|DISCOURSE 6|2|PUNCT
+*PAR:	&=ges:sleep &=ges:dead yeah &=head:yes yes . 136832_138405
+%mor:	intj|yeah intj|yes .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*PAR:	and &-um +"/. 139814_140501
+%mor:	cconj|and +"/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" oh , wow &=looks:around . 140917_142556
+%mor:	intj|oh cm|cm intj|wow .
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|PUNCT
+*PAR:	+" I don't know &=shrugs . 143999_144569
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	+" I don't know &=shrugs . 145780_146432
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	+" what ? 147481_147924
+%mor:	pron|what-Int-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" what &=ges:unsure ? 148542_148918
+%mor:	pron|what-Int-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	and &-um (.) æmbəlænts@u [: ambulance] [* p:n] . 149983_153506
+%mor:	cconj|and noun|ambulance .
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*PAR:	+" &+wha &=ges:unsure what ? 155588_155937
+%mor:	pron|what-Int-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" what ? 156429_156842
+%mor:	pron|what-Int-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" what ? 157770_158107
+%mor:	pron|what-Int-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" I know &=shrugs . 158530_159106
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	+" I don't know &=shrugs . 160332_160973
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	+" okay , &=head:yes &=hand:wave yeah [/] yeah [/] yeah &=imit:talk . 161825_163906
+%mor:	intj|okay cm|cm intj|yeah .
+%gra:	1|0|ROOT 2|3|PUNCT 3|1|DISCOURSE 4|1|PUNCT
+*PAR:	and &-um okay (.) &-um (.) &-um &=sighs xxx . 165207_167429
+%mor:	cconj|and intj|okay .
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*INV:	tell me about your recovery &=coughs . 176777_177978
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 adp|about pron|your-Prs-Gen-S2 noun|recovery .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|CASE 4|5|NMOD-POSS 5|1|OBL 6|1|PUNCT
+*INV:	what kinds of things have you done <to try> [>] to get better since your stroke ? 178721_181981
+%mor:	det|what-Def-Int noun|kind-Plur-Acc adp|of noun|thing-Plur aux|have-Fin-Ind-Pres-P3 pron|you-Prs-Nom-S2 verb|do-Part-Past-S-irr part|to verb|try-Inf-S part|to verb|get-Inf-S adj|good-Cmp-S1 adp|since pron|your-Prs-Gen-S2 noun|stroke ?
+%gra:	1|2|DET 2|7|OBJ 3|4|CASE 4|2|NMOD 5|7|AUX 6|7|NSUBJ 7|0|ROOT 8|9|MARK 9|7|ADVCL 10|11|MARK 11|9|XCOMP 12|11|XCOMP 13|15|CASE 14|15|NMOD-POSS 15|11|OBL 16|7|PUNCT
+*PAR:	yeah [<] .
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	yes . 182723_183043
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-uh woman yes &=hand:out &-um +"/. 183623_188059
+%mor:	noun|woman intj|yes +"/.
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*PAR:	+" okay &=ges:come xxx . 188446_188867
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" what &=shrugs ? 190047_190350
+%mor:	pron|what-Int-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" &=ges:walk walking . 191307_191800
+%mor:	noun|walking-Ger .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" wow [/] wow . 192808_193470
+%mor:	intj|wow .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	okay &=ges:walk &=imit:walk . 194729_195090
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" &=sighs wow . 200279_200779
+%mor:	intj|wow .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	yes . 202160_202609
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=ges:walk walking later &=ges:walk walking [/] walking [/] walking [/] walking . 203961_210983
+%mor:	verb|walk-Part-Pres-S adv|late noun|walking-Acc-Ger .
+%gra:	1|0|ROOT 2|3|ADVMOD 3|1|OBJ 4|1|PUNCT
+*PAR:	&-um speech &=hand:mouth . 211747_214489
+%mor:	noun|speech .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=ges:unsure I don't know . 217512_217949
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	&=laughs I don't know . 218893_219534
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	&-um (.) &-uh &+w yes &=hold:arm yes &=touch:arm <ɑɪnd@u [: and] [* p:n] arm a leg> [//] &=points:leg arm &=ges:arm and leg &=ges:leg . 221032_234022
+%mor:	intj|yes intj|yes noun|arm cconj|and noun|leg .
+%gra:	1|3|DISCOURSE 2|3|DISCOURSE 3|0|ROOT 4|5|CC 5|3|CONJ 6|3|PUNCT
+*PAR:	yes , &-um (.) and &-uh &=touches:head &+pla &+pr &+k (..) trauma . 235513_240718
+%mor:	intj|yes cm|cm cconj|and noun|trauma .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|CC 4|0|ROOT 5|4|PUNCT
+*PAR:	yeah &=laughs .
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	Important_Event
+*INV:	I'm gonna ask you to do a few more things where you needta talk . 253921_256971
+%mor:	pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S~part|to verb|ask-Inf-S pron|you-Prs-Acc-S2 part|to verb|do-Inf-S det|a-Ind-Art adj|few-S1 adj|more-Cmp-S1 noun|thing-Plur-Acc adv|where pron|you-Prs-Nom-S2 verb|needta-Fin-Ind-Pres-S2 verb|talk-Inf-S .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|IOBJ 7|8|MARK 8|5|XCOMP 9|12|DET 10|12|AMOD 11|12|AMOD 12|8|OBJ 13|15|ADVMOD 14|15|NSUBJ 15|12|ACL-RELCL 16|15|XCOMP 17|3|PUNCT
+*INV:	please talk as much as you can about each of them because we're really interested in knowing about your language . 257605_262650
+%mor:	intj|please verb|talk-Fin-Imp-S adv|as adj|much-S1 sconj|as pron|you-Prs-Nom-S2 aux|can-Fin-S adp|about det|each-Def-Tot adp|of pron|they-Prs-Acc-P3 sconj|because pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 adv|really adj|interested-S1 sconj|in verb|know-Part-Pres-S adp|about pron|your-Prs-Gen-S2 noun|language .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|4|ADVMOD 4|2|ADVMOD 5|7|MARK 6|7|NSUBJ 7|4|ADVCL 8|9|CASE 9|7|OBL 10|11|CASE 11|9|NMOD 12|16|MARK 13|16|NSUBJ 14|16|COP 15|16|ADVMOD 16|2|ADVCL 17|18|MARK 18|16|ADVCL 19|21|CASE 20|21|NMOD-POSS 21|18|OBL 22|2|PUNCT
+*INV:	so , thinking back can you tell me a story about something important that happened to you in your life ? 264533_272183
+%mor:	adv|so cm|cm verb|think-Part-Pres-S adv|back aux|can-Fin-S pron|you-Prs-Nom-S2 verb|tell-Inf-S pron|I-Prs-Acc-S1 det|a-Ind-Art noun|story-Acc adp|about pron|something-Ind-S1 adj|important-S1 pron|that-Rel verb|happen-Fin-Ind-Past-S3 adp|to pron|you-Prs-Acc-S2 adp|in pron|your-Prs-Gen-S2 noun|life ?
+%gra:	1|7|DISCOURSE 2|1|PUNCT 3|7|ADVCL 4|3|ADVMOD 5|7|AUX 6|7|NSUBJ 7|0|ROOT 8|7|IOBJ 9|10|DET 10|7|OBJ 11|12|CASE 12|10|NMOD 13|12|AMOD 14|15|NSUBJ 15|12|ACL-RELCL 16|17|CASE 17|15|OBL 18|20|CASE 19|20|NMOD-POSS 20|15|OBL 21|7|PUNCT
+*INV:	could be happy or sad <or from any> [>] time when you were a kid or more recently . 272756_277882
+%mor:	aux|could-Fin-S aux|be-Inf-S adj|happy-S1 cconj|or adj|sad-S1 cconj|or adp|from det|any-Def-Ind noun|time adv|when pron|you-Prs-Nom-S2 aux|be-Fin-Ind-Past-S2-irr det|a-Ind-Art noun|kid cconj|or adv|more adv|recently .
+%gra:	1|3|AUX 2|3|COP 3|0|ROOT 4|5|CC 5|3|CONJ 6|9|CC 7|9|CASE 8|9|DET 9|3|CONJ 10|14|ADVMOD 11|14|NSUBJ 12|14|COP 13|14|DET 14|9|ADVCL 15|17|CC 16|17|ADVMOD 17|14|CONJ 18|3|PUNCT
+*PAR:	<yeah yeah> [<] .
+%mor:	intj|yeah intj|yeah .
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*PAR:	yeah . 278152_278442
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um (.) FirstnameW and FirstnameN , yes . 279570_284690
+%mor:	propn|FirstnameW cconj|and propn|FirstnameN cm|cm intj|yes .
+%gra:	1|0|ROOT 2|3|CC 3|1|CONJ 4|5|PUNCT 5|1|DISCOURSE 6|1|PUNCT
+*PAR:	&-um &=head:yes yes [/] yes . 285956_288136
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um FirstnameN (.) &-um (.) &-um &=head:no +... 289303_298635
+%mor:	propn|FirstnameN +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	oh god .
+%mor:	intj|oh propn|god .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*PAR:	&-uh &+n FirstnameW yes &=head:yes &-uh &+tw twenty two and (.) eighteen . 307451_316890
+%mor:	propn|FirstnameW intj|yes num|twenty num|two cconj|and num|eighteen .
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|4|COMPOUND 4|1|PARATAXIS 5|6|CC 6|4|CONJ 7|1|PUNCT
+*PAR:	yes .
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	okay &=laughs . 319144_319505
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um (.) and &-um (.) &-um (.) &=ges:unsure I don't know . 321202_330122
+%mor:	cconj|and pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*PAR:	&-um &=ges:unsure (.) &-uh (.) &=sighs ayayay . 330304_338806
+%mor:	propn|ayayay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	have you taken a family trip &-uh for [/] for instance or something you've done together ? 340042_344929
+%mor:	aux|have-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|take-Part-Past-S-irr det|a-Ind-Art noun|family noun|trip-Acc adp|for noun|instance cconj|or pron|something-Ind-S1 pron|you-Prs-Nom-S2~aux|have-Fin-Ind-Pres-S2 verb|do-Part-Past-S-irr adv|together ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|6|DET 5|6|COMPOUND 6|3|OBJ 7|8|CASE 8|3|OBL 9|10|CC 10|8|CONJ 11|13|NSUBJ 12|13|AUX 13|10|ACL-RELCL 14|13|ADVMOD 15|3|PUNCT
+*PAR:	&-uh &=head:no no [/] no [/] &*INV:okay no . 345831_348358
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	alright .
+%mor:	intj|alright .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=points exwife yes . 350077_353006
+%mor:	intj|exwife intj|yes .
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*INV:	ah .
+%mor:	intj|ah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	yes . 354064_354485
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um &-um (.) oh (.) &-um FirstnameS &=head:yes and &-uh &=hand:raise ex son +//. 356828_372207
+%mor:	intj|oh propn|FirstnameS cconj|and propn|ex noun|son +//.
+%gra:	1|5|DISCOURSE 2|5|COMPOUND 3|4|CC 4|2|CONJ 5|0|ROOT 6|5|PUNCT
+*PAR:	no [/] no [/] no [/] no [/] no [/] no [/] no [/] no &=hand:no &=laughs . 372464_376124
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	exwife Seta and &-um (.) &-um +... 378429_387317
+%mor:	propn|exwife propn|Seta cconj|and +...
+%gra:	1|0|ROOT 2|1|FLAT 3|2|CC 4|1|PUNCT
+*PAR:	oh I don't know .
+%mor:	intj|oh pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|5|DISCOURSE 2|5|NSUBJ 3|5|AUX 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*PAR:	I &+a (..) &=taps:table &+a &+a &=groans (.) &+ha +...
+%mor:	pron|I-Prs-Nom-S1 +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=laughs I don't know &=hand:grab . 412499_413140
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	&-um okay , I [/] I &-uh yes &=hand:wave . 414313_417063
+%mor:	intj|okay cm|cm pron|I-Prs-Nom-S1 intj|yes .
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|DISCOURSE 5|3|PUNCT
+*INV:	alright . 417843_418053
+%mor:	intj|alright .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	Window
+*INV:	now I'm gonna show you some pictures . 419220_420453
+%mor:	adv|now pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S~part|to verb|show-Inf-S pron|you-Prs-Acc-S2 det|some-Def-Ind noun|picture-Plur-Acc .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|IOBJ 8|9|DET 9|6|OBJ 10|4|PUNCT
+*PAR:	okay . [+ exc] 422164_422485
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	these pictures tell a story &=points:picture . 425208_427650
+%mor:	det|this-Def-Dem-Plur noun|picture-Plur verb|tell-Fin-Ind-Pres-P3 det|a-Ind-Art noun|story-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*PAR:	yes . [+ exc] 427931_428296
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	&=points:pictures take a look at all of them . 428492_429494
+%mor:	verb|take-Fin-Imp-S det|a-Ind-Art noun|look-Acc adp|at det|all-Def-Tot adp|of pron|they-Prs-Acc-P3 .
+%gra:	1|0|ROOT 2|3|DET 3|1|OBJ 4|5|CASE 5|1|OBL 6|7|CASE 7|5|NMOD 8|1|PUNCT
+*INV:	&=points:pictures and when you're ready tell me a <story about> [>] what you see with a beginning a middle and an end . 429569_434329
+%mor:	cconj|and adv|when pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 adj|ready-S1 verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 det|a-Ind-Art noun|story-Acc adp|about pron|what-Rel-S1 pron|you-Prs-Nom-S2 verb|see-Fin-Ind-Pres-S2 adp|with det|a-Ind-Art noun|beginning-Ger det|a-Ind-Art noun|middle cconj|and det|a-Ind-Art noun|end .
+%gra:	1|6|CC 2|5|ADVMOD 3|5|NSUBJ 4|5|COP 5|6|ADVCL 6|0|ROOT 7|6|IOBJ 8|9|DET 9|6|OBJ 10|11|CASE 11|9|NMOD 12|13|NSUBJ 13|11|ACL-RELCL 14|16|CASE 15|16|DET 16|13|OBL 17|18|DET 18|16|APPOS 19|21|CC 20|21|DET 21|18|CONJ 22|6|PUNCT
+*PAR:	&=laughs [<] . [+ exc]
+*INV:	&=coughs &=points:pictures and you can look at these pictures <as you tell the> [>] story . 434916_437268
+%mor:	cconj|and pron|you-Prs-Nom-S2 aux|can-Fin-S verb|look-Inf-S adp|at det|this-Def-Dem-Plur noun|picture-Plur sconj|as pron|you-Prs-Nom-S2 verb|tell-Fin-Ind-Pres-S2 det|the-Def-Art noun|story-Acc .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|7|CASE 6|7|DET 7|4|OBL 8|10|MARK 9|10|NSUBJ 10|4|ADVCL 11|12|DET 12|10|OBJ 13|4|PUNCT
+*PAR:	<mhm mhm> [<] (.) mhm . [+ exc]
+%mor:	intj|mhm intj|mhm intj|mhm .
+%gra:	1|0|ROOT 2|1|FLAT 3|1|FLAT 4|1|PUNCT
+*PAR:	&-um &-uh boy is &=ges:ball ball . 441265_446311
+%mor:	noun|boy aux|be-Fin-Ind-Pres-S3 noun|ball .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*PAR:	and &=points:frame_2 &-um (.) oh: &=taps:picture (.) &=ges:kick &=imit:kick . 448133_454622
+%mor:	cconj|and intj|oh .
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*PAR:	&-um (.) &=ges:ball ball and (..) window &=points:frame_2 . 461129_469674
+%mor:	noun|ball cconj|and noun|window .
+%gra:	1|0|ROOT 2|3|CC 3|1|CONJ 4|1|PUNCT
+*PAR:	&=points:frame_3 &-um (.) man +"/. 472055_476097
+%mor:	noun|man +"/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" what &=ges:unsure ? 478779_479279
+%mor:	pron|what-Int-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" oh , wow ! 479859_480619
+%mor:	intj|oh cm|cm intj|wow !
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|PUNCT
+*PAR:	&=points:frame_3 &-um &-uh &=ges:ball pall [: ball] [* p:w-ret] [//] ball &+w &-uh &=ges:move &+win &+wis +//. 481641_490927
+%mor:	noun|ball +//.
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&+ah no . [+ exc] 494298_494699
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um (.) oh , &=sighs damn . [+ exc] 496272_501442
+%mor:	intj|oh cm|cm intj|damn .
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|PUNCT
+*PAR:	&=laughs I don't know . [+ exc] 503074_503710
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	&=points:frame_3 &-um (..) room . 504321_509536
+%mor:	noun|room .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	yeah , I [//] &-uh yeah . [+ exc] 510497_511818
+%mor:	intj|yeah cm|cm intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT 3|1|DISCOURSE 4|1|PUNCT
+*PAR:	&=points:frame_4 and man [/] (.) &-um (.) man +"/. 513009_522098
+%mor:	cconj|and noun|man +"/.
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*PAR:	+" (.) &=points:frame_4 what [/] &=ges:unsure what [/] what ? [+ exc] 525782_527926
+%mor:	pron|what-Int-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" I know &=ges:unsure . 528245_528649
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	+" what &=ges:unsure ? 529026_529504
+%mor:	pron|what-Int-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" oh , I know &=ges:ball . 530630_532250
+%mor:	intj|oh cm|cm pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*PAR:	+" &=ges:ball ball . 532948_533448
+%mor:	noun|ball .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" and what &=ges:look ? 534690_535515
+%mor:	cconj|and pron|what-Int-S1 ?
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*PAR:	+" I know . 537653_538050
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	yes . [+ exc] 538494_538821
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	okay &*INV:okay &=laughs ? [+ exc] 539695_540045
+%mor:	intj|okay ?
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	Umbrella
+*INV:	&=coughs &*PAR:ayay here are some more pictures that tell &=points:pictures a story . 543540_545564
+%mor:	adv|here aux|be-Fin-Ind-Pres-P3 det|some-Def-Ind adj|more-Cmp-S1 noun|picture-Plur pron|that-Rel verb|tell-Fin-Ind-Pres-P3 det|a-Ind-Art noun|story-Acc .
+%gra:	1|0|ROOT 2|1|COP 3|5|DET 4|5|AMOD 5|1|NSUBJ 6|7|NSUBJ 7|5|ACL-RELCL 8|9|DET 9|7|OBJ 10|1|PUNCT
+*PAR:	mhm . [+ exc] 546083_546361
+%mor:	intj|mhm .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	&=points:pictures take a look at all of them and again tell me the story <with a beginning> [>] a middle and an end . 546604_551244
+%mor:	verb|take-Fin-Imp-S det|a-Ind-Art noun|look-Acc adp|at det|all-Def-Tot adp|of pron|they-Prs-Acc-P3 cconj|and adv|again verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 det|the-Def-Art noun|story-Acc adp|with det|a-Ind-Art verb|begin-Ger-S det|a-Ind-Art noun|middle-Acc cconj|and det|a-Ind-Art noun|end .
+%gra:	1|0|ROOT 2|3|DET 3|1|OBJ 4|5|CASE 5|1|OBL 6|7|CASE 7|5|NMOD 8|10|CC 9|10|ADVMOD 10|1|CONJ 11|10|IOBJ 12|13|DET 13|10|OBJ 14|16|MARK 15|16|DET 16|13|ACL 17|18|DET 18|16|OBJ 19|21|CC 20|21|DET 21|18|CONJ 22|1|PUNCT
+*PAR:	<&=head:yes oh yeah> [<] . [+ exc]
+%mor:	intj|oh intj|yeah .
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*INV:	and you can &=points:pictures look &*PAR:mhm along . 551569_552531
+%mor:	cconj|and pron|you-Prs-Nom-S2 aux|can-Fin-S verb|look-Inf-S adv|along .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+*PAR:	mhm . [+ exc]
+%mor:	intj|mhm .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	&=coughs excuse me . [+ exc] 554220_554720
+%mor:	verb|excuse-Fin-Imp-S pron|I-Prs-Acc-S1 .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|PUNCT
+*PAR:	&=points:frame_1 &-uh yes . 556022_556509
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-eh &+m: woman (..) said +"/. 558745_564891
+%mor:	noun|woman verb|say-Fin-Ind-Past-S3-irr +"/.
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	(..) &-uh oh god &=points:frame_1 . [+ exc] 570874_571994
+%mor:	intj|oh propn|god .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*PAR:	&=points:frame_1 &=head:no <I know> [/] I know . [+ exc] 576778_577922
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	+" &=points:frame_1 &-um (.) &+ca əmbɛlə@u [: umbrella] [* p:n] &=ges:umbrella . 578552_583003
+%mor:	noun|umbrella .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" oh , &=hand:no no [/] no [/] no [/] no [/] no . 585225_587346
+%mor:	intj|oh cm|cm intj|no .
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|PUNCT
+*PAR:	+" no &+ne yes yes &=ges:give . 588908_589829
+%mor:	intj|no intj|yes intj|yes .
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|DISCOURSE 4|1|PUNCT
+*PAR:	+" &=hand:no no [/] no [/] no [/] no &+e what ? 590316_592838
+%mor:	intj|no pron|what-Int-S1 ?
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*PAR:	+" &=points:frame_1 bye &=ges:wave . 593960_594460
+%mor:	intj|bye .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" &=points:frame_2 I know . 595803_596199
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	+" no &=hand:no . 596463_596786
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-uh man +//. 597873_599363
+%mor:	noun|man +//.
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	no . [+ exc] 599427_599740
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-uh (.) &=sighs (.) man .
+%mor:	noun|man .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	I know &=points:frame_2 . [+ exc] 612040_612060
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	I know I know . [+ exc] 614443_615628
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|NSUBJ 4|2|CCOMP 5|2|PUNCT
+*PAR:	&-um (.) man &+n &+m +... 617447_620965
+%mor:	noun|man +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	I know &=hand:open . [+ exc] 625078_625698
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	I know &=ges:unsure . [+ exc] 626060_626620
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	(.) &-uh boy &=points:frame_2 &=laughs yes boy is +"/. 629816_634856
+%mor:	intj|boy intj|yes noun|boy aux|be-Fin-Ind-Pres-S3 +"/.
+%gra:	1|3|DISCOURSE 2|3|DISCOURSE 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*PAR:	+" no [/] no [/] no &=hand:no . 635899_637251
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" bye &=ges:waves ! 637620_638120
+%mor:	intj|bye !
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	okay &=ges:walk &-uh okay . [+ exc] 638780_640841
+%mor:	intj|okay intj|okay .
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*PAR:	&-uh and &-uh woman +"/. 641920_644000
+%mor:	cconj|and noun|woman +"/.
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*PAR:	+" I know &=shrugs . 644723_645219
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	+" okay [/] akay [: okay] &=hand:no . 645795_647104
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=points:frame_3 and &-uh boy and &-uh +"/. 648160_653627
+%mor:	cconj|and noun|boy cconj|and +"/.
+%gra:	1|2|CC 2|0|ROOT 3|2|CC 4|2|PUNCT
+*PAR:	+" what &=raises:hand ? 654950_655299
+%mor:	pron|what-Int-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" &=looks:up oh ! 656011_656511
+%mor:	intj|oh !
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" oh , wow &=touches:head . 657267_658074
+%mor:	intj|oh cm|cm intj|wow .
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|PUNCT
+*PAR:	+" &=ges:walk okay &=shrugs . 659476_659976
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" &=ges:walk okay . 661000_661459
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=points:frame_4 &=laughs .
+*PAR:	&=ges:walk walking [/] walking [/] walking [/] walking &=groans . 666730_668600
+%mor:	noun|walking-Ger .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-uh &=laughs &=points:frame_5 &-uh &-um &+h &+en &-eh woman +"/. 671431_679641
+%mor:	noun|woman +"/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" &=raises:hand <I know> [/] <I know> [/] I know &=head:no . 681343_684225
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	&-eh &=points:frame_5 &+m &-uh man [: boy] [* s:r] +//. 685518_685678
+%mor:	intj|boy +//.
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	no &=head:no . [+ exc]
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=points:frame_5 &+w &+w (..) man ?
+%mor:	noun|man ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	I know I [/] &=points:frame_5 I know . [+ exc] 699598_702322
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|NSUBJ 4|2|CCOMP 5|2|PUNCT
+*PAR:	+" &=frowns &=pounds:table &=imit:upset .
+*PAR:	+" &=points:frame_5 okay . 708587_709087
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" &=points:frame_5 okay . 710575_711045
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	walking &=ges:walk igɛlə@u [: umbrella] [* n:k] &=ges:umbrella &=sighs . 711648_712608
+%mor:	noun|walking-Ger noun|umbrella .
+%gra:	1|2|COMPOUND 2|0|ROOT 3|2|PUNCT
+*PAR:	&=groans I know &=hits:table . [+ exc] 718852_719083
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	yes . [+ exc] 719553_719853
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	okay &*INV:okay &=laughs . [+ exc] 720153_720427
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	that was great . 721038_721388
+%mor:	pron|that-Dem aux|be-Fin-Ind-Past-S3-irr adj|great-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*PAR:	&=hits:table &=laughs I don't know . [+ exc] 723174_723723
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	I know . [+ exc] 724895_725276
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+@G:	Cat
+*INV:	okay , here is another picture . 725496_726836
+%mor:	intj|okay cm|cm adv|here aux|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|picture .
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|COP 5|6|DET 6|3|NSUBJ 7|3|PUNCT
+*INV:	&=points:picture &*PAR:oh_yeah look at everything that's going on . 727284_729134
+%mor:	verb|look-Fin-Imp-S adp|at pron|everything-Tot-S1 pron|that-Rel~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S adp|on .
+%gra:	1|0|ROOT 2|3|CASE 3|1|OBL 4|6|NSUBJ 5|6|AUX 6|3|ACL-RELCL 7|6|COMPOUND-PRT 8|1|PUNCT
+*INV:	and tell me a story about what you see with a beginning a middle and an end . 729307_733477
+%mor:	cconj|and verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 det|a-Ind-Art noun|story-Acc adp|about pron|what-Rel-S1 pron|you-Prs-Nom-S2 verb|see-Fin-Ind-Pres-S2 adp|with det|a-Ind-Art noun|beginning-Ger det|a-Ind-Art noun|middle cconj|and det|a-Ind-Art noun|end .
+%gra:	1|2|CC 2|0|ROOT 3|2|IOBJ 4|5|DET 5|2|OBJ 6|7|CASE 7|5|NMOD 8|9|NSUBJ 9|7|ACL-RELCL 10|12|CASE 11|12|DET 12|9|OBL 13|14|DET 14|12|APPOS 15|17|CC 16|17|DET 17|14|CONJ 18|2|PUNCT
+*PAR:	yeah , okay . [+ exc] 733529_734549
+%mor:	intj|yeah cm|cm intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT 3|1|DISCOURSE 4|1|PUNCT
+*PAR:	okay . [+ exc] 736297_736642
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-uh woman [: girl] [* s:r] &=points:girl +//. 738159_738606
+%mor:	noun|girl +//.
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	no . [+ exc] 738760_739021
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-eh &+g &+ah &=points:girl &-um nah . 743034_750274
+%mor:	intj|nah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	(..) &-uh damn . [+ exc] 754119_755089
+%mor:	intj|damn .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	okay . [+ exc] 756072_756373
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	man &=points:man and doe [* s:uk] and &=points:ladder yes &=ges:ladder_against_tree yes yes . 758868_763250
+%mor:	intj|man cconj|and verb|doe-Fin-S cconj|and intj|yes intj|yes intj|yes .
+%gra:	1|0|ROOT 2|3|CC 3|1|CONJ 4|5|CC 5|1|CONJ 6|5|DISCOURSE 7|1|DISCOURSE 8|1|PUNCT
+*PAR:	&-uh &=ges:fall &=imit:fall . 764671_765086
+*PAR:	&-um &=ges:ladder (.) &=sighs &=pounds:table .
+*PAR:	I don't know . [+ exc] 777659_778199
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	&-um &=points:dog &=hand:bark &=imit:bark . 778459_778760
+*PAR:	yes &=looks:up &=hand:bark &=imit:bark . 783436_783786
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um &=points:dog &=points:man and &-um oh &=points:ladder &+k &+k (..) ladder [/] ladder . 796080_797921
+%mor:	cconj|and intj|oh noun|ladder .
+%gra:	1|3|CC 2|3|DISCOURSE 3|0|ROOT 4|3|PUNCT
+*PAR:	+" oh no , &=hand:head no , I know &=points:man &=ges:fall &=imit:fall . 799423_801942
+%mor:	intj|oh intj|no cm|cm intj|no cm|cm pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|7|DISCOURSE 2|7|DISCOURSE 3|2|PUNCT 4|7|DISCOURSE 5|4|PUNCT 6|7|NSUBJ 7|0|ROOT 8|7|PUNCT
+*PAR:	okay . [+ exc] 805629_805979
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=points:man man and &=points:ladder &+l &+l lemon [: ladder] [* s:ur] +//. 807389_809850
+%mor:	noun|man cconj|and noun|ladder +//.
+%gra:	1|0|ROOT 2|3|CC 3|1|CONJ 4|1|PUNCT
+*PAR:	no [/] no [/] no [/] no &=head:no &=hand:no +//. [+ exc] 810271_811438
+%mor:	intj|no +//.
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=points:cat and (.) the kitty . 812532_817713
+%mor:	cconj|and det|the-Def-Art noun|kitty .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|3|PUNCT
+*PAR:	+" &+he hey hey &=hand:mouth ! 819035_820156
+%mor:	intj|hey intj|hey !
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*PAR:	&=ges:come &=looks:up me &+k . 820976_821417
+%mor:	pron|I-Prs-Acc-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=points:girl I [/] &-uh &=hand:no I don't know . 825434_825882
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	and &=points:firemen yes &=hand:siren &=imit:siren .
+%mor:	cconj|and intj|yes .
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*PAR:	&=ges:unsure (.) I don't know . [+ exc] 839969_840410
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	&-eh &=points:firemen fair [: fire] [* p:w] &+fuh +//. 843723_844283
+%mor:	noun|fire +//.
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	damn &=pounds:table . [+ exc]
+%mor:	intj|damn .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=points:firemen there +//. 849633_850125
+%mor:	adv|there +//.
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	no . [+ exc] 850425_850840
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=points:firemen firemen [//] &-uh and two &=ges:two firemen and &=hand:siren &=imit:siren . 852526_860889
+%mor:	cconj|and num|two noun|firemen-Plur cconj|and .
+%gra:	1|3|CC 2|3|NUMMOD 3|0|ROOT 4|3|CC 5|3|PUNCT
+*PAR:	&=ges:unsure okay . [+ exc] 867960_868270
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	I [/] I don't know &=groans &=ges:frustration &=pounds:table . [+ exc] 870261_872001
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*INV:	you're doing great . 873885_874555
+%mor:	pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|do-Part-Pres-S adj|great-S1 .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|XCOMP 5|3|PUNCT
+*PAR:	&+ah no &=hand:no &=laughs . [+ exc] 875083_877844
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	Flood
+*INV:	okay , here is another &*PAR:oh picture . 877884_879204
+%mor:	intj|okay cm|cm adv|here aux|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|picture .
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|COP 5|6|DET 6|3|NSUBJ 7|3|PUNCT
+*INV:	&=points:picture take a look at everything that's <going &*PAR:wow in here> [//] going &*PAR:mm on here . 879805_883187
+%mor:	verb|take-Fin-Imp-S det|a-Ind-Art noun|look-Acc adp|at pron|everything-Tot-S1 pron|that-Rel~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S adp|on adv|here .
+%gra:	1|0|ROOT 2|3|DET 3|1|OBJ 4|5|CASE 5|3|NMOD 6|8|NSUBJ 7|8|AUX 8|5|ACL-RELCL 9|8|COMPOUND-PRT 10|8|ADVMOD 11|1|PUNCT
+*INV:	and tell me a story about what you see with a beginning a middle and an end . 883653_888855
+%mor:	cconj|and verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 det|a-Ind-Art noun|story-Acc adp|about pron|what-Rel-S1 pron|you-Prs-Nom-S2 verb|see-Fin-Ind-Pres-S2 adp|with det|a-Ind-Art noun|beginning-Ger det|a-Ind-Art noun|middle cconj|and det|a-Ind-Art noun|end .
+%gra:	1|2|CC 2|0|ROOT 3|2|IOBJ 4|5|DET 5|2|OBJ 6|7|CASE 7|5|NMOD 8|9|NSUBJ 9|7|ACL-RELCL 10|12|CASE 11|12|DET 12|9|OBL 13|14|DET 14|12|APPOS 15|17|CC 16|17|DET 17|14|CONJ 18|2|PUNCT
+*PAR:	yes . [+ exc] 890776_891276
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um &-uh the (.) woman is (.) trapped . 893558_903302
+%mor:	det|the-Def-Art noun|woman aux|be-Fin-Ind-Pres-S3 verb|trap-Part-Past-S .
+%gra:	1|2|DET 2|4|NSUBJ-PASS 3|4|AUX-PASS 4|0|ROOT 5|4|PUNCT
+*PAR:	and (.) &-um (.) &+a &=points the man is reaching [/] &=ges:reach reaching (.) and the woman &=points:woman . 905509_914179
+%mor:	cconj|and det|the-Def-Art noun|man aux|be-Fin-Ind-Pres-S3 verb|reach-Part-Pres-S cconj|and det|the-Def-Art noun|woman .
+%gra:	1|5|CC 2|3|DET 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|8|CC 7|8|DET 8|5|CONJ 9|5|PUNCT
+*PAR:	and &-um (.) the (.) man is +... 923150_929854
+%mor:	cconj|and det|the-Def-Art noun|man aux|be-Fin-Ind-Pres-S3 +...
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*PAR:	oh , the woman reaching &=ges:reach . 932096_937159
+%mor:	intj|oh cm|cm det|the-Def-Art noun|woman verb|reach-Ger-S .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|DET 4|0|ROOT 5|4|ACL 6|4|PUNCT
+*PAR:	and (.) &-um &-um (.) &=sighs &=pounds:table &=exhaling_noises . [+ exc] 938711_941693
+%mor:	cconj|and .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=ges:unsure yeah . [+ exc] 954243_954525
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&*INV:yeah &-um yes &=ges:unsure &=head:yes . [+ exc] 954804_955665
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	yeah , okay . [+ exc] 956125_957286
+%mor:	intj|yeah cm|cm intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT 3|1|DISCOURSE 4|1|PUNCT
+*INV:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	Cinderella_intro
+*INV:	(...) do you know the story of Cinderella ? 966027_967588
+%mor:	aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|know-Inf-S det|the-Def-Art noun|story-Acc adp|of propn|Cinderella ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|7|CASE 7|5|NMOD 8|3|PUNCT
+*PAR:	yes . 968430_968930
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	(o)kay I'm gonna ask you to tell me the story . 969683_971823
+%mor:	intj|okay pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S~part|to verb|ask-Inf-S pron|you-Prs-Acc-S2 part|to verb|tell-Inf-S pron|I-Prs-Acc-S1 det|the-Def-Art noun|story-Acc .
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|IOBJ 8|9|MARK 9|6|XCOMP 10|9|IOBJ 11|12|DET 12|9|OBJ 13|4|PUNCT
+*INV:	I want you to take a look at these pictures . 971854_973736
+%mor:	pron|I-Prs-Nom-S1 verb|want-Fin-Ind-Pres-S1 pron|you-Prs-Acc-S2 part|to verb|take-Inf-S det|a-Ind-Art noun|look-Acc adp|at det|this-Def-Dem-Plur noun|picture-Plur .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|5|MARK 5|2|XCOMP 6|7|DET 7|5|OBJ 8|10|CASE 9|10|DET 10|7|NMOD 11|2|PUNCT
+*PAR:	okay . 974878_975139
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	&-um (.) first and then I'm gonna take <away the> [>] book . 975357_979557
+%mor:	adj|first-S1 cconj|and adv|then pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S~part|to verb|take-Inf-S adp|away det|the-Def-Art noun|book-Acc .
+%gra:	1|6|ADVMOD 2|3|CC 3|1|CONJ 4|6|NSUBJ 5|6|AUX 6|0|ROOT 7|8|MARK 8|6|XCOMP 9|8|COMPOUND-PRT 10|11|DET 11|8|OBJ 12|6|PUNCT
+*PAR:	oh: [<] .
+%mor:	intj|oh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-hm: . 979718_980119
+*INV:	and ask you to tell me the story in your own words . 980498_983339
+%mor:	cconj|and verb|ask-Fin-Imp-S pron|you-Prs-Acc-S2 part|to verb|tell-Inf-S pron|I-Prs-Acc-S1 det|the-Def-Art noun|story-Acc adp|in pron|your-Prs-Gen-S2 adj|own-S1 noun|word-Plur .
+%gra:	1|2|CC 2|0|ROOT 3|2|IOBJ 4|5|MARK 5|2|XCOMP 6|5|IOBJ 7|8|DET 8|5|OBJ 9|12|CASE 10|12|NMOD-POSS 11|12|AMOD 12|8|NMOD 13|2|PUNCT
+*INV:	(o)kay ?
+%mor:	intj|okay ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	wow &-um +/. 985660_987320
+%mor:	intj|wow +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	so , first we'll look at the pictures . 988167_989377
+%com:	PAR looks at pictures as INV turns pages
+%mor:	adv|so cm|cm adv|first pron|we-Prs-Nom-P1~aux|will-Fin-S verb|look-Inf-S adp|at det|the-Def-Art noun|picture-Plur .
+%gra:	1|6|DISCOURSE 2|1|PUNCT 3|6|ADVMOD 4|6|NSUBJ 5|6|AUX 6|0|ROOT 7|9|CASE 8|9|DET 9|6|OBL 10|6|PUNCT
+*PAR:	mhm &=head:yes . 989621_989900
+%mor:	intj|mhm .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	okay &=shrugs . 994022_994423
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um (.) okay . 1001675_1002221
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um oh , &+y: maybe &=laughs yeah &=head:yes . 1008424_1010055
+%mor:	intj|oh cm|cm adv|maybe intj|yeah .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	okay . 1011328_1011735
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-uh yes &=head:yes . 1014252_1015333
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	oh , yes mhm . 1018973_1020193
+%mor:	intj|oh cm|cm intj|yes intj|mhm .
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|DISCOURSE 5|3|PUNCT
+*PAR:	&-mm mhm mhm &=head:yes .
+%mor:	intj|mhm intj|mhm .
+%gra:	1|0|ROOT 2|1|FLAT 3|1|PUNCT
+*PAR:	&-hm &=head:yes okay . 1033285_1033532
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-hm okay &=laughs . 1036900_1038010
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	o:kay . 1040691_1041191
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	I don't know . 1043495_1044035
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	yeah , &=taps:picture okay . 1045816_1046596
+%mor:	intj|yeah cm|cm intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT 3|1|DISCOURSE 4|1|PUNCT
+*PAR:	&=laughs okay . 1051445_1051749
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	oh , yeah okay . 1054970_1055671
+%mor:	intj|oh cm|cm intj|yeah intj|okay .
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|4|DISCOURSE 4|0|ROOT 5|4|PUNCT
+*INV:	now tell me as much of the story of Cinderella as you can . 1056752_1060272
+%mor:	adv|now verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 adv|as adj|much-S1 adp|of det|the-Def-Art noun|story adp|of propn|Cinderella sconj|as pron|you-Prs-Nom-S2 aux|can-Fin-S .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|IOBJ 4|5|ADVMOD 5|2|OBJ 6|8|CASE 7|8|DET 8|5|OBL 9|10|CASE 10|8|NMOD 11|13|MARK 12|13|NSUBJ 13|5|ADVCL 14|2|PUNCT
+*PAR:	okay . 1060475_1060589
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	and you can use whatever you know about the story as well as what's in this book . 1060611_1064811
+%mor:	cconj|and pron|you-Prs-Nom-S2 aux|can-Fin-S verb|use-Inf-S pron|whatever-Rel-S1 pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 adp|about det|the-Def-Art noun|story adv|as adv|well adp|as pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 adp|in det|this-Def-Dem-Sing noun|book .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|OBJ 6|7|NSUBJ 7|5|ACL-RELCL 8|10|CASE 9|10|DET 10|7|OBL 11|14|CC 12|11|FIXED 13|11|FIXED 14|10|CONJ 15|18|COP 16|18|CASE 17|18|DET 18|14|ACL-RELCL 19|4|PUNCT
+*PAR:	okay . 1065139_1065580
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um (.) okay . 1066881_1069884
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	Cinderella
+*PAR:	woman and two &=ges:two &+wo woman [: daughters] [* s:r] [* m:0s:a] . 1075232_1080122
+%mor:	noun|woman cconj|and num|two noun|daughter-Plur .
+%gra:	1|0|ROOT 2|4|CC 3|4|NUMMOD 4|1|CONJ 5|1|PUNCT
+*PAR:	and man &=hand:man . 1081398_1081779
+%mor:	cconj|and noun|man .
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*PAR:	+" hello . 1085241_1085701
+%mor:	intj|hello .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" hello &=hand:wave . 1085955_1086355
+%mor:	intj|hello .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	and &=sighs (.) &-um (.) &+killa +//? 1087926_1089487
+%mor:	cconj|and +//?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	I don't know . [+ exc] 1098222_1098682
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	I don't know . [+ exc] 1099783_1100214
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	ah &=ges:speech ! [+ exc]
+%mor:	intj|ah !
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	I know &=points:book . [+ exc] 1102606_1102984
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*INV:	<mhm mkay> [>] . 1103257_1103406
+%mor:	intj|mhm intj|mkay .
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*PAR:	yes [<] &=laughs . [+ exc] 1103607_1104107
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" &-um okay , the and yes yes &=taps:table . 1105897_1110607
+%mor:	intj|okay cm|cm det|the-Def-Art cconj|and intj|yes intj|yes .
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|5|CC 5|3|CONJ 6|3|DISCOURSE 7|3|PUNCT
+*PAR:	+" okay . 1110776_1111166
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" yes , sɪdo@u [: x@n] [* n:uk] hello &=hand:waves . 1111455_1112555
+%mor:	intj|yes cm|cm neo|x intj|hello .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|DEP 4|0|ROOT 5|4|PUNCT
+*PAR:	oh , woman +"/. 1114097_1114238
+%mor:	intj|oh cm|cm noun|woman +"/.
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|PUNCT
+*PAR:	+" no . 1116880_1117201
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" &=points no no . 1117704_1118624
+%mor:	intj|no intj|no .
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*PAR:	+" what ? 1119025_1119498
+%mor:	pron|what-Int-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" I [/] I [/] I don't know &=shrugs ? 1120347_1121075
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S ?
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	okay . [+ exc] 1121929_1122246
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-uh woman &=hand:woman and two &=ges:two (.) man [: daughters] [* s:r] [* m:0s:a] +//. 1124132_1129209
+%mor:	noun|woman cconj|and num|two noun|daughter-Plur +//.
+%gra:	1|0|ROOT 2|4|CC 3|4|NUMMOD 4|1|CONJ 5|1|PUNCT
+*PAR:	no &=head:no . [+ exc] 1129338_1129614
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um (.) woman [: daughters] [* s:r] &=shrugs . 1130043_1130579
+%mor:	noun|daughter-Plur .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	and &-um okay &=ges:walk walking walking . 1134927_1140107
+%mor:	cconj|and adj|okay-S1 noun|walking-Ger noun|walking-Ger .
+%gra:	1|4|CC 2|4|AMOD 3|4|COMPOUND 4|0|ROOT 5|4|PUNCT
+*PAR:	+" I don't know &=shrugs . 1140534_1140951
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	+" I know &=sighs . 1141395_1141796
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	two &=ges:two woman and one &=ges:one (.) woman (.) &-um yes . 1149320_1160500
+%mor:	num|two noun|woman cconj|and num|one noun|woman intj|yes .
+%gra:	1|2|NUMMOD 2|0|ROOT 3|5|CC 4|5|NUMMOD 5|2|CONJ 6|2|DISCOURSE 7|2|PUNCT
+*PAR:	&-um (.) I [/] I don't know &=shrugs . [+ exc] 1162010_1166574
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	&-um I know &=hand:grasp &=pounds:table . [+ exc] 1167091_1170691
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	I know . [+ exc] 1171955_1172410
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*INV:	so , what happened next ? 1172758_1173838
+%mor:	adv|so cm|cm pron|what-Int-S1 verb|happen-Fin-Ind-Past-S3 adv|next ?
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+*PAR:	&-um &=taps:table (.) &-eh later &=hand:arm yes &=ges:gown . 1175198_1182845
+%mor:	adv|late intj|yes .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|PUNCT
+*PAR:	&-eh two &=ges:two &-eh man &=hand:chest and [/] and &-um one &=ges:one woman . 1183879_1191902
+%mor:	num|two noun|man cconj|and num|one noun|woman .
+%gra:	1|2|NUMMOD 2|0|ROOT 3|5|CC 4|5|NUMMOD 5|2|CONJ 6|2|PUNCT
+*PAR:	+" what &=ges:unsure ? 1194543_1195043
+%mor:	pron|what-Int-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" &=hand:no no [/] no . 1196404_1197536
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" &=raises:hand okay [/] okay . 1198256_1199706
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um &-um &=ges:tower castle [/] castle . 1201094_1209900
+%mor:	noun|castle .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um two &=ges:two &=ges:three woman [* m:base:s:a] &=ges:go &=imit:going . 1211141_1214783
+%mor:	num|two noun|woman .
+%gra:	1|2|NUMMOD 2|0|ROOT 3|2|PUNCT
+*PAR:	okay , one &=ges:one woman sad [/] sad &=shrugs . 1219239_1225809
+%mor:	intj|okay cm|cm num|one noun|woman adj|sad-S1 .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NUMMOD 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*PAR:	and [/] and (.) &-um (..) &-uh &=ges:unsure &=laughs +... 1227189_1235533
+%mor:	cconj|and +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=sighs &=taps:table <I know> [/] <I know> [/] I know . [+ exc] 1242918_1244539
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	&-um (.) I don't know . [+ exc] 1247470_1252510
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*INV:	so , then what happened ? 1254636_1255295
+%mor:	adv|so cm|cm adv|then pron|what-Int-S1 verb|happen-Fin-Ind-Past-S3 ?
+%gra:	1|5|DISCOURSE 2|1|PUNCT 3|5|ADVMOD 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*PAR:	<I know> [/] I know . [+ exc] 1256157_1257138
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	&=grabs:book &=points:book I know [>] yes . [+ exc] 1257998_1260033
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 intj|yes .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|DISCOURSE 4|2|PUNCT
+*INV:	<&=laughs no &=reaches:book> [<] .
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	&=laughs okay . 1260540_1260787
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um oh &=ges:gown later . 1262042_1265585
+%mor:	intj|oh adv|late .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*PAR:	+" oh [/] oh [/] oh , okay &=looks:clothing . 1265815_1269136
+%mor:	intj|oh cm|cm intj|okay .
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|PUNCT
+*PAR:	+" yes . 1270157_1270657
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=ges:marches &=imit:marching .
+*PAR:	&-um &=sings &=ges:dancing .
+*PAR:	&-um yes &=raises:hand . 1278593_1280023
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um &-um &+w &-uh (.) &+h (.) castle &=ges:unsure +..? 1283656_1292704
+%mor:	noun|castle +..?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	and &-um (.) &=sighs (.) oh , I don't know . [+ exc] 1294251_1302541
+%mor:	cconj|and intj|oh cm|cm pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|7|CC 2|7|DISCOURSE 3|2|PUNCT 4|7|NSUBJ 5|7|AUX 6|7|ADVMOD 7|0|ROOT 8|7|PUNCT
+*PAR:	&-uh (..) okay . [+ exc] 1306619_1306936
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" &=ges:walk yes , hello . 1309921_1310821
+%mor:	intj|yes cm|cm intj|hello .
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|PUNCT
+*PAR:	&=sings &=ges:dancing .
+*PAR:	&-uh man [/] &+w man (.) &-um +... 1316764_1324244
+%mor:	noun|man +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	oh , damn . [+ exc] 1327716_1328777
+%mor:	intj|oh cm|cm intj|damn .
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|PUNCT
+*PAR:	(.) took [//] &-um (.) okay &=sings . 1335247_1341697
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	I don't know . [+ exc] 1344772_1345762
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	and &-um &-uh yes [/] yes [/] yes woman and &+w man . 1348115_1352338
+%mor:	cconj|and intj|yes noun|woman cconj|and noun|man .
+%gra:	1|3|CC 2|3|DISCOURSE 3|0|ROOT 4|5|CC 5|3|CONJ 6|3|PUNCT
+*PAR:	&=sings &=hand:wave and &=points:up clock . 1354866_1355886
+%mor:	cconj|and noun|clock .
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*PAR:	+" &=ges:listen oh ! 1361050_1361256
+%mor:	intj|oh !
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" &+ah okay , be &=hand:no yes &=head:yes . 1363700_1364990
+%mor:	intj|okay cm|cm aux|be-Fin-Imp-S intj|yes .
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|DISCOURSE 5|3|PUNCT
+*PAR:	yes , &-eh woman [/] woman +"/. 1366294_1367179
+%mor:	intj|yes cm|cm noun|woman +"/.
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|PUNCT
+*PAR:	+" no [/] no [/] no [/] no &=hand:no &=ges:run:away . 1370458_1371739
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	yes , and &-um (.) okay . 1374806_1378566
+%mor:	intj|yes cm|cm cconj|and intj|okay .
+%gra:	1|0|ROOT 2|4|PUNCT 3|4|CC 4|1|DISCOURSE 5|1|PUNCT
+*PAR:	+" what [/] what &=shrugs ? 1379029_1380282
+%mor:	pron|what-Int-S1 ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um (.) I know . [+ exc] 1381290_1384919
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	and (.) okay . [+ exc] 1386514_1389717
+%mor:	cconj|and intj|okay .
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*PAR:	man +...
+%mor:	noun|man +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	I know &=touches:head oh &+m I know &=head:no . [+ exc] 1394825_1397386
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 intj|oh pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|DISCOURSE 4|5|NSUBJ 5|2|PARATAXIS 6|2|PUNCT
+*PAR:	and &=ges:shoe (..) I know I &+n +... [+ exc] 1399307_1409487
+%mor:	cconj|and pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 pron|I-Prs-Nom-S1 +...
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|PUNCT
+*PAR:	yes &=ges:shoe &-um &=ges:hold +... [+ exc] 1411094_1413676
+%mor:	intj|yes +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	I know yes . [+ exc]
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 intj|yes .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|DISCOURSE 4|2|PUNCT
+*PAR:	&-um (.) &+s &+ts sue [: shoe] [* p:w] .
+%mor:	noun|shoe .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	yes &=laughs . [+ exc]
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	I know . [+ exc]
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	yes &=ges:shoe . [+ exc]
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-uh shoe &=ges:shoe . 1435572_1436013
+%mor:	noun|shoe .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-uh man and +"/. 1436829_1439249
+%mor:	noun|man cconj|and +"/.
+%gra:	1|0|ROOT 2|1|CC 3|1|PUNCT
+*PAR:	+" <I know> [/] &=fist:shake <I know> [/] I know this . 1440790_1444027
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 pron|this-Dem-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|PUNCT
+*PAR:	walking &=ges:walk . 1444712_1445212
+%mor:	noun|walking-Ger .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um &=knocks &=imit:knocking &=tongue:clicks .
+*PAR:	+" yes , you &=points you . 1451415_1453016
+%mor:	intj|yes cm|cm pron|you-Prs-Nom-S2 pron|you-Prs-Nom-S2 .
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|FLAT 5|3|PUNCT
+*PAR:	+" you and &+h &+w &-uh woman and shoe &=ges:shoe ? 1453508_1458438
+%mor:	pron|you-Prs-Nom-S2 cconj|and noun|woman cconj|and noun|shoe ?
+%gra:	1|0|ROOT 2|3|CC 3|1|CONJ 4|5|CC 5|1|CONJ 6|1|PUNCT
+*PAR:	yes [/] yes &=head:yes ? 1459310_1460248
+%mor:	intj|yes ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" &-uh you &=points &-uh woman . 1460891_1461811
+%mor:	pron|you-Prs-Gen-S2 noun|woman .
+%gra:	1|2|NMOD-POSS 2|0|ROOT 3|2|PUNCT
+*PAR:	&=ges:come &=ges:shoe &=ges:shove &=imit:shoving .
+*PAR:	+" no &=hand:away . 1468013_1468255
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" and &=ges:come yes . 1470414_1470775
+%mor:	cconj|and intj|yes .
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*PAR:	&=ges:shoe &=ges:shove &=imit:shoving xxx &=imit:shoving .
+*PAR:	+" okay &=head:no &=ges:give_up . 1474088_1474528
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	I don't know . [+ exc] 1475268_1475707
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	+" no , &=points:left &+w &+id &-uh what ? 1477969_1478559
+%mor:	intj|no cm|cm pron|what-Int-S1 ?
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|PUNCT
+*PAR:	+" &=points:left &-uh you . 1479230_1479635
+%mor:	pron|you-Prs-Nom-S2 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" oh , no [/] no [/] no [/] no [/] no [/] no [/] no [/] no [/] no [/] no [/] no &=hand:no &=hand:away . 1480650_1483036
+%mor:	intj|oh cm|cm intj|no .
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|PUNCT
+*PAR:	+" &=finger:shake &+y <yes I know> [/] yes I know . 1483872_1485226
+%mor:	intj|yes pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*PAR:	&=points:left &-um &-uh &=looks:book &=head:no no . 1486526_1492056
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	Cathy ? 1493888_1494388
+%mor:	propn|Cathy ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=head:no no . [+ exc] 1494648_1495059
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=points:book &-uh &=shrugs yes , I know . [+ exc] 1497290_1497974
+%mor:	intj|yes cm|cm pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*PAR:	+" I know &=ges:shoe &=imit:fit &=ges:fit &=imit:fit . 1499491_1499872
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	+" yes &=raises:hand ! 1503313_1503813
+%mor:	intj|yes !
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	oh njo@u [: x@n] [* n:uk] known [* s:uk] ! 1504094_1505775
+%mor:	intj|oh neo|x verb|know-Part-Past-S-irr !
+%gra:	1|3|DISCOURSE 2|3|DEP 3|0|ROOT 4|3|PUNCT
+*PAR:	&=kisses &=hugs &=laughs .
+@G:	Cinderella_intro
+*PAR:	oh , yes , I know . 1511799_1512800
+%mor:	intj|oh cm|cm intj|yes cm|cm pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|6|DISCOURSE 2|1|PUNCT 3|6|DISCOURSE 4|3|PUNCT 5|6|NSUBJ 6|0|ROOT 7|6|PUNCT
+*INV:	&=claps that was great &=laughs . 1513316_1514016
+%com:	others in background laugh and applaud
+%mor:	pron|that-Dem aux|be-Fin-Ind-Past-S3-irr adj|great-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*PAR:	<I know> [/] <I know> [/] I know . 1514616_1516706
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	ah &=tongue:out .
+%mor:	intj|ah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	that was wonderful . 1518478_1519270
+%mor:	pron|that-Dem aux|be-Fin-Ind-Past-S3-irr adj|wonderful-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*PAR:	I [//] &+n ah &=tongue:out &=hand:raise . 1519599_1519619
+%mor:	intj|ah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	you told the whole story . 1520359_1521540
+%mor:	pron|you-Prs-Nom-S2 verb|tell-Fin-Ind-Past-S2-irr det|the-Def-Art adj|whole-S1 noun|story-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|DET 4|5|AMOD 5|2|OBJ 6|2|PUNCT
+*INV:	I know &=laughs . 1524101_1524467
+%com:	someone whispers to INV
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*INV:	I know &=laughs . 1525401_1525961
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+@G:	Sandwich
+*INV:	&-uh okay now we're gonna move on to something &*PAR:okay a little different . 1528403_1530643
+%mor:	intj|okay adv|now pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 verb|go-Part-Pres-S~part|to verb|move-Inf-S adp|on adp|to pron|something-Ind-S1 det|a-Ind-Art adj|little-S1 adj|different-S1 .
+%gra:	1|5|DISCOURSE 2|5|ADVMOD 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|7|MARK 7|5|XCOMP 8|7|COMPOUND-PRT 9|10|CASE 10|7|OBL 11|12|DET 12|13|OBL-UNMARKED 13|10|AMOD 14|5|PUNCT
+*PAR:	yes , whew &=wipes:brow . [+ exc] 1530784_1531624
+%mor:	intj|yes cm|cm intj|whew .
+%gra:	1|0|ROOT 2|1|PUNCT 3|1|DISCOURSE 4|1|PUNCT
+*INV:	&=laughs tell me how you would make a peanut butter and jelly sandwich . 1533661_1537404
+%com:	other INV laughs in background
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 adv|how pron|you-Prs-Nom-S2 aux|would-Fin-S verb|make-Inf-S det|a-Ind-Art noun|peanut noun|butter-Acc cconj|and noun|jelly noun|sandwich .
+%gra:	1|0|ROOT 2|1|IOBJ 3|1|OBJ 4|6|NSUBJ 5|6|AUX 6|3|ADVCL-RELCL 7|9|DET 8|9|COMPOUND 9|6|OBJ 10|12|CC 11|12|COMPOUND 12|9|CONJ 13|1|PUNCT
+*PAR:	okay . [+ exc] 1538225_1538725
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um (.) bread [/] &=ges:bread bread &=ges:bread . 1540680_1545852
+%mor:	noun|bread .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=ges:grab &=imit:grab &=ges:grab &=imit:grab .
+*PAR:	and &-um &-uh &+k &+k jelly &=ges:grab &=ges:open &=imit:opening &=ges:scoop &=tongue:click &=spread &=imit:spreading . 1549375_1552638
+%mor:	cconj|and noun|jelly .
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*PAR:	and [/] and &-uh (.) butter . 1561629_1567715
+%mor:	cconj|and noun|butter .
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*PAR:	yes I know &=ges:close . [+ exc] 1568296_1568906
+%mor:	intj|yes pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*PAR:	and (.) +... 1570198_1570584
+%mor:	cconj|and +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=sighs I know &=hand:grasp . [+ exc] 1574482_1575095
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	&-um butter and &=ges:more +... 1576364_1578447
+%mor:	noun|butter cconj|and +...
+%gra:	1|0|ROOT 2|1|CC 3|1|PUNCT
+*PAR:	&=sighs &=finger:line one (.) &+t butter &=points . 1581769_1583909
+%mor:	num|one noun|butter .
+%gra:	1|2|NUMMOD 2|0|ROOT 3|2|PUNCT
+*PAR:	I know &=ges:more &=taps:table &+e +//. [+ exc] 1584169_1584664
+%mor:	pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 +//.
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	yeah . [+ exc] 1585270_1585547
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	okay &=ges:unsure . [+ exc] 1586730_1587062
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	and &=ges:top &=hand:cut yes [/] yes [/] yes [/] yes . 1588551_1594997
+%mor:	cconj|and intj|yes .
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*PAR:	and &=ges:eats . 1595433_1595933
+%mor:	cconj|and .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	okay . 1597454_1597713
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+< okay ? [+ exc] 1597524_1597824
+%mor:	intj|okay ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	yep . 1598184_1598253
+%mor:	intj|yep .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	BNT
+@Comment:	target replacements are entered for all error productions , errors are coded with the general [*] marking.
+*INV:	okay , the next thing I'm going to ask you to do is to tell me the names of some things . 1600152_1605862
+%mor:	intj|okay cm|cm det|the-Def-Art adj|next-S1 noun|thing-Ger pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S part|to verb|ask-Inf-S pron|you-Prs-Acc-S2 part|to verb|do-Inf-S aux|be-Fin-Ind-Pres-S3 part|to verb|tell-Inf-S pron|I-Prs-Acc-S1 det|the-Def-Art noun|name-Plur-Acc adp|of det|some-Def-Ind noun|thing-Plur .
+%gra:	1|16|DISCOURSE 2|1|PUNCT 3|5|DET 4|5|AMOD 5|16|NSUBJ-OUTER 6|8|NSUBJ 7|8|AUX 8|5|ACL-RELCL 9|10|MARK 10|8|XCOMP 11|10|IOBJ 12|13|MARK 13|10|XCOMP 14|16|COP 15|16|MARK 16|0|ROOT 17|16|IOBJ 18|19|DET 19|16|OBJ 20|22|CASE 21|22|DET 22|19|NMOD 23|16|PUNCT
+*PAR:	okay . 1606297_1606681
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	(.) what is this ? 1615166_1616126
+%mor:	pron|what-Int-S1 aux|be-Fin-Ind-Pres-S3 pron|this-Dem-S1 ?
+%gra:	1|0|ROOT 2|3|COP 3|1|NSUBJ 4|1|PUNCT
+*PAR:	aʊs@u [: house] [*] . 1616567_1617067
+%mor:	noun|house .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	comb . 1622660_1623160
+%mor:	noun|comb .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	&=turns:page .
+*PAR:	&+dus no [/] no +... 1629167_1630040
+%mor:	intj|no +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	dʌsɚ^brʌ@u [: toothbrush] [*] . 1636895_1637395
+%mor:	noun|toothbrush .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	no I know . 1639049_1640259
+%mor:	intj|no pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*PAR:	&=ges:taps_table yes [/] yes +... 1641794_1642754
+%mor:	intj|yes +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	it starts &+too +... 1643855_1644655
+%mor:	pron|it-Prs-Nom-S3 verb|start-Fin-Ind-Pres-S3 +...
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+*PAR:	tuspeɪsts@n [: toothbrush] [*] .
+%mor:	noun|toothbrush .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	yes [/] yes . 1648958_1649458
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	&=turns:page .
+*PAR:	octopus . 1657043_1657543
+%mor:	noun|octopus .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	&=turns:page .
+*PAR:	pɛntʃ@u [: bench] [*] . 1663154_1663654
+%mor:	noun|bench .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	&=turns:page .
+*PAR:	volcano . 1670024_1670321
+%mor:	noun|volcano .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	&=turns:page .
+*PAR:	&+k &-uh &+k &=ges okay . 1679632_1682796
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	yes , I know &=ges:writing . 1686763_1687423
+%mor:	intj|yes cm|cm pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*PAR:	yes , I know . 1692167_1693127
+%mor:	intj|yes cm|cm pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*PAR:	&=ges:writes a@l m@l +...
+%mor:	n:let|a n:let|m +...
+%gra:	1|2|DEP 2|0|ROOT 3|2|PUNCT
+*INV:	the first sound is &+ka +... 1704196_1705837
+%mor:	det|the-Def-Art adj|first-S1 noun|sound aux|be-Fin-Ind-Pres-S3 +...
+%gra:	1|3|DET 2|3|AMOD 3|0|ROOT 4|3|COP 5|3|PUNCT
+*PAR:	ah no +... 1709516_1709976
+%mor:	intj|ah intj|no +...
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*INV:	it's fine . 1722380_1722735
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adj|fine-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*INV:	you wrote it correctly . 1722840_1723960
+%mor:	pron|you-Prs-Nom-S2 verb|write-Fin-Ind-Past-S2-irr pron|it-Prs-Acc-S3 adv|correctly .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|OBJ 4|2|ADVMOD 5|2|PUNCT
+*PAR:	&=ges yes [/] yes . 1724060_1724680
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	+< that was the right word . 1724529_1725689
+%mor:	pron|that-Dem aux|be-Fin-Ind-Past-S3-irr det|the-Def-Art adj|right-S1 noun|word .
+%gra:	1|5|NSUBJ 2|5|COP 3|5|DET 4|5|AMOD 5|0|ROOT 6|5|PUNCT
+*PAR:	yes , &=laughs <I know> [/] I know . 1725961_1728802
+%mor:	intj|yes cm|cm pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*INV:	what's this ? 1729416_1729854
+%mor:	pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 pron|this-Dem-S1 ?
+%gra:	1|0|ROOT 2|3|COP 3|1|NSUBJ 4|1|PUNCT
+*PAR:	yeah , I know . 1758326_1759496
+%mor:	intj|yeah cm|cm pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*INV:	+< it begins with this sound &+bea +... 1759326_1760786
+%mor:	pron|it-Prs-Nom-S3 verb|begin-Fin-Ind-Pres-S3 adp|with det|this-Def-Dem-Sing noun|sound +...
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL 6|2|PUNCT
+*PAR:	bisɚ@u [: beaver] [*] ?
+%mor:	propn|beaver ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	beaver ! 1765569_1766069
+%mor:	propn|beaver !
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	there you go . 1766289_1767029
+%mor:	pron|there-Dem-S1 pron|you-Prs-Nom-S2 verb|go-Fin-Ind-Pres-S2 .
+%gra:	1|3|EXPL 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*PAR:	yes [/] yes [/] &*INV:okay yes [/] yes . 1769230_1770275
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	oh , (.) yes +... 1773672_1777914
+%mor:	intj|oh cm|cm intj|yes +...
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|PUNCT
+*PAR:	yes +... 1786028_1786528
+%mor:	intj|yes +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	okay +...
+%mor:	intj|okay +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	it begins with the sound &+ka +... 1793577_1795119
+%mor:	pron|it-Prs-Nom-S3 verb|begin-Fin-Ind-Pres-S3 adp|with det|the-Def-Art noun|sound +...
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL 6|2|PUNCT
+*PAR:	kæfɚ@n [: cactus] [*] .
+%mor:	noun|cactus .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	no . 1798824_1799065
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	let's move on . 1804141_1805001
+%mor:	verb|let-Fin-Imp-S~pron|we-Prs-Acc-P1 verb|move-Inf-S adp|on .
+%gra:	1|0|ROOT 2|1|OBJ 3|1|XCOMP 4|3|COMPOUND-PRT 5|1|PUNCT
+*PAR:	&-um &-um (..) oh damn . 1807584_1811687
+%mor:	intj|oh intj|damn .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*INV:	this begins with the sound &+ha +... 1820835_1822337
+%mor:	pron|this-Dem-S1 verb|begin-Fin-Ind-Pres-S3 adp|with det|the-Def-Art noun|sound +...
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL 6|2|PUNCT
+*PAR:	&=laughs &*INV:okay <I don't> [//] &-um (..) I don't know . 1830328_1833228
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*INV:	+< let's just move on . 1833248_1834349
+%mor:	verb|let-Fin-Imp-S~pron|we-Prs-Acc-P1 adv|just verb|move-Inf-S adp|on .
+%gra:	1|0|ROOT 2|1|OBJ 3|4|ADVMOD 4|1|XCOMP 5|4|COMPOUND-PRT 6|1|PUNCT
+*PAR:	doctor , yes . 1840971_1842471
+%mor:	noun|doctor cm|cm intj|yes .
+%gra:	1|0|ROOT 2|3|PUNCT 3|1|DISCOURSE 4|1|PUNCT
+*PAR:	doctor &-um +... 1847092_1848293
+%mor:	noun|doctor +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	yes , I know . 1849817_1850407
+%mor:	intj|yes cm|cm pron|I-Prs-Nom-S1 verb|know-Fin-Ind-Pres-S1 .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*PAR:	&=ges:chest yes [/] yes [/] yes [/] yes . 1850722_1852638
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um I don't know . 1853907_1855307
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	oh , yes [/] yes [/] yes [/] yes . 1860061_1862182
+%mor:	intj|oh cm|cm intj|yes .
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|PUNCT
+*PAR:	dɛsəbɛst@u [: stethoscope] [*] .
+%mor:	noun|stethoscope .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	you're on the right track . 1869476_1870376
+%mor:	pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 adp|on det|the-Def-Art adj|right-S1 noun|track .
+%gra:	1|6|NSUBJ 2|6|COP 3|6|CASE 4|6|DET 5|6|AMOD 6|0|ROOT 7|6|PUNCT
+*PAR:	yes [/] &*INV:yeah yes . 1870423_1870976
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	yeah .
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	yeah .
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	how about this one ? 1873138_1873753
+%mor:	adv|how adp|about det|this-Def-Dem-Sing noun|one ?
+%gra:	1|0|ROOT 2|4|CASE 3|4|DET 4|1|OBL 5|1|PUNCT
+*PAR:	ɑkɝnɚn@u [: unicorn] [*] . 1877041_1877541
+%mor:	noun|unicorn .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	yeah ? 1881224_1881522
+%mor:	intj|yeah ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	almost exactly . 1883285_1884305
+%mor:	adv|almost adv|exactly .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|PUNCT
+*PAR:	yeah okay . 1884697_1885447
+%mor:	intj|yeah intj|okay .
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*PAR:	oh god +... 1889570_1890070
+%mor:	intj|oh propn|god +...
+%gra:	1|2|DISCOURSE 2|0|ROOT 3|2|PUNCT
+*PAR:	&=ges:fingers_tripod three +...
+%mor:	num|three +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=ges:fingers_tripod yes &-um +... 1895880_1896121
+%mor:	intj|yes +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	I don't know . 1914473_1915153
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*INV:	okay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	how (a)bout &*PAR:oh this one ? 1916248_1917008
+%mor:	adv|how adp|about det|this-Def-Dem-Sing noun|one ?
+%gra:	1|0|ROOT 2|4|CASE 3|4|DET 4|1|OBL 5|1|PUNCT
+*INV:	yep .
+%mor:	intj|yep .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	yes &+s &-um +...
+%mor:	intj|yes +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	oh &+s +... 1933618_1933659
+%mor:	intj|oh +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	it starts with this &+sph +... 1939992_1941172
+%mor:	pron|it-Prs-Nom-S3 verb|start-Fin-Ind-Pres-S3 adp|with pron|this-Dem-S1 +...
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|CASE 4|2|OBL 5|2|PUNCT
+*PAR:	&=laughs &+s sɛfʌs@u [: sphinx] [*] . 1945676_1946176
+%mor:	noun|sphinx .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	I don't know . 1946837_1947284
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*INV:	close . 1947373_1947763
+%mor:	verb|close-Fin-Imp-S .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	yeah I [/] I dunno . 1947903_1949319
+%mor:	intj|yeah pron|I-Prs-Nom-S1 verb|dunno-Fin-Ind-Pres-S1 .
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*PAR:	art . 1952382_1952785
+%mor:	noun|art .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	mhm . 1953803_1954071
+%mor:	intj|mhm .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	pen . 1955224_1955724
+%mor:	noun|pen .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	so , what do we call this &=ges:circles ? 1957386_1958687
+%mor:	adv|so cm|cm pron|what-Int-S1 aux|do-Fin-Ind-Pres-P1 pron|we-Prs-Nom-P1 verb|call-Inf-S pron|this-Dem-S1 ?
+%gra:	1|6|DISCOURSE 2|1|PUNCT 3|6|OBJ 4|6|AUX 5|6|NSUBJ 6|0|ROOT 7|6|OBJ 8|6|PUNCT
+*PAR:	+< and &-um (..) oh +... 1958764_1962706
+%mor:	cconj|and intj|oh +...
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*INV:	it starts with the sound &+pal +... 1966949_1968230
+%mor:	pron|it-Prs-Nom-S3 verb|start-Fin-Ind-Pres-S3 adp|with det|the-Def-Art noun|sound +...
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL 6|2|PUNCT
+*PAR:	&+pal ?
+*PAR:	oh +...
+%mor:	intj|oh +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	alright that's enough of that . 1981440_1982886
+%mor:	intj|alright pron|that-Dem~aux|be-Fin-Ind-Pres-S3 adj|enough-S1 adp|of pron|that-Dem .
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|6|CASE 6|4|OBL 7|4|PUNCT
+@End

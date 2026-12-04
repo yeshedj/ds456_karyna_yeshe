@@ -1,0 +1,11 @@
+group,metric,n,mean,median,min,max
+all,wer_strict,18,0.4473,0.246,0.0624,2.8889
+all,wer_lenient,18,0.3228,0.2298,0.0566,0.9
+all,cer_lenient,18,0.2422,0.1477,0.0345,0.9302
+all,lcs_precision,18,0.8154,0.8306,0.6117,1.0
+all,lcs_recall,18,0.7209,0.7814,0.1,0.9576
+all,lcs_f1,18,0.7362,0.8019,0.1818,0.9588
+all,jaccard_words,18,0.6453,0.6915,0.1429,0.9056
+all,jaccard_bigrams,18,0.4885,0.5167,0.0833,0.8496
+all,content_recall,18,0.7045,0.8075,0.0,0.9498
+all,length_ratio,18,0.8902,0.977,0.1,1.133

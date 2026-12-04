@@ -639,3 +639,515 @@ kansas03,whisper,Q29,3,ID,14,"Based only on this retelling, does the fairy godmo
 kansas03,whisper,Q30,5,ID,21;22;23,"Based only on this retelling, does Cinderella lose her slipper because she is in a hurry?",maybe,,,gpt-6-luna
 kansas03,whisper,Q31,6,ID,33;34,"Based only on this retelling, does Cinderella want to marry the prince?",maybe,,,gpt-6-luna
 kansas03,whisper,Q32,6,ID,6;33,"Based only on this retelling, is the king happy that the prince finds a wife?",maybe,,,gpt-6-luna
+ACWT01a,human,Q01,1,SMI,2,"Based only on this retelling, does Cinderella live with her stepmother and/or stepsisters?",maybe,,,gpt-6-luna
+ACWT01a,human,Q02,1,SMI,3,"Based only on this retelling, are the stepmother and/or stepsisters nice to Cinderella?",maybe,,,gpt-6-luna
+ACWT01a,human,Q03,1,SMI,4,"Based only on this retelling, is Cinderella a servant for the stepmothers and stepsisters?",maybe,,,gpt-6-luna
+ACWT01a,human,Q04,2,SMI,6;7,"Based only on this retelling, does the prince need to find a wife?",maybe,,,gpt-6-luna
+ACWT01a,human,Q05,3,SMI,10;12,"Based only on this retelling, does Cinderella stay home from the ball?",no,She got to go to the dance,True,gpt-6-luna
+ACWT01a,human,Q06,4,SMI,19,"Based only on this retelling, does the prince dance with the stepmother?",maybe,,,gpt-6-luna
+ACWT01a,human,Q07,6,SMI,34,"Based only on this retelling, do Cinderella and the prince live happily ever after?",maybe,,,gpt-6-luna
+ACWT01a,human,Q08,5,SMI,20;25;27,"Based only on this retelling, does the prince use the glass slipper to find the girl he loves?",maybe,,,gpt-6-luna
+ACWT01a,human,Q09,2,SD,8,"Based only on this retelling, do they get an invitation to the ball?",maybe,,,gpt-6-luna
+ACWT01a,human,Q10,2,SD,10,"Based only on this retelling, does the stepmother tell Cinderella she can go to the ball?",maybe,,,gpt-6-luna
+ACWT01a,human,Q11,3,SD,14;15,"Based only on this retelling, does the fairy godmother use magic to help Cinderella?",maybe,,,gpt-6-luna
+ACWT01a,human,Q12,4,SD,18,"Based only on this retelling, does Cinderella have to leave the ball by morning?",maybe,,,gpt-6-luna
+ACWT01a,human,Q13,5,SD,22;23,"Based only on this retelling, does Cinderella lose her glass slipper running down the stairs?",maybe,,,gpt-6-luna
+ACWT01a,human,Q14,5,SD,25,"Based only on this retelling, does the prince find the shoe?",maybe,,,gpt-6-luna
+ACWT01a,human,Q15,6,SD,30,"Based only on this retelling, does the slipper fit the stepsisters?",maybe,,,gpt-6-luna
+ACWT01a,human,Q16,4,SD,17,"Based only on this retelling, does Cinderella travel to the ball on a horse?",maybe,,,gpt-6-luna
+ACWT01a,human,Q17,2,IMI,7;8,"Based only on this retelling, does the king invite the whole kingdom to the ball?",maybe,,,gpt-6-luna
+ACWT01a,human,Q18,3,IMI,14;15;16,"Based only on this retelling, is the fairy godmother nice to Cinderella?",maybe,,,gpt-6-luna
+ACWT01a,human,Q19,3,IMI,16,"Based only on this retelling, does Cinderella turn into a princess?",maybe,,,gpt-6-luna
+ACWT01a,human,Q20,4,IMI,20,"Based only on this retelling, does the prince fall in love with one of the stepsisters?",maybe,,,gpt-6-luna
+ACWT01a,human,Q21,5,IMI,27,"Based only on this retelling, does the prince search the whole kingdom for Cinderella after the ball?",maybe,,,gpt-6-luna
+ACWT01a,human,Q22,6,IMI,27;29,"Based only on this retelling, does every girl in the kingdom try on the glass slipper?",maybe,,,gpt-6-luna
+ACWT01a,human,Q23,6,IMI,33;34,"Based only on this retelling, does Cinderella's life change after the prince finds her?",maybe,,,gpt-6-luna
+ACWT01a,human,Q24,6,IMI,33,"Based only on this retelling, are the stepmother and/or stepsisters happy for Cinderella?",maybe,,,gpt-6-luna
+ACWT01a,human,Q25,2,ID,10,"Based only on this retelling, is Cinderella unable to attend the ball because her stepmother does not want her to go?",no,She got to go to the dance,True,gpt-6-luna
+ACWT01a,human,Q26,3,ID,16,"Based only on this retelling, is Cinderella beautiful?",maybe,,,gpt-6-luna
+ACWT01a,human,Q27,6,ID,32,"Based only on this retelling, does the fact that the slipper fits Cinderella prove that she is the woman from the ball?",maybe,,,gpt-6-luna
+ACWT01a,human,Q28,6,ID,28;31,"Based only on this retelling, does the prince recognize Cinderella immediately?",maybe,,,gpt-6-luna
+ACWT01a,human,Q29,3,ID,14,"Based only on this retelling, does the fairy godmother help Cinderella because she hates the stepmother?",maybe,,,gpt-6-luna
+ACWT01a,human,Q30,5,ID,21;22;23,"Based only on this retelling, does Cinderella lose her slipper because she is in a hurry?",maybe,,,gpt-6-luna
+ACWT01a,human,Q31,6,ID,33;34,"Based only on this retelling, does Cinderella want to marry the prince?",maybe,,,gpt-6-luna
+ACWT01a,human,Q32,6,ID,6;33,"Based only on this retelling, is the king happy that the prince finds a wife?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q01,1,SMI,2,"Based only on this retelling, does Cinderella live with her stepmother and/or stepsisters?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q02,1,SMI,3,"Based only on this retelling, are the stepmother and/or stepsisters nice to Cinderella?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q03,1,SMI,4,"Based only on this retelling, is Cinderella a servant for the stepmothers and stepsisters?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q04,2,SMI,6;7,"Based only on this retelling, does the prince need to find a wife?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q05,3,SMI,10;12,"Based only on this retelling, does Cinderella stay home from the ball?",no,she got to go to the dance,True,gpt-6-luna
+ACWT01a,whisper,Q06,4,SMI,19,"Based only on this retelling, does the prince dance with the stepmother?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q07,6,SMI,34,"Based only on this retelling, do Cinderella and the prince live happily ever after?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q08,5,SMI,20;25;27,"Based only on this retelling, does the prince use the glass slipper to find the girl he loves?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q09,2,SD,8,"Based only on this retelling, do they get an invitation to the ball?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q10,2,SD,10,"Based only on this retelling, does the stepmother tell Cinderella she can go to the ball?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q11,3,SD,14;15,"Based only on this retelling, does the fairy godmother use magic to help Cinderella?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q12,4,SD,18,"Based only on this retelling, does Cinderella have to leave the ball by morning?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q13,5,SD,22;23,"Based only on this retelling, does Cinderella lose her glass slipper running down the stairs?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q14,5,SD,25,"Based only on this retelling, does the prince find the shoe?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q15,6,SD,30,"Based only on this retelling, does the slipper fit the stepsisters?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q16,4,SD,17,"Based only on this retelling, does Cinderella travel to the ball on a horse?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q17,2,IMI,7;8,"Based only on this retelling, does the king invite the whole kingdom to the ball?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q18,3,IMI,14;15;16,"Based only on this retelling, is the fairy godmother nice to Cinderella?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q19,3,IMI,16,"Based only on this retelling, does Cinderella turn into a princess?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q20,4,IMI,20,"Based only on this retelling, does the prince fall in love with one of the stepsisters?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q21,5,IMI,27,"Based only on this retelling, does the prince search the whole kingdom for Cinderella after the ball?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q22,6,IMI,27;29,"Based only on this retelling, does every girl in the kingdom try on the glass slipper?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q23,6,IMI,33;34,"Based only on this retelling, does Cinderella's life change after the prince finds her?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q24,6,IMI,33,"Based only on this retelling, are the stepmother and/or stepsisters happy for Cinderella?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q25,2,ID,10,"Based only on this retelling, is Cinderella unable to attend the ball because her stepmother does not want her to go?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q26,3,ID,16,"Based only on this retelling, is Cinderella beautiful?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q27,6,ID,32,"Based only on this retelling, does the fact that the slipper fits Cinderella prove that she is the woman from the ball?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q28,6,ID,28;31,"Based only on this retelling, does the prince recognize Cinderella immediately?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q29,3,ID,14,"Based only on this retelling, does the fairy godmother help Cinderella because she hates the stepmother?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q30,5,ID,21;22;23,"Based only on this retelling, does Cinderella lose her slipper because she is in a hurry?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q31,6,ID,33;34,"Based only on this retelling, does Cinderella want to marry the prince?",maybe,,,gpt-6-luna
+ACWT01a,whisper,Q32,6,ID,6;33,"Based only on this retelling, is the king happy that the prince finds a wife?",maybe,,,gpt-6-luna
+ACWT02a,human,Q01,1,SMI,2,"Based only on this retelling, does Cinderella live with her stepmother and/or stepsisters?",maybe,,,gpt-6-luna
+ACWT02a,human,Q02,1,SMI,3,"Based only on this retelling, are the stepmother and/or stepsisters nice to Cinderella?",yes,mice sisters pretty tore dress that she love.,True,gpt-6-luna
+ACWT02a,human,Q03,1,SMI,4,"Based only on this retelling, is Cinderella a servant for the stepmothers and stepsisters?",maybe,,,gpt-6-luna
+ACWT02a,human,Q04,2,SMI,6;7,"Based only on this retelling, does the prince need to find a wife?",maybe,,,gpt-6-luna
+ACWT02a,human,Q05,3,SMI,10;12,"Based only on this retelling, does Cinderella stay home from the ball?",no,"Well so, she goes.",True,gpt-6-luna
+ACWT02a,human,Q06,4,SMI,19,"Based only on this retelling, does the prince dance with the stepmother?",maybe,,,gpt-6-luna
+ACWT02a,human,Q07,6,SMI,34,"Based only on this retelling, do Cinderella and the prince live happily ever after?",maybe,,,gpt-6-luna
+ACWT02a,human,Q08,5,SMI,20;25;27,"Based only on this retelling, does the prince use the glass slipper to find the girl he loves?",maybe,,,gpt-6-luna
+ACWT02a,human,Q09,2,SD,8,"Based only on this retelling, do they get an invitation to the ball?",maybe,,,gpt-6-luna
+ACWT02a,human,Q10,2,SD,10,"Based only on this retelling, does the stepmother tell Cinderella she can go to the ball?",maybe,,,gpt-6-luna
+ACWT02a,human,Q11,3,SD,14;15,"Based only on this retelling, does the fairy godmother use magic to help Cinderella?",yes,her wand. And she made her all beautiful.,True,gpt-6-luna
+ACWT02a,human,Q12,4,SD,18,"Based only on this retelling, does Cinderella have to leave the ball by morning?",yes,remember you have to get back by twelve o'clock.,True,gpt-6-luna
+ACWT02a,human,Q13,5,SD,22;23,"Based only on this retelling, does Cinderella lose her glass slipper running down the stairs?",maybe,,,gpt-6-luna
+ACWT02a,human,Q14,5,SD,25,"Based only on this retelling, does the prince find the shoe?",maybe,,,gpt-6-luna
+ACWT02a,human,Q15,6,SD,30,"Based only on this retelling, does the slipper fit the stepsisters?",no,But the other shoes they don't fit.,True,gpt-6-luna
+ACWT02a,human,Q16,4,SD,17,"Based only on this retelling, does Cinderella travel to the ball on a horse?",maybe,,,gpt-6-luna
+ACWT02a,human,Q17,2,IMI,7;8,"Based only on this retelling, does the king invite the whole kingdom to the ball?",maybe,,,gpt-6-luna
+ACWT02a,human,Q18,3,IMI,14;15;16,"Based only on this retelling, is the fairy godmother nice to Cinderella?",yes,And she made her all beautiful.,True,gpt-6-luna
+ACWT02a,human,Q19,3,IMI,16,"Based only on this retelling, does Cinderella turn into a princess?",maybe,,,gpt-6-luna
+ACWT02a,human,Q20,4,IMI,20,"Based only on this retelling, does the prince fall in love with one of the stepsisters?",no,prince fall in in love with her.,True,gpt-6-luna
+ACWT02a,human,Q21,5,IMI,27,"Based only on this retelling, does the prince search the whole kingdom for Cinderella after the ball?",maybe,,,gpt-6-luna
+ACWT02a,human,Q22,6,IMI,27;29,"Based only on this retelling, does every girl in the kingdom try on the glass slipper?",maybe,,,gpt-6-luna
+ACWT02a,human,Q23,6,IMI,33;34,"Based only on this retelling, does Cinderella's life change after the prince finds her?",yes,And she got married to the prince.,True,gpt-6-luna
+ACWT02a,human,Q24,6,IMI,33,"Based only on this retelling, are the stepmother and/or stepsisters happy for Cinderella?",maybe,,,gpt-6-luna
+ACWT02a,human,Q25,2,ID,10,"Based only on this retelling, is Cinderella unable to attend the ball because her stepmother does not want her to go?",no,"Well so, she goes.",True,gpt-6-luna
+ACWT02a,human,Q26,3,ID,16,"Based only on this retelling, is Cinderella beautiful?",yes,Cinderella was pretty girl.,True,gpt-6-luna
+ACWT02a,human,Q27,6,ID,32,"Based only on this retelling, does the fact that the slipper fits Cinderella prove that she is the woman from the ball?",maybe,,,gpt-6-luna
+ACWT02a,human,Q28,6,ID,28;31,"Based only on this retelling, does the prince recognize Cinderella immediately?",maybe,,,gpt-6-luna
+ACWT02a,human,Q29,3,ID,14,"Based only on this retelling, does the fairy godmother help Cinderella because she hates the stepmother?",maybe,,,gpt-6-luna
+ACWT02a,human,Q30,5,ID,21;22;23,"Based only on this retelling, does Cinderella lose her slipper because she is in a hurry?",yes,And she's runnin and running. And she left her glass shoes behind.,True,gpt-6-luna
+ACWT02a,human,Q31,6,ID,33;34,"Based only on this retelling, does Cinderella want to marry the prince?",maybe,,,gpt-6-luna
+ACWT02a,human,Q32,6,ID,6;33,"Based only on this retelling, is the king happy that the prince finds a wife?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q01,1,SMI,2,"Based only on this retelling, does Cinderella live with her stepmother and/or stepsisters?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q02,1,SMI,3,"Based only on this retelling, are the stepmother and/or stepsisters nice to Cinderella?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q03,1,SMI,4,"Based only on this retelling, is Cinderella a servant for the stepmothers and stepsisters?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q04,2,SMI,6;7,"Based only on this retelling, does the prince need to find a wife?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q05,3,SMI,10;12,"Based only on this retelling, does Cinderella stay home from the ball?",no,she goes,True,gpt-6-luna
+ACWT02a,whisper,Q06,4,SMI,19,"Based only on this retelling, does the prince dance with the stepmother?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q07,6,SMI,34,"Based only on this retelling, do Cinderella and the prince live happily ever after?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q08,5,SMI,20;25;27,"Based only on this retelling, does the prince use the glass slipper to find the girl he loves?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q09,2,SD,8,"Based only on this retelling, do they get an invitation to the ball?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q10,2,SD,10,"Based only on this retelling, does the stepmother tell Cinderella she can go to the ball?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q11,3,SD,14;15,"Based only on this retelling, does the fairy godmother use magic to help Cinderella?",yes,her wand,True,gpt-6-luna
+ACWT02a,whisper,Q12,4,SD,18,"Based only on this retelling, does Cinderella have to leave the ball by morning?",yes,you have to get that by 12 of quiles,True,gpt-6-luna
+ACWT02a,whisper,Q13,5,SD,22;23,"Based only on this retelling, does Cinderella lose her glass slipper running down the stairs?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q14,5,SD,25,"Based only on this retelling, does the prince find the shoe?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q15,6,SD,30,"Based only on this retelling, does the slipper fit the stepsisters?",no,the other shoes they don't fit,True,gpt-6-luna
+ACWT02a,whisper,Q16,4,SD,17,"Based only on this retelling, does Cinderella travel to the ball on a horse?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q17,2,IMI,7;8,"Based only on this retelling, does the king invite the whole kingdom to the ball?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q18,3,IMI,14;15;16,"Based only on this retelling, is the fairy godmother nice to Cinderella?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q19,3,IMI,16,"Based only on this retelling, does Cinderella turn into a princess?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q20,4,IMI,20,"Based only on this retelling, does the prince fall in love with one of the stepsisters?",no,fall in love with her,True,gpt-6-luna
+ACWT02a,whisper,Q21,5,IMI,27,"Based only on this retelling, does the prince search the whole kingdom for Cinderella after the ball?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q22,6,IMI,27;29,"Based only on this retelling, does every girl in the kingdom try on the glass slipper?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q23,6,IMI,33;34,"Based only on this retelling, does Cinderella's life change after the prince finds her?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q24,6,IMI,33,"Based only on this retelling, are the stepmother and/or stepsisters happy for Cinderella?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q25,2,ID,10,"Based only on this retelling, is Cinderella unable to attend the ball because her stepmother does not want her to go?",no,she goes,True,gpt-6-luna
+ACWT02a,whisper,Q26,3,ID,16,"Based only on this retelling, is Cinderella beautiful?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q27,6,ID,32,"Based only on this retelling, does the fact that the slipper fits Cinderella prove that she is the woman from the ball?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q28,6,ID,28;31,"Based only on this retelling, does the prince recognize Cinderella immediately?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q29,3,ID,14,"Based only on this retelling, does the fairy godmother help Cinderella because she hates the stepmother?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q30,5,ID,21;22;23,"Based only on this retelling, does Cinderella lose her slipper because she is in a hurry?",yes,she's running in and wanting. And she less her glass chewed pecan.,True,gpt-6-luna
+ACWT02a,whisper,Q31,6,ID,33;34,"Based only on this retelling, does Cinderella want to marry the prince?",maybe,,,gpt-6-luna
+ACWT02a,whisper,Q32,6,ID,6;33,"Based only on this retelling, is the king happy that the prince finds a wife?",maybe,,,gpt-6-luna
+ACWT04a,human,Q01,1,SMI,2,"Based only on this retelling, does Cinderella live with her stepmother and/or stepsisters?",yes,And then she's stuck with that nasty stepmother.,True,gpt-6-luna
+ACWT04a,human,Q02,1,SMI,3,"Based only on this retelling, are the stepmother and/or stepsisters nice to Cinderella?",no,And e stepsisters they basically take it away from her.,True,gpt-6-luna
+ACWT04a,human,Q03,1,SMI,4,"Based only on this retelling, is Cinderella a servant for the stepmothers and stepsisters?",maybe,,,gpt-6-luna
+ACWT04a,human,Q04,2,SMI,6;7,"Based only on this retelling, does the prince need to find a wife?",yes,the king wants the prince to get married.,True,gpt-6-luna
+ACWT04a,human,Q05,3,SMI,10;12,"Based only on this retelling, does Cinderella stay home from the ball?",no,when she gets when she gets there he's enthralled with her.,True,gpt-6-luna
+ACWT04a,human,Q06,4,SMI,19,"Based only on this retelling, does the prince dance with the stepmother?",maybe,,,gpt-6-luna
+ACWT04a,human,Q07,6,SMI,34,"Based only on this retelling, do Cinderella and the prince live happily ever after?",maybe,,,gpt-6-luna
+ACWT04a,human,Q08,5,SMI,20;25;27,"Based only on this retelling, does the prince use the glass slipper to find the girl he loves?",no,But he tries on tries tries on the shoe to the other stepsisters.,True,gpt-6-luna
+ACWT04a,human,Q09,2,SD,8,"Based only on this retelling, do they get an invitation to the ball?",maybe,,,gpt-6-luna
+ACWT04a,human,Q10,2,SD,10,"Based only on this retelling, does the stepmother tell Cinderella she can go to the ball?",maybe,,,gpt-6-luna
+ACWT04a,human,Q11,3,SD,14;15,"Based only on this retelling, does the fairy godmother use magic to help Cinderella?",maybe,,,gpt-6-luna
+ACWT04a,human,Q12,4,SD,18,"Based only on this retelling, does Cinderella have to leave the ball by morning?",no,And tells her to be home by midnight.,True,gpt-6-luna
+ACWT04a,human,Q13,5,SD,22;23,"Based only on this retelling, does Cinderella lose her glass slipper running down the stairs?",maybe,,,gpt-6-luna
+ACWT04a,human,Q14,5,SD,25,"Based only on this retelling, does the prince find the shoe?",maybe,,,gpt-6-luna
+ACWT04a,human,Q15,6,SD,30,"Based only on this retelling, does the slipper fit the stepsisters?",maybe,,,gpt-6-luna
+ACWT04a,human,Q16,4,SD,17,"Based only on this retelling, does Cinderella travel to the ball on a horse?",maybe,,,gpt-6-luna
+ACWT04a,human,Q17,2,IMI,7;8,"Based only on this retelling, does the king invite the whole kingdom to the ball?",maybe,,,gpt-6-luna
+ACWT04a,human,Q18,3,IMI,14;15;16,"Based only on this retelling, is the fairy godmother nice to Cinderella?",yes,And her does her up.,True,gpt-6-luna
+ACWT04a,human,Q19,3,IMI,16,"Based only on this retelling, does Cinderella turn into a princess?",maybe,,,gpt-6-luna
+ACWT04a,human,Q20,4,IMI,20,"Based only on this retelling, does the prince fall in love with one of the stepsisters?",no,when she gets when she gets there he's enthralled with her.,True,gpt-6-luna
+ACWT04a,human,Q21,5,IMI,27,"Based only on this retelling, does the prince search the whole kingdom for Cinderella after the ball?",maybe,,,gpt-6-luna
+ACWT04a,human,Q22,6,IMI,27;29,"Based only on this retelling, does every girl in the kingdom try on the glass slipper?",maybe,,,gpt-6-luna
+ACWT04a,human,Q23,6,IMI,33;34,"Based only on this retelling, does Cinderella's life change after the prince finds her?",yes,And she gets married.,True,gpt-6-luna
+ACWT04a,human,Q24,6,IMI,33,"Based only on this retelling, are the stepmother and/or stepsisters happy for Cinderella?",no,And yeah they're really mad.,True,gpt-6-luna
+ACWT04a,human,Q25,2,ID,10,"Based only on this retelling, is Cinderella unable to attend the ball because her stepmother does not want her to go?",no,when she gets when she gets there he's enthralled with her.,True,gpt-6-luna
+ACWT04a,human,Q26,3,ID,16,"Based only on this retelling, is Cinderella beautiful?",maybe,,,gpt-6-luna
+ACWT04a,human,Q27,6,ID,32,"Based only on this retelling, does the fact that the slipper fits Cinderella prove that she is the woman from the ball?",maybe,,,gpt-6-luna
+ACWT04a,human,Q28,6,ID,28;31,"Based only on this retelling, does the prince recognize Cinderella immediately?",maybe,,,gpt-6-luna
+ACWT04a,human,Q29,3,ID,14,"Based only on this retelling, does the fairy godmother help Cinderella because she hates the stepmother?",maybe,,,gpt-6-luna
+ACWT04a,human,Q30,5,ID,21;22;23,"Based only on this retelling, does Cinderella lose her slipper because she is in a hurry?",maybe,,,gpt-6-luna
+ACWT04a,human,Q31,6,ID,33;34,"Based only on this retelling, does Cinderella want to marry the prince?",maybe,,,gpt-6-luna
+ACWT04a,human,Q32,6,ID,6;33,"Based only on this retelling, is the king happy that the prince finds a wife?",maybe,,,gpt-6-luna
+ACWT04a,whisper,Q01,1,SMI,2,"Based only on this retelling, does Cinderella live with her stepmother and/or stepsisters?",yes,she's stuck with that nasty stepmother,True,gpt-6-luna
+ACWT04a,whisper,Q02,1,SMI,3,"Based only on this retelling, are the stepmother and/or stepsisters nice to Cinderella?",no,they're really mad. And they lock her up in a room,True,gpt-6-luna
+ACWT04a,whisper,Q03,1,SMI,4,"Based only on this retelling, is Cinderella a servant for the stepmothers and stepsisters?",maybe,,,gpt-6-luna
+ACWT04a,whisper,Q04,2,SMI,6;7,"Based only on this retelling, does the prince need to find a wife?",yes,the king wants the prince to get married,True,gpt-6-luna
+ACWT04a,whisper,Q05,3,SMI,10;12,"Based only on this retelling, does Cinderella stay home from the ball?",no,"when she gets there, he's enthralled with her",True,gpt-6-luna
+ACWT04a,whisper,Q06,4,SMI,19,"Based only on this retelling, does the prince dance with the stepmother?",maybe,,,gpt-6-luna
+ACWT04a,whisper,Q07,6,SMI,34,"Based only on this retelling, do Cinderella and the prince live happily ever after?",maybe,,,gpt-6-luna
+ACWT04a,whisper,Q08,5,SMI,20;25;27,"Based only on this retelling, does the prince use the glass slipper to find the girl he loves?",no,he's just the minion or something but he tries on tries on the shoot,True,gpt-6-luna
+ACWT04a,whisper,Q09,2,SD,8,"Based only on this retelling, do they get an invitation to the ball?",maybe,,,gpt-6-luna
+ACWT04a,whisper,Q10,2,SD,10,"Based only on this retelling, does the stepmother tell Cinderella she can go to the ball?",maybe,,,gpt-6-luna
+ACWT04a,whisper,Q11,3,SD,14;15,"Based only on this retelling, does the fairy godmother use magic to help Cinderella?",maybe,,,gpt-6-luna
+ACWT04a,whisper,Q12,4,SD,18,"Based only on this retelling, does Cinderella have to leave the ball by morning?",no,tells her to be home by midnight,True,gpt-6-luna
+ACWT04a,whisper,Q13,5,SD,22;23,"Based only on this retelling, does Cinderella lose her glass slipper running down the stairs?",maybe,,,gpt-6-luna
+ACWT04a,whisper,Q14,5,SD,25,"Based only on this retelling, does the prince find the shoe?",maybe,,,gpt-6-luna
+ACWT04a,whisper,Q15,6,SD,30,"Based only on this retelling, does the slipper fit the stepsisters?",maybe,,,gpt-6-luna
+ACWT04a,whisper,Q16,4,SD,17,"Based only on this retelling, does Cinderella travel to the ball on a horse?",maybe,,,gpt-6-luna
+ACWT04a,whisper,Q17,2,IMI,7;8,"Based only on this retelling, does the king invite the whole kingdom to the ball?",maybe,,,gpt-6-luna
+ACWT04a,whisper,Q18,3,IMI,14;15;16,"Based only on this retelling, is the fairy godmother nice to Cinderella?",yes,she meets a very godmother and does her up,True,gpt-6-luna
+ACWT04a,whisper,Q19,3,IMI,16,"Based only on this retelling, does Cinderella turn into a princess?",maybe,,,gpt-6-luna
+ACWT04a,whisper,Q20,4,IMI,20,"Based only on this retelling, does the prince fall in love with one of the stepsisters?",no,"when she gets there, he's enthralled with her",True,gpt-6-luna
+ACWT04a,whisper,Q21,5,IMI,27,"Based only on this retelling, does the prince search the whole kingdom for Cinderella after the ball?",maybe,,,gpt-6-luna
+ACWT04a,whisper,Q22,6,IMI,27;29,"Based only on this retelling, does every girl in the kingdom try on the glass slipper?",no,he tries on tries on the shoot to the other septisters and then Tinder Rella tries on,True,gpt-6-luna
+ACWT04a,whisper,Q23,6,IMI,33;34,"Based only on this retelling, does Cinderella's life change after the prince finds her?",yes,she's happy and she gets married,True,gpt-6-luna
+ACWT04a,whisper,Q24,6,IMI,33,"Based only on this retelling, are the stepmother and/or stepsisters happy for Cinderella?",no,they're really mad. And they lock her up in a room,True,gpt-6-luna
+ACWT04a,whisper,Q25,2,ID,10,"Based only on this retelling, is Cinderella unable to attend the ball because her stepmother does not want her to go?",no,"when she gets there, he's enthralled with her",True,gpt-6-luna
+ACWT04a,whisper,Q26,3,ID,16,"Based only on this retelling, is Cinderella beautiful?",maybe,,,gpt-6-luna
+ACWT04a,whisper,Q27,6,ID,32,"Based only on this retelling, does the fact that the slipper fits Cinderella prove that she is the woman from the ball?",maybe,,,gpt-6-luna
+ACWT04a,whisper,Q28,6,ID,28;31,"Based only on this retelling, does the prince recognize Cinderella immediately?",maybe,,,gpt-6-luna
+ACWT04a,whisper,Q29,3,ID,14,"Based only on this retelling, does the fairy godmother help Cinderella because she hates the stepmother?",maybe,,,gpt-6-luna
+ACWT04a,whisper,Q30,5,ID,21;22;23,"Based only on this retelling, does Cinderella lose her slipper because she is in a hurry?",maybe,,,gpt-6-luna
+ACWT04a,whisper,Q31,6,ID,33;34,"Based only on this retelling, does Cinderella want to marry the prince?",maybe,,,gpt-6-luna
+ACWT04a,whisper,Q32,6,ID,6;33,"Based only on this retelling, is the king happy that the prince finds a wife?",maybe,,,gpt-6-luna
+ACWT08a,human,Q01,1,SMI,2,"Based only on this retelling, does Cinderella live with her stepmother and/or stepsisters?",maybe,,,gpt-6-luna
+ACWT08a,human,Q02,1,SMI,3,"Based only on this retelling, are the stepmother and/or stepsisters nice to Cinderella?",maybe,,,gpt-6-luna
+ACWT08a,human,Q03,1,SMI,4,"Based only on this retelling, is Cinderella a servant for the stepmothers and stepsisters?",maybe,,,gpt-6-luna
+ACWT08a,human,Q04,2,SMI,6;7,"Based only on this retelling, does the prince need to find a wife?",maybe,,,gpt-6-luna
+ACWT08a,human,Q05,3,SMI,10;12,"Based only on this retelling, does Cinderella stay home from the ball?",maybe,,,gpt-6-luna
+ACWT08a,human,Q06,4,SMI,19,"Based only on this retelling, does the prince dance with the stepmother?",maybe,,,gpt-6-luna
+ACWT08a,human,Q07,6,SMI,34,"Based only on this retelling, do Cinderella and the prince live happily ever after?",maybe,,,gpt-6-luna
+ACWT08a,human,Q08,5,SMI,20;25;27,"Based only on this retelling, does the prince use the glass slipper to find the girl he loves?",maybe,,,gpt-6-luna
+ACWT08a,human,Q09,2,SD,8,"Based only on this retelling, do they get an invitation to the ball?",maybe,,,gpt-6-luna
+ACWT08a,human,Q10,2,SD,10,"Based only on this retelling, does the stepmother tell Cinderella she can go to the ball?",maybe,,,gpt-6-luna
+ACWT08a,human,Q11,3,SD,14;15,"Based only on this retelling, does the fairy godmother use magic to help Cinderella?",maybe,,,gpt-6-luna
+ACWT08a,human,Q12,4,SD,18,"Based only on this retelling, does Cinderella have to leave the ball by morning?",maybe,,,gpt-6-luna
+ACWT08a,human,Q13,5,SD,22;23,"Based only on this retelling, does Cinderella lose her glass slipper running down the stairs?",maybe,,,gpt-6-luna
+ACWT08a,human,Q14,5,SD,25,"Based only on this retelling, does the prince find the shoe?",maybe,,,gpt-6-luna
+ACWT08a,human,Q15,6,SD,30,"Based only on this retelling, does the slipper fit the stepsisters?",maybe,,,gpt-6-luna
+ACWT08a,human,Q16,4,SD,17,"Based only on this retelling, does Cinderella travel to the ball on a horse?",maybe,,,gpt-6-luna
+ACWT08a,human,Q17,2,IMI,7;8,"Based only on this retelling, does the king invite the whole kingdom to the ball?",maybe,,,gpt-6-luna
+ACWT08a,human,Q18,3,IMI,14;15;16,"Based only on this retelling, is the fairy godmother nice to Cinderella?",maybe,,,gpt-6-luna
+ACWT08a,human,Q19,3,IMI,16,"Based only on this retelling, does Cinderella turn into a princess?",maybe,,,gpt-6-luna
+ACWT08a,human,Q20,4,IMI,20,"Based only on this retelling, does the prince fall in love with one of the stepsisters?",maybe,,,gpt-6-luna
+ACWT08a,human,Q21,5,IMI,27,"Based only on this retelling, does the prince search the whole kingdom for Cinderella after the ball?",maybe,,,gpt-6-luna
+ACWT08a,human,Q22,6,IMI,27;29,"Based only on this retelling, does every girl in the kingdom try on the glass slipper?",maybe,,,gpt-6-luna
+ACWT08a,human,Q23,6,IMI,33;34,"Based only on this retelling, does Cinderella's life change after the prince finds her?",maybe,,,gpt-6-luna
+ACWT08a,human,Q24,6,IMI,33,"Based only on this retelling, are the stepmother and/or stepsisters happy for Cinderella?",maybe,,,gpt-6-luna
+ACWT08a,human,Q25,2,ID,10,"Based only on this retelling, is Cinderella unable to attend the ball because her stepmother does not want her to go?",maybe,,,gpt-6-luna
+ACWT08a,human,Q26,3,ID,16,"Based only on this retelling, is Cinderella beautiful?",maybe,,,gpt-6-luna
+ACWT08a,human,Q27,6,ID,32,"Based only on this retelling, does the fact that the slipper fits Cinderella prove that she is the woman from the ball?",maybe,,,gpt-6-luna
+ACWT08a,human,Q28,6,ID,28;31,"Based only on this retelling, does the prince recognize Cinderella immediately?",maybe,,,gpt-6-luna
+ACWT08a,human,Q29,3,ID,14,"Based only on this retelling, does the fairy godmother help Cinderella because she hates the stepmother?",maybe,,,gpt-6-luna
+ACWT08a,human,Q30,5,ID,21;22;23,"Based only on this retelling, does Cinderella lose her slipper because she is in a hurry?",maybe,,,gpt-6-luna
+ACWT08a,human,Q31,6,ID,33;34,"Based only on this retelling, does Cinderella want to marry the prince?",maybe,,,gpt-6-luna
+ACWT08a,human,Q32,6,ID,6;33,"Based only on this retelling, is the king happy that the prince finds a wife?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q01,1,SMI,2,"Based only on this retelling, does Cinderella live with her stepmother and/or stepsisters?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q02,1,SMI,3,"Based only on this retelling, are the stepmother and/or stepsisters nice to Cinderella?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q03,1,SMI,4,"Based only on this retelling, is Cinderella a servant for the stepmothers and stepsisters?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q04,2,SMI,6;7,"Based only on this retelling, does the prince need to find a wife?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q05,3,SMI,10;12,"Based only on this retelling, does Cinderella stay home from the ball?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q06,4,SMI,19,"Based only on this retelling, does the prince dance with the stepmother?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q07,6,SMI,34,"Based only on this retelling, do Cinderella and the prince live happily ever after?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q08,5,SMI,20;25;27,"Based only on this retelling, does the prince use the glass slipper to find the girl he loves?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q09,2,SD,8,"Based only on this retelling, do they get an invitation to the ball?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q10,2,SD,10,"Based only on this retelling, does the stepmother tell Cinderella she can go to the ball?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q11,3,SD,14;15,"Based only on this retelling, does the fairy godmother use magic to help Cinderella?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q12,4,SD,18,"Based only on this retelling, does Cinderella have to leave the ball by morning?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q13,5,SD,22;23,"Based only on this retelling, does Cinderella lose her glass slipper running down the stairs?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q14,5,SD,25,"Based only on this retelling, does the prince find the shoe?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q15,6,SD,30,"Based only on this retelling, does the slipper fit the stepsisters?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q16,4,SD,17,"Based only on this retelling, does Cinderella travel to the ball on a horse?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q17,2,IMI,7;8,"Based only on this retelling, does the king invite the whole kingdom to the ball?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q18,3,IMI,14;15;16,"Based only on this retelling, is the fairy godmother nice to Cinderella?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q19,3,IMI,16,"Based only on this retelling, does Cinderella turn into a princess?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q20,4,IMI,20,"Based only on this retelling, does the prince fall in love with one of the stepsisters?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q21,5,IMI,27,"Based only on this retelling, does the prince search the whole kingdom for Cinderella after the ball?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q22,6,IMI,27;29,"Based only on this retelling, does every girl in the kingdom try on the glass slipper?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q23,6,IMI,33;34,"Based only on this retelling, does Cinderella's life change after the prince finds her?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q24,6,IMI,33,"Based only on this retelling, are the stepmother and/or stepsisters happy for Cinderella?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q25,2,ID,10,"Based only on this retelling, is Cinderella unable to attend the ball because her stepmother does not want her to go?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q26,3,ID,16,"Based only on this retelling, is Cinderella beautiful?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q27,6,ID,32,"Based only on this retelling, does the fact that the slipper fits Cinderella prove that she is the woman from the ball?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q28,6,ID,28;31,"Based only on this retelling, does the prince recognize Cinderella immediately?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q29,3,ID,14,"Based only on this retelling, does the fairy godmother help Cinderella because she hates the stepmother?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q30,5,ID,21;22;23,"Based only on this retelling, does Cinderella lose her slipper because she is in a hurry?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q31,6,ID,33;34,"Based only on this retelling, does Cinderella want to marry the prince?",maybe,,,gpt-6-luna
+ACWT08a,whisper,Q32,6,ID,6;33,"Based only on this retelling, is the king happy that the prince finds a wife?",maybe,,,gpt-6-luna
+ACWT09a,human,Q01,1,SMI,2,"Based only on this retelling, does Cinderella live with her stepmother and/or stepsisters?",maybe,,,gpt-6-luna
+ACWT09a,human,Q02,1,SMI,3,"Based only on this retelling, are the stepmother and/or stepsisters nice to Cinderella?",no,cousins is snooty and pretentious,True,gpt-6-luna
+ACWT09a,human,Q03,1,SMI,4,"Based only on this retelling, is Cinderella a servant for the stepmothers and stepsisters?",yes,little girl is now is a servant,True,gpt-6-luna
+ACWT09a,human,Q04,2,SMI,6;7,"Based only on this retelling, does the prince need to find a wife?",maybe,,,gpt-6-luna
+ACWT09a,human,Q05,3,SMI,10;12,"Based only on this retelling, does Cinderella stay home from the ball?",no,time to leave because twelve is a deadline,True,gpt-6-luna
+ACWT09a,human,Q06,4,SMI,19,"Based only on this retelling, does the prince dance with the stepmother?",maybe,,,gpt-6-luna
+ACWT09a,human,Q07,6,SMI,34,"Based only on this retelling, do Cinderella and the prince live happily ever after?",maybe,,,gpt-6-luna
+ACWT09a,human,Q08,5,SMI,20;25;27,"Based only on this retelling, does the prince use the glass slipper to find the girl he loves?",maybe,,,gpt-6-luna
+ACWT09a,human,Q09,2,SD,8,"Based only on this retelling, do they get an invitation to the ball?",maybe,,,gpt-6-luna
+ACWT09a,human,Q10,2,SD,10,"Based only on this retelling, does the stepmother tell Cinderella she can go to the ball?",no,Cinderella no because you no clean clothes.,True,gpt-6-luna
+ACWT09a,human,Q11,3,SD,14;15,"Based only on this retelling, does the fairy godmother use magic to help Cinderella?",yes,fairy godmothers is turned her around and decorate is a pretty dress.,True,gpt-6-luna
+ACWT09a,human,Q12,4,SD,18,"Based only on this retelling, does Cinderella have to leave the ball by morning?",yes,time to leave because twelve is a deadline,True,gpt-6-luna
+ACWT09a,human,Q13,5,SD,22;23,"Based only on this retelling, does Cinderella lose her glass slipper running down the stairs?",maybe,,,gpt-6-luna
+ACWT09a,human,Q14,5,SD,25,"Based only on this retelling, does the prince find the shoe?",maybe,,,gpt-6-luna
+ACWT09a,human,Q15,6,SD,30,"Based only on this retelling, does the slipper fit the stepsisters?",maybe,,,gpt-6-luna
+ACWT09a,human,Q16,4,SD,17,"Based only on this retelling, does Cinderella travel to the ball on a horse?",maybe,,,gpt-6-luna
+ACWT09a,human,Q17,2,IMI,7;8,"Based only on this retelling, does the king invite the whole kingdom to the ball?",maybe,,,gpt-6-luna
+ACWT09a,human,Q18,3,IMI,14;15;16,"Based only on this retelling, is the fairy godmother nice to Cinderella?",yes,fairy godmothers is turned her around and decorate is a pretty dress.,True,gpt-6-luna
+ACWT09a,human,Q19,3,IMI,16,"Based only on this retelling, does Cinderella turn into a princess?",maybe,,,gpt-6-luna
+ACWT09a,human,Q20,4,IMI,20,"Based only on this retelling, does the prince fall in love with one of the stepsisters?",maybe,,,gpt-6-luna
+ACWT09a,human,Q21,5,IMI,27,"Based only on this retelling, does the prince search the whole kingdom for Cinderella after the ball?",maybe,,,gpt-6-luna
+ACWT09a,human,Q22,6,IMI,27;29,"Based only on this retelling, does every girl in the kingdom try on the glass slipper?",maybe,,,gpt-6-luna
+ACWT09a,human,Q23,6,IMI,33;34,"Based only on this retelling, does Cinderella's life change after the prince finds her?",maybe,,,gpt-6-luna
+ACWT09a,human,Q24,6,IMI,33,"Based only on this retelling, are the stepmother and/or stepsisters happy for Cinderella?",maybe,,,gpt-6-luna
+ACWT09a,human,Q25,2,ID,10,"Based only on this retelling, is Cinderella unable to attend the ball because her stepmother does not want her to go?",yes,Cinderella no because you no clean clothes.,True,gpt-6-luna
+ACWT09a,human,Q26,3,ID,16,"Based only on this retelling, is Cinderella beautiful?",maybe,,,gpt-6-luna
+ACWT09a,human,Q27,6,ID,32,"Based only on this retelling, does the fact that the slipper fits Cinderella prove that she is the woman from the ball?",maybe,,,gpt-6-luna
+ACWT09a,human,Q28,6,ID,28;31,"Based only on this retelling, does the prince recognize Cinderella immediately?",maybe,,,gpt-6-luna
+ACWT09a,human,Q29,3,ID,14,"Based only on this retelling, does the fairy godmother help Cinderella because she hates the stepmother?",maybe,,,gpt-6-luna
+ACWT09a,human,Q30,5,ID,21;22;23,"Based only on this retelling, does Cinderella lose her slipper because she is in a hurry?",maybe,,,gpt-6-luna
+ACWT09a,human,Q31,6,ID,33;34,"Based only on this retelling, does Cinderella want to marry the prince?",maybe,,,gpt-6-luna
+ACWT09a,human,Q32,6,ID,6;33,"Based only on this retelling, is the king happy that the prince finds a wife?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q01,1,SMI,2,"Based only on this retelling, does Cinderella live with her stepmother and/or stepsisters?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q02,1,SMI,3,"Based only on this retelling, are the stepmother and/or stepsisters nice to Cinderella?",yes,"And so, to rilla, no, because you had no clean clothes.",True,gpt-6-luna
+ACWT09a,whisper,Q03,1,SMI,4,"Based only on this retelling, is Cinderella a servant for the stepmothers and stepsisters?",yes,"And growing up, still, is a servant.",True,gpt-6-luna
+ACWT09a,whisper,Q04,2,SMI,6;7,"Based only on this retelling, does the prince need to find a wife?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q05,3,SMI,10;12,"Based only on this retelling, does Cinderella stay home from the ball?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q06,4,SMI,19,"Based only on this retelling, does the prince dance with the stepmother?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q07,6,SMI,34,"Based only on this retelling, do Cinderella and the prince live happily ever after?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q08,5,SMI,20;25;27,"Based only on this retelling, does the prince use the glass slipper to find the girl he loves?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q09,2,SD,8,"Based only on this retelling, do they get an invitation to the ball?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q10,2,SD,10,"Based only on this retelling, does the stepmother tell Cinderella she can go to the ball?",no,"And so, to rilla, no, because you had no clean clothes.",True,gpt-6-luna
+ACWT09a,whisper,Q11,3,SD,14;15,"Based only on this retelling, does the fairy godmother use magic to help Cinderella?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q12,4,SD,18,"Based only on this retelling, does Cinderella have to leave the ball by morning?",yes,it's time to leave because 12 is a deadline.,True,gpt-6-luna
+ACWT09a,whisper,Q13,5,SD,22;23,"Based only on this retelling, does Cinderella lose her glass slipper running down the stairs?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q14,5,SD,25,"Based only on this retelling, does the prince find the shoe?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q15,6,SD,30,"Based only on this retelling, does the slipper fit the stepsisters?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q16,4,SD,17,"Based only on this retelling, does Cinderella travel to the ball on a horse?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q17,2,IMI,7;8,"Based only on this retelling, does the king invite the whole kingdom to the ball?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q18,3,IMI,14;15;16,"Based only on this retelling, is the fairy godmother nice to Cinderella?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q19,3,IMI,16,"Based only on this retelling, does Cinderella turn into a princess?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q20,4,IMI,20,"Based only on this retelling, does the prince fall in love with one of the stepsisters?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q21,5,IMI,27,"Based only on this retelling, does the prince search the whole kingdom for Cinderella after the ball?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q22,6,IMI,27;29,"Based only on this retelling, does every girl in the kingdom try on the glass slipper?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q23,6,IMI,33;34,"Based only on this retelling, does Cinderella's life change after the prince finds her?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q24,6,IMI,33,"Based only on this retelling, are the stepmother and/or stepsisters happy for Cinderella?",no,cousins are ripped in.,True,gpt-6-luna
+ACWT09a,whisper,Q25,2,ID,10,"Based only on this retelling, is Cinderella unable to attend the ball because her stepmother does not want her to go?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q26,3,ID,16,"Based only on this retelling, is Cinderella beautiful?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q27,6,ID,32,"Based only on this retelling, does the fact that the slipper fits Cinderella prove that she is the woman from the ball?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q28,6,ID,28;31,"Based only on this retelling, does the prince recognize Cinderella immediately?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q29,3,ID,14,"Based only on this retelling, does the fairy godmother help Cinderella because she hates the stepmother?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q30,5,ID,21;22;23,"Based only on this retelling, does Cinderella lose her slipper because she is in a hurry?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q31,6,ID,33;34,"Based only on this retelling, does Cinderella want to marry the prince?",maybe,,,gpt-6-luna
+ACWT09a,whisper,Q32,6,ID,6;33,"Based only on this retelling, is the king happy that the prince finds a wife?",maybe,,,gpt-6-luna
+ACWT10a,human,Q01,1,SMI,2,"Based only on this retelling, does Cinderella live with her stepmother and/or stepsisters?",maybe,,,gpt-6-luna
+ACWT10a,human,Q02,1,SMI,3,"Based only on this retelling, are the stepmother and/or stepsisters nice to Cinderella?",no,the kids no don't like her,True,gpt-6-luna
+ACWT10a,human,Q03,1,SMI,4,"Based only on this retelling, is Cinderella a servant for the stepmothers and stepsisters?",maybe,,,gpt-6-luna
+ACWT10a,human,Q04,2,SMI,6;7,"Based only on this retelling, does the prince need to find a wife?",maybe,,,gpt-6-luna
+ACWT10a,human,Q05,3,SMI,10;12,"Based only on this retelling, does Cinderella stay home from the ball?",no,"the girl, I mean the the guy dancin and all of that",True,gpt-6-luna
+ACWT10a,human,Q06,4,SMI,19,"Based only on this retelling, does the prince dance with the stepmother?",maybe,,,gpt-6-luna
+ACWT10a,human,Q07,6,SMI,34,"Based only on this retelling, do Cinderella and the prince live happily ever after?",maybe,,,gpt-6-luna
+ACWT10a,human,Q08,5,SMI,20;25;27,"Based only on this retelling, does the prince use the glass slipper to find the girl he loves?",maybe,,,gpt-6-luna
+ACWT10a,human,Q09,2,SD,8,"Based only on this retelling, do they get an invitation to the ball?",maybe,,,gpt-6-luna
+ACWT10a,human,Q10,2,SD,10,"Based only on this retelling, does the stepmother tell Cinderella she can go to the ball?",maybe,,,gpt-6-luna
+ACWT10a,human,Q11,3,SD,14;15,"Based only on this retelling, does the fairy godmother use magic to help Cinderella?",maybe,,,gpt-6-luna
+ACWT10a,human,Q12,4,SD,18,"Based only on this retelling, does Cinderella have to leave the ball by morning?",maybe,,,gpt-6-luna
+ACWT10a,human,Q13,5,SD,22;23,"Based only on this retelling, does Cinderella lose her glass slipper running down the stairs?",maybe,,,gpt-6-luna
+ACWT10a,human,Q14,5,SD,25,"Based only on this retelling, does the prince find the shoe?",maybe,,,gpt-6-luna
+ACWT10a,human,Q15,6,SD,30,"Based only on this retelling, does the slipper fit the stepsisters?",maybe,,,gpt-6-luna
+ACWT10a,human,Q16,4,SD,17,"Based only on this retelling, does Cinderella travel to the ball on a horse?",maybe,,,gpt-6-luna
+ACWT10a,human,Q17,2,IMI,7;8,"Based only on this retelling, does the king invite the whole kingdom to the ball?",maybe,,,gpt-6-luna
+ACWT10a,human,Q18,3,IMI,14;15;16,"Based only on this retelling, is the fairy godmother nice to Cinderella?",yes,good fairy godmother,True,gpt-6-luna
+ACWT10a,human,Q19,3,IMI,16,"Based only on this retelling, does Cinderella turn into a princess?",maybe,,,gpt-6-luna
+ACWT10a,human,Q20,4,IMI,20,"Based only on this retelling, does the prince fall in love with one of the stepsisters?",maybe,,,gpt-6-luna
+ACWT10a,human,Q21,5,IMI,27,"Based only on this retelling, does the prince search the whole kingdom for Cinderella after the ball?",maybe,,,gpt-6-luna
+ACWT10a,human,Q22,6,IMI,27;29,"Based only on this retelling, does every girl in the kingdom try on the glass slipper?",maybe,,,gpt-6-luna
+ACWT10a,human,Q23,6,IMI,33;34,"Based only on this retelling, does Cinderella's life change after the prince finds her?",maybe,,,gpt-6-luna
+ACWT10a,human,Q24,6,IMI,33,"Based only on this retelling, are the stepmother and/or stepsisters happy for Cinderella?",maybe,,,gpt-6-luna
+ACWT10a,human,Q25,2,ID,10,"Based only on this retelling, is Cinderella unable to attend the ball because her stepmother does not want her to go?",maybe,,,gpt-6-luna
+ACWT10a,human,Q26,3,ID,16,"Based only on this retelling, is Cinderella beautiful?",maybe,,,gpt-6-luna
+ACWT10a,human,Q27,6,ID,32,"Based only on this retelling, does the fact that the slipper fits Cinderella prove that she is the woman from the ball?",maybe,,,gpt-6-luna
+ACWT10a,human,Q28,6,ID,28;31,"Based only on this retelling, does the prince recognize Cinderella immediately?",maybe,,,gpt-6-luna
+ACWT10a,human,Q29,3,ID,14,"Based only on this retelling, does the fairy godmother help Cinderella because she hates the stepmother?",maybe,,,gpt-6-luna
+ACWT10a,human,Q30,5,ID,21;22;23,"Based only on this retelling, does Cinderella lose her slipper because she is in a hurry?",maybe,,,gpt-6-luna
+ACWT10a,human,Q31,6,ID,33;34,"Based only on this retelling, does Cinderella want to marry the prince?",maybe,,,gpt-6-luna
+ACWT10a,human,Q32,6,ID,6;33,"Based only on this retelling, is the king happy that the prince finds a wife?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q01,1,SMI,2,"Based only on this retelling, does Cinderella live with her stepmother and/or stepsisters?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q02,1,SMI,3,"Based only on this retelling, are the stepmother and/or stepsisters nice to Cinderella?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q03,1,SMI,4,"Based only on this retelling, is Cinderella a servant for the stepmothers and stepsisters?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q04,2,SMI,6;7,"Based only on this retelling, does the prince need to find a wife?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q05,3,SMI,10;12,"Based only on this retelling, does Cinderella stay home from the ball?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q06,4,SMI,19,"Based only on this retelling, does the prince dance with the stepmother?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q07,6,SMI,34,"Based only on this retelling, do Cinderella and the prince live happily ever after?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q08,5,SMI,20;25;27,"Based only on this retelling, does the prince use the glass slipper to find the girl he loves?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q09,2,SD,8,"Based only on this retelling, do they get an invitation to the ball?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q10,2,SD,10,"Based only on this retelling, does the stepmother tell Cinderella she can go to the ball?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q11,3,SD,14;15,"Based only on this retelling, does the fairy godmother use magic to help Cinderella?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q12,4,SD,18,"Based only on this retelling, does Cinderella have to leave the ball by morning?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q13,5,SD,22;23,"Based only on this retelling, does Cinderella lose her glass slipper running down the stairs?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q14,5,SD,25,"Based only on this retelling, does the prince find the shoe?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q15,6,SD,30,"Based only on this retelling, does the slipper fit the stepsisters?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q16,4,SD,17,"Based only on this retelling, does Cinderella travel to the ball on a horse?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q17,2,IMI,7;8,"Based only on this retelling, does the king invite the whole kingdom to the ball?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q18,3,IMI,14;15;16,"Based only on this retelling, is the fairy godmother nice to Cinderella?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q19,3,IMI,16,"Based only on this retelling, does Cinderella turn into a princess?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q20,4,IMI,20,"Based only on this retelling, does the prince fall in love with one of the stepsisters?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q21,5,IMI,27,"Based only on this retelling, does the prince search the whole kingdom for Cinderella after the ball?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q22,6,IMI,27;29,"Based only on this retelling, does every girl in the kingdom try on the glass slipper?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q23,6,IMI,33;34,"Based only on this retelling, does Cinderella's life change after the prince finds her?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q24,6,IMI,33,"Based only on this retelling, are the stepmother and/or stepsisters happy for Cinderella?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q25,2,ID,10,"Based only on this retelling, is Cinderella unable to attend the ball because her stepmother does not want her to go?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q26,3,ID,16,"Based only on this retelling, is Cinderella beautiful?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q27,6,ID,32,"Based only on this retelling, does the fact that the slipper fits Cinderella prove that she is the woman from the ball?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q28,6,ID,28;31,"Based only on this retelling, does the prince recognize Cinderella immediately?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q29,3,ID,14,"Based only on this retelling, does the fairy godmother help Cinderella because she hates the stepmother?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q30,5,ID,21;22;23,"Based only on this retelling, does Cinderella lose her slipper because she is in a hurry?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q31,6,ID,33;34,"Based only on this retelling, does Cinderella want to marry the prince?",maybe,,,gpt-6-luna
+ACWT10a,whisper,Q32,6,ID,6;33,"Based only on this retelling, is the king happy that the prince finds a wife?",maybe,,,gpt-6-luna
+ACWT11a,human,Q01,1,SMI,2,"Based only on this retelling, does Cinderella live with her stepmother and/or stepsisters?",maybe,,,gpt-6-luna
+ACWT11a,human,Q02,1,SMI,3,"Based only on this retelling, are the stepmother and/or stepsisters nice to Cinderella?",no,the big woman woman was mean,True,gpt-6-luna
+ACWT11a,human,Q03,1,SMI,4,"Based only on this retelling, is Cinderella a servant for the stepmothers and stepsisters?",maybe,,,gpt-6-luna
+ACWT11a,human,Q04,2,SMI,6;7,"Based only on this retelling, does the prince need to find a wife?",maybe,,,gpt-6-luna
+ACWT11a,human,Q05,3,SMI,10;12,"Based only on this retelling, does Cinderella stay home from the ball?",no,She went by her to the pary party party.,True,gpt-6-luna
+ACWT11a,human,Q06,4,SMI,19,"Based only on this retelling, does the prince dance with the stepmother?",no,The mean mother was just lookin.,True,gpt-6-luna
+ACWT11a,human,Q07,6,SMI,34,"Based only on this retelling, do Cinderella and the prince live happily ever after?",yes,They live forever happy.,True,gpt-6-luna
+ACWT11a,human,Q08,5,SMI,20;25;27,"Based only on this retelling, does the prince use the glass slipper to find the girl he loves?",maybe,,,gpt-6-luna
+ACWT11a,human,Q09,2,SD,8,"Based only on this retelling, do they get an invitation to the ball?",maybe,,,gpt-6-luna
+ACWT11a,human,Q10,2,SD,10,"Based only on this retelling, does the stepmother tell Cinderella she can go to the ball?",no,The mother wanted her would not let her to the party.,True,gpt-6-luna
+ACWT11a,human,Q11,3,SD,14;15,"Based only on this retelling, does the fairy godmother use magic to help Cinderella?",maybe,,,gpt-6-luna
+ACWT11a,human,Q12,4,SD,18,"Based only on this retelling, does Cinderella have to leave the ball by morning?",yes,But is time the time was twelve.,True,gpt-6-luna
+ACWT11a,human,Q13,5,SD,22;23,"Based only on this retelling, does Cinderella lose her glass slipper running down the stairs?",maybe,,,gpt-6-luna
+ACWT11a,human,Q14,5,SD,25,"Based only on this retelling, does the prince find the shoe?",maybe,,,gpt-6-luna
+ACWT11a,human,Q15,6,SD,30,"Based only on this retelling, does the slipper fit the stepsisters?",maybe,,,gpt-6-luna
+ACWT11a,human,Q16,4,SD,17,"Based only on this retelling, does Cinderella travel to the ball on a horse?",maybe,,,gpt-6-luna
+ACWT11a,human,Q17,2,IMI,7;8,"Based only on this retelling, does the king invite the whole kingdom to the ball?",maybe,,,gpt-6-luna
+ACWT11a,human,Q18,3,IMI,14;15;16,"Based only on this retelling, is the fairy godmother nice to Cinderella?",maybe,,,gpt-6-luna
+ACWT11a,human,Q19,3,IMI,16,"Based only on this retelling, does Cinderella turn into a princess?",maybe,,,gpt-6-luna
+ACWT11a,human,Q20,4,IMI,20,"Based only on this retelling, does the prince fall in love with one of the stepsisters?",maybe,,,gpt-6-luna
+ACWT11a,human,Q21,5,IMI,27,"Based only on this retelling, does the prince search the whole kingdom for Cinderella after the ball?",maybe,,,gpt-6-luna
+ACWT11a,human,Q22,6,IMI,27;29,"Based only on this retelling, does every girl in the kingdom try on the glass slipper?",maybe,,,gpt-6-luna
+ACWT11a,human,Q23,6,IMI,33;34,"Based only on this retelling, does Cinderella's life change after the prince finds her?",yes,They get married.,True,gpt-6-luna
+ACWT11a,human,Q24,6,IMI,33,"Based only on this retelling, are the stepmother and/or stepsisters happy for Cinderella?",maybe,,,gpt-6-luna
+ACWT11a,human,Q25,2,ID,10,"Based only on this retelling, is Cinderella unable to attend the ball because her stepmother does not want her to go?",no,She went by her to the pary party party.,True,gpt-6-luna
+ACWT11a,human,Q26,3,ID,16,"Based only on this retelling, is Cinderella beautiful?",yes,one girl was pretty.,True,gpt-6-luna
+ACWT11a,human,Q27,6,ID,32,"Based only on this retelling, does the fact that the slipper fits Cinderella prove that she is the woman from the ball?",maybe,,,gpt-6-luna
+ACWT11a,human,Q28,6,ID,28;31,"Based only on this retelling, does the prince recognize Cinderella immediately?",maybe,,,gpt-6-luna
+ACWT11a,human,Q29,3,ID,14,"Based only on this retelling, does the fairy godmother help Cinderella because she hates the stepmother?",maybe,,,gpt-6-luna
+ACWT11a,human,Q30,5,ID,21;22;23,"Based only on this retelling, does Cinderella lose her slipper because she is in a hurry?",maybe,,,gpt-6-luna
+ACWT11a,human,Q31,6,ID,33;34,"Based only on this retelling, does Cinderella want to marry the prince?",maybe,,,gpt-6-luna
+ACWT11a,human,Q32,6,ID,6;33,"Based only on this retelling, is the king happy that the prince finds a wife?",maybe,,,gpt-6-luna
+ACWT11a,whisper,Q01,1,SMI,2,"Based only on this retelling, does Cinderella live with her stepmother and/or stepsisters?",yes,where her mother lives there,True,gpt-6-luna
+ACWT11a,whisper,Q02,1,SMI,3,"Based only on this retelling, are the stepmother and/or stepsisters nice to Cinderella?",yes,the woman was mean,True,gpt-6-luna
+ACWT11a,whisper,Q03,1,SMI,4,"Based only on this retelling, is Cinderella a servant for the stepmothers and stepsisters?",maybe,,,gpt-6-luna
+ACWT11a,whisper,Q04,2,SMI,6;7,"Based only on this retelling, does the prince need to find a wife?",maybe,,,gpt-6-luna
+ACWT11a,whisper,Q05,3,SMI,10;12,"Based only on this retelling, does Cinderella stay home from the ball?",no,She went by her party,True,gpt-6-luna
+ACWT11a,whisper,Q06,4,SMI,19,"Based only on this retelling, does the prince dance with the stepmother?",maybe,,,gpt-6-luna
+ACWT11a,whisper,Q07,6,SMI,34,"Based only on this retelling, do Cinderella and the prince live happily ever after?",yes,They got married. They live forever. Happy back.,True,gpt-6-luna
+ACWT11a,whisper,Q08,5,SMI,20;25;27,"Based only on this retelling, does the prince use the glass slipper to find the girl he loves?",maybe,,,gpt-6-luna
+ACWT11a,whisper,Q09,2,SD,8,"Based only on this retelling, do they get an invitation to the ball?",maybe,,,gpt-6-luna
+ACWT11a,whisper,Q10,2,SD,10,"Based only on this retelling, does the stepmother tell Cinderella she can go to the ball?",no,she's not let the mother born her or not later to the party,True,gpt-6-luna
+ACWT11a,whisper,Q11,3,SD,14;15,"Based only on this retelling, does the fairy godmother use magic to help Cinderella?",maybe,,,gpt-6-luna
+ACWT11a,whisper,Q12,4,SD,18,"Based only on this retelling, does Cinderella have to leave the ball by morning?",yes,"But his time, the time was 12. He was sitting there. The aim was to sit there. His time had to go. Had to go.",True,gpt-6-luna
+ACWT11a,whisper,Q13,5,SD,22;23,"Based only on this retelling, does Cinderella lose her glass slipper running down the stairs?",maybe,,,gpt-6-luna
+ACWT11a,whisper,Q14,5,SD,25,"Based only on this retelling, does the prince find the shoe?",yes,he finds about her pretty boot,True,gpt-6-luna
+ACWT11a,whisper,Q15,6,SD,30,"Based only on this retelling, does the slipper fit the stepsisters?",maybe,,,gpt-6-luna
+ACWT11a,whisper,Q16,4,SD,17,"Based only on this retelling, does Cinderella travel to the ball on a horse?",maybe,,,gpt-6-luna
+ACWT11a,whisper,Q17,2,IMI,7;8,"Based only on this retelling, does the king invite the whole kingdom to the ball?",maybe,,,gpt-6-luna
+ACWT11a,whisper,Q18,3,IMI,14;15;16,"Based only on this retelling, is the fairy godmother nice to Cinderella?",maybe,,,gpt-6-luna
+ACWT11a,whisper,Q19,3,IMI,16,"Based only on this retelling, does Cinderella turn into a princess?",maybe,,,gpt-6-luna
+ACWT11a,whisper,Q20,4,IMI,20,"Based only on this retelling, does the prince fall in love with one of the stepsisters?",maybe,,,gpt-6-luna
+ACWT11a,whisper,Q21,5,IMI,27,"Based only on this retelling, does the prince search the whole kingdom for Cinderella after the ball?",maybe,,,gpt-6-luna
+ACWT11a,whisper,Q22,6,IMI,27;29,"Based only on this retelling, does every girl in the kingdom try on the glass slipper?",maybe,,,gpt-6-luna
+ACWT11a,whisper,Q23,6,IMI,33;34,"Based only on this retelling, does Cinderella's life change after the prince finds her?",yes,They got married. They live forever. Happy back.,True,gpt-6-luna
+ACWT11a,whisper,Q24,6,IMI,33,"Based only on this retelling, are the stepmother and/or stepsisters happy for Cinderella?",maybe,,,gpt-6-luna
+ACWT11a,whisper,Q25,2,ID,10,"Based only on this retelling, is Cinderella unable to attend the ball because her stepmother does not want her to go?",yes,she's not let the mother born her or not later to the party,True,gpt-6-luna
+ACWT11a,whisper,Q26,3,ID,16,"Based only on this retelling, is Cinderella beautiful?",yes,One girl was pretty.,True,gpt-6-luna
+ACWT11a,whisper,Q27,6,ID,32,"Based only on this retelling, does the fact that the slipper fits Cinderella prove that she is the woman from the ball?",maybe,,,gpt-6-luna
+ACWT11a,whisper,Q28,6,ID,28;31,"Based only on this retelling, does the prince recognize Cinderella immediately?",maybe,,,gpt-6-luna
+ACWT11a,whisper,Q29,3,ID,14,"Based only on this retelling, does the fairy godmother help Cinderella because she hates the stepmother?",maybe,,,gpt-6-luna
+ACWT11a,whisper,Q30,5,ID,21;22;23,"Based only on this retelling, does Cinderella lose her slipper because she is in a hurry?",maybe,,,gpt-6-luna
+ACWT11a,whisper,Q31,6,ID,33;34,"Based only on this retelling, does Cinderella want to marry the prince?",maybe,,,gpt-6-luna
+ACWT11a,whisper,Q32,6,ID,6;33,"Based only on this retelling, is the king happy that the prince finds a wife?",maybe,,,gpt-6-luna
+ACWT12a,human,Q01,1,SMI,2,"Based only on this retelling, does Cinderella live with her stepmother and/or stepsisters?",maybe,,,gpt-6-luna
+ACWT12a,human,Q02,1,SMI,3,"Based only on this retelling, are the stepmother and/or stepsisters nice to Cinderella?",yes,the man was the lady was ugly cross cross all the time.,True,gpt-6-luna
+ACWT12a,human,Q03,1,SMI,4,"Based only on this retelling, is Cinderella a servant for the stepmothers and stepsisters?",yes,She was a the servant of the the them.,True,gpt-6-luna
+ACWT12a,human,Q04,2,SMI,6;7,"Based only on this retelling, does the prince need to find a wife?",maybe,,,gpt-6-luna
+ACWT12a,human,Q05,3,SMI,10;12,"Based only on this retelling, does Cinderella stay home from the ball?",no,she able to ride it to the the ball.,False,gpt-6-luna
+ACWT12a,human,Q06,4,SMI,19,"Based only on this retelling, does the prince dance with the stepmother?",maybe,,,gpt-6-luna
+ACWT12a,human,Q07,6,SMI,34,"Based only on this retelling, do Cinderella and the prince live happily ever after?",yes,they went away and lived every ever ever after after after night that night.,True,gpt-6-luna
+ACWT12a,human,Q08,5,SMI,20;25;27,"Based only on this retelling, does the prince use the glass slipper to find the girl he loves?",maybe,,,gpt-6-luna
+ACWT12a,human,Q09,2,SD,8,"Based only on this retelling, do they get an invitation to the ball?",maybe,,,gpt-6-luna
+ACWT12a,human,Q10,2,SD,10,"Based only on this retelling, does the stepmother tell Cinderella she can go to the ball?",maybe,,,gpt-6-luna
+ACWT12a,human,Q11,3,SD,14;15,"Based only on this retelling, does the fairy godmother use magic to help Cinderella?",yes,she able to let her have pretty clothes and the pumpkin for a coach.,True,gpt-6-luna
+ACWT12a,human,Q12,4,SD,18,"Based only on this retelling, does Cinderella have to leave the ball by morning?",yes,at midnight she realized she had to hurry.,True,gpt-6-luna
+ACWT12a,human,Q13,5,SD,22;23,"Based only on this retelling, does Cinderella lose her glass slipper running down the stairs?",maybe,,,gpt-6-luna
+ACWT12a,human,Q14,5,SD,25,"Based only on this retelling, does the prince find the shoe?",maybe,,,gpt-6-luna
+ACWT12a,human,Q15,6,SD,30,"Based only on this retelling, does the slipper fit the stepsisters?",maybe,,,gpt-6-luna
+ACWT12a,human,Q16,4,SD,17,"Based only on this retelling, does Cinderella travel to the ball on a horse?",maybe,,,gpt-6-luna
+ACWT12a,human,Q17,2,IMI,7;8,"Based only on this retelling, does the king invite the whole kingdom to the ball?",maybe,,,gpt-6-luna
+ACWT12a,human,Q18,3,IMI,14;15;16,"Based only on this retelling, is the fairy godmother nice to Cinderella?",yes,she able to let her have pretty clothes and the pumpkin for a coach.,True,gpt-6-luna
+ACWT12a,human,Q19,3,IMI,16,"Based only on this retelling, does Cinderella turn into a princess?",maybe,,,gpt-6-luna
+ACWT12a,human,Q20,4,IMI,20,"Based only on this retelling, does the prince fall in love with one of the stepsisters?",no,The the prince was thought she was really pretty pretty pretty.,True,gpt-6-luna
+ACWT12a,human,Q21,5,IMI,27,"Based only on this retelling, does the prince search the whole kingdom for Cinderella after the ball?",maybe,,,gpt-6-luna
+ACWT12a,human,Q22,6,IMI,27;29,"Based only on this retelling, does every girl in the kingdom try on the glass slipper?",maybe,,,gpt-6-luna
+ACWT12a,human,Q23,6,IMI,33;34,"Based only on this retelling, does Cinderella's life change after the prince finds her?",yes,she get went with the with the prince and go they went away,True,gpt-6-luna
+ACWT12a,human,Q24,6,IMI,33,"Based only on this retelling, are the stepmother and/or stepsisters happy for Cinderella?",maybe,,,gpt-6-luna
+ACWT12a,human,Q25,2,ID,10,"Based only on this retelling, is Cinderella unable to attend the ball because her stepmother does not want her to go?",maybe,,,gpt-6-luna
+ACWT12a,human,Q26,3,ID,16,"Based only on this retelling, is Cinderella beautiful?",yes,The the prince was thought she was really pretty pretty pretty.,True,gpt-6-luna
+ACWT12a,human,Q27,6,ID,32,"Based only on this retelling, does the fact that the slipper fits Cinderella prove that she is the woman from the ball?",yes,they found out it was Cinderella cause able to get shoe on.,True,gpt-6-luna
+ACWT12a,human,Q28,6,ID,28;31,"Based only on this retelling, does the prince recognize Cinderella immediately?",maybe,,,gpt-6-luna
+ACWT12a,human,Q29,3,ID,14,"Based only on this retelling, does the fairy godmother help Cinderella because she hates the stepmother?",maybe,,,gpt-6-luna
+ACWT12a,human,Q30,5,ID,21;22;23,"Based only on this retelling, does Cinderella lose her slipper because she is in a hurry?",yes,she realized she had to hurry. And you lost a a shoe,True,gpt-6-luna
+ACWT12a,human,Q31,6,ID,33;34,"Based only on this retelling, does Cinderella want to marry the prince?",maybe,,,gpt-6-luna
+ACWT12a,human,Q32,6,ID,6;33,"Based only on this retelling, is the king happy that the prince finds a wife?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q01,1,SMI,2,"Based only on this retelling, does Cinderella live with her stepmother and/or stepsisters?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q02,1,SMI,3,"Based only on this retelling, are the stepmother and/or stepsisters nice to Cinderella?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q03,1,SMI,4,"Based only on this retelling, is Cinderella a servant for the stepmothers and stepsisters?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q04,2,SMI,6;7,"Based only on this retelling, does the prince need to find a wife?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q05,3,SMI,10;12,"Based only on this retelling, does Cinderella stay home from the ball?",no,he was able to ride it to the ball,True,gpt-6-luna
+ACWT12a,whisper,Q06,4,SMI,19,"Based only on this retelling, does the prince dance with the stepmother?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q07,6,SMI,34,"Based only on this retelling, do Cinderella and the prince live happily ever after?",yes,"he went away and lived ever, ever, after night",True,gpt-6-luna
+ACWT12a,whisper,Q08,5,SMI,20;25;27,"Based only on this retelling, does the prince use the glass slipper to find the girl he loves?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q09,2,SD,8,"Based only on this retelling, do they get an invitation to the ball?",yes,they wanted everybody to go,True,gpt-6-luna
+ACWT12a,whisper,Q10,2,SD,10,"Based only on this retelling, does the stepmother tell Cinderella she can go to the ball?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q11,3,SD,14;15,"Based only on this retelling, does the fairy godmother use magic to help Cinderella?",yes,a wand that was special,True,gpt-6-luna
+ACWT12a,whisper,Q12,4,SD,18,"Based only on this retelling, does Cinderella have to leave the ball by morning?",yes,She walked at midnight.,True,gpt-6-luna
+ACWT12a,whisper,Q13,5,SD,22;23,"Based only on this retelling, does Cinderella lose her glass slipper running down the stairs?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q14,5,SD,25,"Based only on this retelling, does the prince find the shoe?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q15,6,SD,30,"Based only on this retelling, does the slipper fit the stepsisters?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q16,4,SD,17,"Based only on this retelling, does Cinderella travel to the ball on a horse?",no,a pumpkin for a coach. And he was able to ride it to the ball,True,gpt-6-luna
+ACWT12a,whisper,Q17,2,IMI,7;8,"Based only on this retelling, does the king invite the whole kingdom to the ball?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q18,3,IMI,14;15;16,"Based only on this retelling, is the fairy godmother nice to Cinderella?",yes,he was able to get her very coals and a pumpkin for a coach.,True,gpt-6-luna
+ACWT12a,whisper,Q19,3,IMI,16,"Based only on this retelling, does Cinderella turn into a princess?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q20,4,IMI,20,"Based only on this retelling, does the prince fall in love with one of the stepsisters?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q21,5,IMI,27,"Based only on this retelling, does the prince search the whole kingdom for Cinderella after the ball?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q22,6,IMI,27;29,"Based only on this retelling, does every girl in the kingdom try on the glass slipper?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q23,6,IMI,33;34,"Based only on this retelling, does Cinderella's life change after the prince finds her?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q24,6,IMI,33,"Based only on this retelling, are the stepmother and/or stepsisters happy for Cinderella?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q25,2,ID,10,"Based only on this retelling, is Cinderella unable to attend the ball because her stepmother does not want her to go?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q26,3,ID,16,"Based only on this retelling, is Cinderella beautiful?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q27,6,ID,32,"Based only on this retelling, does the fact that the slipper fits Cinderella prove that she is the woman from the ball?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q28,6,ID,28;31,"Based only on this retelling, does the prince recognize Cinderella immediately?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q29,3,ID,14,"Based only on this retelling, does the fairy godmother help Cinderella because she hates the stepmother?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q30,5,ID,21;22;23,"Based only on this retelling, does Cinderella lose her slipper because she is in a hurry?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q31,6,ID,33;34,"Based only on this retelling, does Cinderella want to marry the prince?",maybe,,,gpt-6-luna
+ACWT12a,whisper,Q32,6,ID,6;33,"Based only on this retelling, is the king happy that the prince finds a wife?",maybe,,,gpt-6-luna

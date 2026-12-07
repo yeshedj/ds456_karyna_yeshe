@@ -1,0 +1,602 @@
+@UTF8
+@PID:	11312/t-00018240-1
+@Begin
+@Languages:	eng
+@Participants:	INV Investigator, PAR Participant
+@ID:	eng|Williamson|INV|||||Investigator|||
+@ID:	eng|Williamson|PAR|67;05.|male|Anomic||Participant||77.7|
+@Comment:	[ba3 morphotag | engine=stanza-1.11.1 ; lang=eng | 2026-05-04T03:37:59-04:00]
+@Media:	williamson14b, video
+@Date:	06-DEC-2012
+@G:	Speech
+*INV:	mkay . 2300_2640
+%mor:	intj|mkay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	I'm going to be asking you to do some talking . 3701_6183
+%mor:	pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S part|to aux|be-Inf-S verb|ask-Part-Pres-S pron|you-Prs-Acc-S2 part|to verb|do-Inf-S det|some-Def-Ind noun|talking-Acc-Ger .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|MARK 5|6|AUX 6|3|XCOMP 7|6|IOBJ 8|9|MARK 9|6|XCOMP 10|11|DET 11|9|OBJ 12|3|PUNCT
+*INV:	how do you think your talking is these days ? 7284_9172
+%mor:	adv|how aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|think-Inf-S pron|your-Prs-Gen-S2 noun|talking-Ger aux|be-Fin-Ind-Pres-S3 det|this-Def-Dem-Plur noun|day-Plur ?
+%gra:	1|4|ADVMOD 2|4|AUX 3|4|NSUBJ 4|0|ROOT 5|6|NMOD-POSS 6|9|NSUBJ 7|9|COP 8|9|DET 9|4|CCOMP 10|4|PUNCT
+*PAR:	&-uh very good . 10207_10952
+%mor:	adv|very adj|good-S1 .
+%gra:	1|2|ADVMOD 2|0|ROOT 3|2|PUNCT
+*PAR:	yeah , not bad but good . 11348_13288
+%mor:	intj|yeah cm|cm part|not adj|bad-S1 cconj|but adj|good-S1 .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|ADVMOD 4|0|ROOT 5|6|CC 6|4|CONJ 7|4|PUNCT
+*INV:	good . 14190_14411
+%mor:	adj|good-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	Stroke
+*INV:	did you have a stroke ? 15980_17050
+%mor:	aux|do-Fin-Ind-Past-S2-irr pron|you-Prs-Nom-S2 verb|have-Inf-S det|a-Ind-Art noun|stroke-Acc ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*PAR:	yes , I did . 17322_17861
+%mor:	intj|yes cm|cm pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Past-S1-irr .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*INV:	do you remember when you had it ? 18343_19753
+%mor:	aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|remember-Inf-S adv|when pron|you-Prs-Nom-S2 verb|have-Fin-Ind-Past-S2-irr pron|it-Prs-Acc-S3 ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|6|ADVMOD 5|6|NSUBJ 6|3|ADVCL 7|6|OBJ 8|3|PUNCT
+*PAR:	yes , I did . 19965_20609
+%mor:	intj|yes cm|cm pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Past-S1-irr .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*INV:	can you tell me about it ? 20907_21918
+%mor:	aux|can-Fin-S pron|you-Prs-Nom-S2 verb|tell-Inf-S pron|I-Prs-Acc-S1 adp|about pron|it-Prs-Acc-S3 ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|IOBJ 5|6|CASE 6|3|OBL 7|3|PUNCT
+*PAR:	mhm . 22148_22392
+%mor:	intj|mhm .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	it was two thousand (..) five &=clears:throat . 23029_28884
+%mor:	pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr num|two num|thousand num|five .
+%gra:	1|5|NSUBJ 2|5|COP 3|4|NUMMOD 4|5|NUMMOD 5|0|ROOT 6|5|PUNCT
+*INV:	mhm .
+%mor:	intj|mhm .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	and what can you tell me about +//? 31341_32430
+%mor:	cconj|and pron|what-Int-S1 aux|can-Fin-S pron|you-Prs-Nom-S2 verb|tell-Inf-S pron|I-Prs-Acc-S1 adp|about +//?
+%gra:	1|5|CC 2|5|OBJ 3|5|AUX 4|5|NSUBJ 5|0|ROOT 6|5|IOBJ 7|5|PUNCT 8|5|PUNCT
+*INV:	do [/] &+y do you remember anything about it ? 32502_34102
+%mor:	aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|remember-Inf-S pron|anything-Ind-S1 adp|about pron|it-Prs-Acc-S3 ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|6|CASE 6|4|NMOD 7|3|PUNCT
+*PAR:	+< oh yeah . 33931_34271
+%mor:	intj|oh intj|yeah .
+%gra:	1|0|ROOT 2|1|DISCOURSE 3|1|PUNCT
+*INV:	yeah ? 34511_34564
+%mor:	intj|yeah ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	yeah , &-uh +/. 35285_35446
+%mor:	intj|yeah cm|cm +/.
+%gra:	1|0|ROOT 2|1|PUNCT 3|1|PUNCT
+*INV:	+< tell me what you remember . 35325_36225
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 pron|what-Rel-S1 pron|you-Prs-Nom-S2 verb|remember-Fin-Ind-Pres-S2 .
+%gra:	1|0|ROOT 2|1|IOBJ 3|1|OBJ 4|5|NSUBJ 5|3|ACL-RELCL 6|1|PUNCT
+*PAR:	well , &-uh &-eh it was &-uh (..) four AM . 37247_45877
+%mor:	intj|well cm|cm pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr num|four noun|am .
+%gra:	1|6|DISCOURSE 2|1|PUNCT 3|6|NSUBJ 4|6|COP 5|6|NUMMOD 6|0|ROOT 7|6|PUNCT
+*PAR:	I had a stroke . 46922_47642
+%mor:	pron|I-Prs-Nom-S1 verb|have-Fin-Ind-Past-S1-irr det|a-Ind-Art noun|stroke-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*PAR:	and my ex fiancé &-uh &+i called the ambulance . 48723_54286
+%mor:	cconj|and pron|my-Prs-Gen-S1 noun|ex noun|fiancé verb|call-Fin-Ind-Past-S3 det|the-Def-Art noun|ambulance-Acc .
+%gra:	1|5|CC 2|4|NMOD-POSS 3|4|COMPOUND 4|5|NSUBJ 5|0|ROOT 6|7|DET 7|5|OBJ 8|5|PUNCT
+*PAR:	and &-uh I [/] I [/] &+w &-uh I was conscious &-you_know . 55747_60250
+%mor:	cconj|and pron|I-Prs-Nom-S1 aux|be-Fin-Ind-Past-S1-irr adj|conscious-S1 .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|PUNCT
+*PAR:	and &-uh the ambulance . 61134_62334
+%mor:	cconj|and det|the-Def-Art noun|ambulance .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|3|PUNCT
+*PAR:	<and he> [/] &+r <and he> [/] &-um (..) and he &-um +... 63456_69342
+%mor:	cconj|and pron|he-Prs-Nom-S3 +...
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*PAR:	Fair Oaks rushed to the [/] the &-uh helicopter . 70992_76575
+%mor:	adj|fair-S1 propn|Oaks verb|rush-Fin-Ind-Past-S3 adp|to det|the-Def-Art noun|helicopter .
+%gra:	1|2|AMOD 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*PAR:	<and Fair Oaks> [//] I mean &-um another one . 77876_82800
+%mor:	pron|I-Prs-Nom-S1 verb|mean-Fin-Ind-Pres-S1 det|another-Def-Ind noun|one-Acc .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|4|DET 4|2|OBJ 5|2|PUNCT
+*PAR:	&+fairuh fɛrʌks@u [: Fair_Oaks] [* p:n] hospital was there . 85044_88493
+%mor:	propn|FairOaks noun|hospital aux|be-Fin-Ind-Past-S3-irr adv|there .
+%gra:	1|2|COMPOUND 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|PUNCT
+*INV:	+< mhm .
+%mor:	intj|mhm .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	mhm .
+%mor:	intj|mhm .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	and &-um +... 89353_90117
+%mor:	cconj|and +...
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	Fairfax hospital ? 91358_92279
+%mor:	propn|Fairfax noun|hospital ?
+%gra:	1|2|COMPOUND 2|0|ROOT 3|2|PUNCT
+*PAR:	yeah . 92474_92664
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	mhm . 92872_93100
+%mor:	intj|mhm .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	<and there was> [/] &-uh <and then he> [//] &+transp now &-uh &-uh in a month to [/] &-uh to the ambulance again in &-uh &-uh Mount Vernon hospital as well . 94757_108207
+%mor:	adv|now adp|in det|a-Ind-Art noun|month adp|to det|the-Def-Art noun|ambulance adv|again adp|in propn|Mount propn|Vernon noun|hospital adv|as adv|well .
+%gra:	1|4|ADVMOD 2|4|CASE 3|4|DET 4|0|ROOT 5|7|CASE 6|7|DET 7|4|NMOD 8|12|ADVMOD 9|12|CASE 10|12|COMPOUND 11|10|FLAT 12|7|NMOD 13|12|ADVMOD 14|13|FIXED 15|4|PUNCT
+*PAR:	and home . 109653_110143
+%mor:	cconj|and noun|home .
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*INV:	(o)kay . 111994_112164
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	you spent a long time in the hospital . 112989_114434
+%mor:	pron|you-Prs-Nom-S2 verb|spend-Fin-Ind-Past-S2-irr det|a-Ind-Art adj|long-S1 noun|time-Acc adp|in det|the-Def-Art noun|hospital .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|DET 4|5|AMOD 5|2|OBJ 6|8|CASE 7|8|DET 8|2|OBL 9|2|PUNCT
+*PAR:	yeah , it was . 115295_115781
+%mor:	intj|yeah cm|cm pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*INV:	yeah . 116166_116386
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	&-um tell me about your recovery . 117282_119697
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 adp|about pron|your-Prs-Gen-S2 noun|recovery .
+%gra:	1|0|ROOT 2|1|IOBJ 3|5|CASE 4|5|NMOD-POSS 5|1|OBL 6|1|PUNCT
+*INV:	what kinds of things have you done since your stroke to try to get better ? 120277_123759
+%mor:	det|what-Def-Int noun|kind-Plur-Acc adp|of noun|thing-Plur aux|have-Fin-Ind-Pres-P3 pron|you-Prs-Nom-S2 verb|do-Inf-S~adp|ne adp|since pron|your-Prs-Gen-S2 noun|stroke part|to verb|try-Inf-S part|to verb|get-Inf-S adj|good-Cmp-S1 ?
+%gra:	1|2|DET 2|7|OBJ 3|4|CASE 4|2|NMOD 5|7|AUX 6|7|NSUBJ 7|0|ROOT 8|7|OBL 9|11|CASE 10|11|NMOD-POSS 11|7|OBL 12|13|MARK 13|7|ADVCL 14|15|MARK 15|13|XCOMP 16|15|XCOMP 17|7|PUNCT
+*PAR:	well , &-uh the hospital &-uh &-um +... 125314_128237
+%mor:	intj|well cm|cm det|the-Def-Art noun|hospital +...
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|DET 4|0|ROOT 5|4|PUNCT
+*PAR:	I [/] &+w I [/] I [/] (.) I was standing okay ? 133524_136748
+%mor:	pron|I-Prs-Nom-S1 aux|be-Fin-Ind-Past-S1-irr verb|stand-Part-Pres-S adj|okay-S1 ?
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|XCOMP 5|3|PUNCT
+*PAR:	and [/] &-um and [/] &-uh and my [/] &-uh my daughter &-uh was &-um there . 137270_148070
+%mor:	cconj|and pron|my-Prs-Gen-S1 noun|daughter aux|be-Fin-Ind-Past-S3-irr adv|there .
+%gra:	1|5|CC 2|3|NMOD-POSS 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|5|PUNCT
+*INV:	mhm . 148376_148515
+%mor:	intj|mhm .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	and &-uh it was th:ree years and &-uh &-uh the driving it was very good &-uh test &-you_know ? 149495_158405
+%mor:	cconj|and pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr num|three noun|year-Plur cconj|and det|the-Def-Art noun|driving-Ger pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr adv|very adj|good-S1 noun|test ?
+%gra:	1|5|CC 2|5|NSUBJ 3|5|COP 4|5|NUMMOD 5|0|ROOT 6|13|CC 7|8|DET 8|13|NSUBJ 9|13|NSUBJ 10|13|COP 11|12|ADVMOD 12|13|AMOD 13|5|CONJ 14|5|PUNCT
+*PAR:	it was a process . 159260_160200
+%mor:	pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr det|a-Ind-Art noun|process .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|DET 4|0|ROOT 5|4|PUNCT
+*PAR:	&-uh &-uh pain in the ass but +... 160781_162179
+%mor:	noun|pain adp|in det|the-Def-Art noun|ass cconj|but +...
+%gra:	1|0|ROOT 2|4|CASE 3|4|DET 4|1|NMOD 5|1|CONJ 6|1|PUNCT
+*INV:	learning how to drive again ? 162982_163941
+%mor:	verb|learn-Part-Pres-S adv|how part|to verb|drive-Inf-S adv|again ?
+%gra:	1|0|ROOT 2|1|OBJ 3|4|MARK 4|2|ACL 5|4|ADVMOD 6|1|PUNCT
+*PAR:	+< yes . 163962_164243
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	uhhuh .
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	but now I did it &-you_know . 166020_167238
+%mor:	cconj|but adv|now pron|I-Prs-Nom-S1 verb|do-Fin-Ind-Past-S1-irr pron|it-Prs-Acc-S3 .
+%gra:	1|4|CC 2|4|ADVMOD 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*PAR:	<it was> [//] &-uh oh it was &-uh +... 168301_169629
+%mor:	intj|oh pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr +...
+%gra:	1|3|DISCOURSE 2|3|NSUBJ 3|0|ROOT 4|3|PUNCT
+*PAR:	and then &-um a hernia ? 171482_175029
+%mor:	cconj|and adv|then det|a-Ind-Art noun|hernia ?
+%gra:	1|4|CC 2|4|ADVMOD 3|4|DET 4|0|ROOT 5|4|PUNCT
+*PAR:	yeah , I go &+h hernia . 176004_177189
+%mor:	intj|yeah cm|cm pron|I-Prs-Nom-S1 verb|go-Fin-Ind-Pres-S1 noun|hernia-Acc .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*PAR:	but he [: I] [* s:r:gc:pro] almost died . 178165_179226
+%mor:	cconj|but pron|I-Prs-Nom-S1 adv|almost verb|die-Fin-Ind-Past-S1 .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*INV:	oh my goodness . 179645_180145
+%mor:	intj|oh pron|my-Prs-Gen-S1 noun|goodness .
+%gra:	1|3|DISCOURSE 2|3|NMOD-POSS 3|0|ROOT 4|3|PUNCT
+*PAR:	yeah &=head:yes . 180285_180510
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	now but &=touches:right_leg the leg is [//] <it was> [/] &+i &+n it was worse . 181365_187025
+%mor:	adv|now cconj|but det|the-Def-Art noun|leg pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr adj|bad-Cmp-S1 .
+%gra:	1|0|ROOT 2|7|CC 3|4|DET 4|1|CONJ 5|7|NSUBJ 6|7|COP 7|4|ACL-RELCL 8|1|PUNCT
+*PAR:	it was worse . 187628_188266
+%mor:	pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr adj|bad-Cmp-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*INV:	so , now it's better ? 189089_189789
+%mor:	adv|so cm|cm adv|now pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adj|good-Cmp-S1 ?
+%gra:	1|6|DISCOURSE 2|1|PUNCT 3|6|ADVMOD 4|6|NSUBJ 5|6|COP 6|0|ROOT 7|6|PUNCT
+*PAR:	+< gradually &-uh I mean , it's &+s two years ago . 189469_193911
+%mor:	adv|gradually pron|I-Prs-Nom-S1 verb|mean-Fin-Ind-Pres-S1 cm|cm pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 num|two noun|year-Plur adv|ago .
+%gra:	1|9|ADVMOD 2|3|NSUBJ 3|9|PARATAXIS 4|3|PUNCT 5|9|NSUBJ 6|9|COP 7|8|NUMMOD 8|9|OBL-UNMARKED 9|0|ROOT 10|9|PUNCT
+*PAR:	and they [//] &+f gradually it was better . 194286_195936
+%mor:	cconj|and adv|gradually pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr adj|good-Cmp-S1 .
+%gra:	1|5|CC 2|5|ADVMOD 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|5|PUNCT
+*INV:	it looks like your hands are working too . 197331_198794
+%mor:	pron|it-Prs-Nom-S3 verb|look-Fin-Ind-Pres-S3 sconj|like pron|your-Prs-Gen-S2 noun|hand-Plur aux|be-Fin-Ind-Pres-P3 verb|work-Part-Pres-S adv|too .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|7|MARK 4|5|NMOD-POSS 5|7|NSUBJ 6|7|AUX 7|2|ADVCL 8|7|ADVMOD 9|2|PUNCT
+*INV:	your +/. 198914_199050
+%mor:	pron|your-Prs-Gen-S2 +/.
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+< yeah , it is &=raises:right_hand . 199034_199440
+%mor:	intj|yeah cm|cm pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*INV:	yeah ? 199458_199648
+%mor:	intj|yeah ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	yeah . 199752_199834
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	yeah . 200164_200304
+%mor:	intj|yeah .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	&-um okay . 201418_201598
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	&-um and you've had speech therapy since then ? 204564_206828
+%mor:	cconj|and pron|you-Prs-Nom-S2~aux|have-Fin-Ind-Pres-S2 verb|have-Part-Past-S-irr noun|speech noun|therapy-Acc adp|since adv|then ?
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|COMPOUND 6|4|OBJ 7|8|CASE 8|4|OBL 9|4|PUNCT
+*PAR:	well , not really , I mean , here &=points:down . 209657_212320
+%mor:	intj|well cm|cm part|not adv|really cm|cm pron|I-Prs-Nom-S1 verb|mean-Fin-Ind-Pres-S1 cm|cm adv|here .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|ADVMOD 4|9|ADVMOD 5|4|PUNCT 6|7|NSUBJ 7|9|PARATAXIS 8|7|PUNCT 9|0|ROOT 10|9|PUNCT
+*INV:	here . 212320_212435
+%mor:	adv|here .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+< &=head:yes of course , yeah . 212545_212995
+%mor:	adp|of noun|course cm|cm intj|yeah .
+%gra:	1|0|ROOT 2|1|FIXED 3|4|PUNCT 4|1|DISCOURSE 5|1|PUNCT
+*INV:	+< you came here . 213001_213411
+%mor:	pron|you-Prs-Nom-S2 verb|come-Fin-Ind-Past-S2-irr adv|here .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|ADVMOD 4|2|PUNCT
+*PAR:	&=head:yes yes . 213767_213947
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	+< from the beginning you came here ? 213803_214837
+%mor:	adp|from det|the-Def-Art noun|beginning-Ger pron|you-Prs-Nom-S2 verb|come-Fin-Ind-Past-S2-irr adv|here ?
+%gra:	1|3|CASE 2|3|DET 3|5|OBL 4|5|NSUBJ 5|0|ROOT 6|5|ADVMOD 7|5|PUNCT
+*PAR:	yes [//] well , not rear [: here] [* p:w] but &-uh &-um I useta be &-uh in Penn State . 215004_220692
+%mor:	intj|well cm|cm part|not adv|here cconj|but pron|I-Prs-Nom-S1 aux|useta-Fin-Ind-Pres-S1 aux|be-Inf-S adp|in propn|Penn propn|State .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|ADVMOD 4|0|ROOT 5|11|CC 6|11|NSUBJ 7|11|AUX 8|11|COP 9|11|CASE 10|11|COMPOUND 11|4|CONJ 12|4|PUNCT
+*PAR:	there was &-uh &-uh a organization . 221494_223295
+%mor:	pron|there-Int-S1 verb|be-Fin-Ind-Past-S3-irr det|a-Ind-Art noun|organization .
+%gra:	1|2|EXPL 2|0|ROOT 3|4|DET 4|2|NSUBJ 5|2|PUNCT
+*INV:	in State College ? 224469_225089
+%mor:	adp|in propn|State propn|College ?
+%gra:	1|3|CASE 2|3|COMPOUND 3|0|ROOT 4|3|PUNCT
+*PAR:	&=head:yes &+i &+i &+s setkɑlɪdʒ@u [: State_College] [* p:n] . 225810_226310
+%mor:	propn|StateCollege .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	uhhuh . 226460_226730
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	and it was terrific . 226930_227570
+%mor:	cconj|and pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr adj|terrific-S1 .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|PUNCT
+*PAR:	it was really terrific . 227871_228952
+%mor:	pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr adv|really adj|terrific-S1 .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*INV:	uhhuh . 229153_229453
+%mor:	intj|uhhuh .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&=head:yes it was really somethin(g) . 229993_231086
+%mor:	pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr adv|really pron|something-Ind-S1 .
+%gra:	1|4|NSUBJ 2|4|COP 3|4|ADVMOD 4|0|ROOT 5|4|PUNCT
+*PAR:	but I stayed &-uh (.) two years ago . 232675_237078
+%mor:	cconj|but pron|I-Prs-Nom-S1 verb|stay-Fin-Ind-Past-S1 num|two noun|year-Plur adv|ago .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|5|NUMMOD 5|6|OBL-UNMARKED 6|3|ADVMOD 7|3|PUNCT
+*INV:	mhm . 237118_237239
+%mor:	intj|mhm .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+< <and then> [/] and then the center . 237314_239894
+%mor:	cconj|and adv|then det|the-Def-Art noun|center .
+%gra:	1|4|CC 2|4|ADVMOD 3|4|DET 4|0|ROOT 5|4|PUNCT
+*INV:	okay , good . 240878_241910
+%mor:	intj|okay cm|cm adj|good-S1 .
+%gra:	1|3|DISCOURSE 2|1|PUNCT 3|0|ROOT 4|3|PUNCT
+*INV:	sounds like you've done a lot . 242195_243225
+%mor:	verb|sound-Fin-Ind-Pres-S3 sconj|like pron|you-Prs-Nom-S2~aux|have-Fin-Ind-Pres-S2 verb|do-Part-Past-S-irr det|a-Ind-Art noun|lot-Acc .
+%gra:	1|0|ROOT 2|5|MARK 3|5|NSUBJ 4|5|AUX 5|1|ADVCL 6|7|DET 7|5|OBJ 8|1|PUNCT
+*PAR:	yeah , I did . 243761_244229
+%mor:	intj|yeah cm|cm pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Past-S1-irr .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*PAR:	I did . 244482_244823
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Past-S1-irr .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|2|PUNCT
+@G:	Window
+*INV:	&+m show you some pictures . 246844_247925
+%mor:	verb|show-Fin-Imp-S pron|you-Prs-Acc-S2 det|some-Def-Ind noun|picture-Plur-Acc .
+%gra:	1|0|ROOT 2|1|IOBJ 3|4|DET 4|1|OBJ 5|1|PUNCT
+*INV:	these pictures tell a story . 250091_252232
+%mor:	det|this-Def-Dem-Plur noun|picture-Plur verb|tell-Fin-Ind-Pres-P3 det|a-Ind-Art noun|story-Acc .
+%gra:	1|2|DET 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*INV:	take a look at all of them and when you're ready tell me the story you see happening there with a beginning , a middle , and an end . 253314_259103
+%mor:	verb|take-Fin-Imp-S det|a-Ind-Art noun|look-Acc adp|at det|all-Def-Tot adp|of pron|they-Prs-Acc-P3 cconj|and adv|when pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 adj|ready-S1 verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 det|the-Def-Art noun|story-Acc pron|you-Prs-Nom-S2 verb|see-Fin-Ind-Pres-S2 verb|happen-Ger-S adv|there adp|with det|a-Ind-Art noun|beginning-Ger cm|cm det|a-Ind-Art noun|middle cm|cm cconj|and det|a-Ind-Art noun|end .
+%gra:	1|0|ROOT 2|3|DET 3|1|OBJ 4|5|CASE 5|1|OBL 6|7|CASE 7|5|NMOD 8|13|CC 9|12|ADVMOD 10|12|NSUBJ 11|12|COP 12|13|ADVCL 13|1|CONJ 14|13|IOBJ 15|16|DET 16|13|OBJ 17|18|NSUBJ 18|16|ACL-RELCL 19|18|XCOMP 20|19|ADVMOD 21|23|CASE 22|23|DET 23|19|OBL 24|26|PUNCT 25|26|DET 26|23|CONJ 27|30|PUNCT 28|30|CC 29|30|DET 30|23|CONJ 31|1|PUNCT
+*INV:	and you can &=taps:comic follow along with the pictures as you tell the story . 259241_262785
+%mor:	cconj|and pron|you-Prs-Nom-S2 aux|can-Fin-S verb|follow-Inf-S adv|along adp|with det|the-Def-Art noun|picture-Plur sconj|as pron|you-Prs-Nom-S2 verb|tell-Fin-Ind-Pres-S2 det|the-Def-Art noun|story-Acc .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|ADVMOD 6|8|CASE 7|8|DET 8|4|OBL 9|11|MARK 10|11|NSUBJ 11|4|ADVCL 12|13|DET 13|11|OBJ 14|4|PUNCT
+*PAR:	well [/] well , boy [//] &-uh &-uh the boy who was kicking (.) the [/] the soccer . 264512_271370
+%mor:	intj|well cm|cm det|the-Def-Art noun|boy pron|who-Rel aux|be-Fin-Ind-Past-S3-irr verb|kick-Part-Pres-S det|the-Def-Art noun|soccer-Acc .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|DET 4|0|ROOT 5|7|NSUBJ 6|7|AUX 7|4|ACL-RELCL 8|9|DET 9|7|OBJ 10|4|PUNCT
+*PAR:	<and he> [//] and [/] &-um and the window was (.) busted over . 272749_280789
+%mor:	cconj|and det|the-Def-Art noun|window aux|be-Fin-Ind-Past-S3-irr verb|bust-Part-Past-S adp|over .
+%gra:	1|5|CC 2|3|DET 3|5|NSUBJ-PASS 4|5|AUX-PASS 5|0|ROOT 6|5|COMPOUND-PRT 7|5|PUNCT
+*PAR:	and [/] &-uh and [/] &-uh and <the husband> [//] <or the> [//] &-uh the man . 282324_289054
+%mor:	cconj|and det|the-Def-Art noun|man .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|3|PUNCT
+*PAR:	and he &-um (.) broke the window . 293237_298244
+%mor:	cconj|and pron|he-Prs-Nom-S3 verb|break-Fin-Ind-Past-S3-irr det|the-Def-Art noun|window-Acc .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*PAR:	and the ball . 299106_299835
+%mor:	cconj|and det|the-Def-Art noun|ball .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|3|PUNCT
+*PAR:	and &-uh was [/] &-uh it was broke [* m:sub:en] . 301610_307560
+%mor:	cconj|and pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr adj|broke-S1 .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|COP 4|0|ROOT 5|4|PUNCT
+*INV:	mkay . 308232_308372
+%mor:	intj|mkay .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	Umbrella
+*INV:	here's another set of pictures that tell a story . 312617_316019
+%mor:	adv|here~aux|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|set adp|of noun|picture-Plur pron|that-Rel verb|tell-Fin-Ind-Pres-P3 det|a-Ind-Art noun|story-Acc .
+%gra:	1|0|ROOT 2|1|COP 3|4|DET 4|1|NSUBJ 5|6|CASE 6|4|NMOD 7|8|NSUBJ 8|6|ACL-RELCL 9|10|DET 10|8|OBJ 11|1|PUNCT
+*INV:	take a look at all of them and tell me the story you see with a beginning , a middle , and an end . 316462_320360
+%mor:	verb|take-Fin-Imp-S det|a-Ind-Art noun|look-Acc adp|at det|all-Def-Tot adp|of pron|they-Prs-Acc-P3 cconj|and verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 det|the-Def-Art noun|story-Acc pron|you-Prs-Nom-S2 verb|see-Fin-Ind-Pres-S2 adp|with det|a-Ind-Art noun|beginning-Ger cm|cm det|a-Ind-Art noun|middle cm|cm cconj|and det|a-Ind-Art noun|end .
+%gra:	1|0|ROOT 2|3|DET 3|1|OBJ 4|5|CASE 5|1|OBL 6|7|CASE 7|5|NMOD 8|9|CC 9|1|CONJ 10|9|IOBJ 11|12|DET 12|9|OBJ 13|14|NSUBJ 14|12|ACL-RELCL 15|17|CASE 16|17|DET 17|14|OBL 18|20|PUNCT 19|20|DET 20|17|CONJ 21|24|PUNCT 22|24|CC 23|24|DET 24|17|CONJ 25|1|PUNCT
+*INV:	it &=taps:comic follows along this way . 320567_321809
+%mor:	pron|it-Prs-Nom-S3 verb|follow-Fin-Ind-Pres-S3 adp|along det|this-Def-Dem-Sing noun|way .
+%gra:	1|2|NSUBJ 2|0|ROOT 3|5|CASE 4|5|DET 5|2|OBL 6|2|PUNCT
+*PAR:	(...) okay . [+ exc] 338813_339133
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	(o)kay ?
+%mor:	intj|okay ?
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-um the [/] the [/] &-uh the mother <and the> [/] and the [/] &-um the boy . 342116_349886
+%mor:	det|the-Def-Art noun|mother cconj|and det|the-Def-Art noun|boy .
+%gra:	1|2|DET 2|0|ROOT 3|5|CC 4|5|DET 5|2|CONJ 6|2|PUNCT
+*PAR:	&-uh <he was> [/] &-uh <he was> [//] &-uh he didn't wanna (.) go . 351017_361547
+%mor:	pron|he-Prs-Nom-S3 aux|do-Fin-Ind-Past-S3-irr~part|not verb|want-Inf-S~part|to verb|go-Inf-S .
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|4|PUNCT
+*PAR:	so , he said +"/. 362869_364019
+%mor:	adv|so cm|cm pron|he-Prs-Nom-S3 verb|say-Fin-Ind-Past-S3-irr +"/.
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*PAR:	+" no . 364210_364591
+%mor:	intj|no .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	+" it's okay . 366166_366716
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 adj|okay-S1 .
+%gra:	1|3|NSUBJ 2|3|COP 3|0|ROOT 4|3|PUNCT
+*PAR:	but &-uh it was pɔrtɪŋ@u [: p:n-ret] [//] pouring . 368329_370938
+%mor:	cconj|but pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr verb|pour-Part-Pres-S .
+%gra:	1|4|CC 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|4|PUNCT
+*PAR:	and it was awfully pouring . 372596_375061
+%mor:	cconj|and pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr adv|awfully verb|pour-Part-Pres-S .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|COP 4|5|ADVMOD 5|0|ROOT 6|5|PUNCT
+*PAR:	and [/] &-uh <and the> [/] <and the> [/] &+w and the [/] &-uh the mother and the &-uh child was [* m:vsg:a] mad . 376476_385436
+%mor:	cconj|and det|the-Def-Art noun|mother cconj|and det|the-Def-Art noun|child aux|be-Fin-Ind-Past-S3-irr adj|mad-S1 .
+%gra:	1|8|CC 2|3|DET 3|8|NSUBJ 4|6|CC 5|6|DET 6|3|CONJ 7|8|COP 8|0|ROOT 9|8|PUNCT
+*PAR:	now he's a umbrella . 386448_389583
+%mor:	adv|now pron|he-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 det|a-Ind-Art noun|umbrella .
+%gra:	1|5|ADVMOD 2|5|NSUBJ 3|5|COP 4|5|DET 5|0|ROOT 6|5|PUNCT
+*INV:	okay [=! whispering] . [+ exc] 390332_390413
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	Cat
+*INV:	alright . 391742_392182
+%mor:	intj|alright .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	here's another picture . 392882_394123
+%mor:	adv|here~aux|be-Fin-Ind-Pres-S3 det|another-Def-Ind noun|picture .
+%gra:	1|0|ROOT 2|1|COP 3|4|DET 4|1|NSUBJ 5|1|PUNCT
+*INV:	take a look at this one . 396736_398086
+%mor:	verb|take-Fin-Imp-S det|a-Ind-Art noun|look-Acc adp|at det|this-Def-Dem-Sing noun|one .
+%gra:	1|0|ROOT 2|3|DET 3|1|OBJ 4|6|CASE 5|6|DET 6|1|OBL 7|1|PUNCT
+*INV:	it's coming undone here . 403119_404429
+%com:	struggling slightly with the resource book .
+%mor:	pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|come-Part-Pres-S adj|undone-S1 adv|here .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|XCOMP 5|3|ADVMOD 6|3|PUNCT
+*INV:	take a look at everything that's going on here and tell me a story about what you see happening there with a beginning , a middle , and an end . 410360_417720
+%mor:	verb|take-Fin-Imp-S det|a-Ind-Art noun|look-Acc adp|at pron|everything-Tot-S1 pron|that-Rel~aux|be-Fin-Ind-Pres-S3 verb|go-Part-Pres-S adp|on adv|here cconj|and verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 det|a-Ind-Art noun|story-Acc adp|about pron|what-Rel-S1 pron|you-Prs-Nom-S2 verb|see-Fin-Ind-Pres-S2 verb|happen-Ger-S adv|there adp|with det|a-Ind-Art noun|beginning-Ger cm|cm det|a-Ind-Art noun|middle cm|cm cconj|and det|a-Ind-Art noun|end .
+%gra:	1|0|ROOT 2|3|DET 3|1|OBJ 4|5|CASE 5|1|OBL 6|8|NSUBJ 7|8|AUX 8|5|ACL-RELCL 9|8|COMPOUND-PRT 10|8|ADVMOD 11|12|CC 12|1|CONJ 13|12|IOBJ 14|15|DET 15|12|OBJ 16|17|CASE 17|15|NMOD 18|19|NSUBJ 19|17|ACL-RELCL 20|19|XCOMP 21|20|ADVMOD 22|24|CASE 23|24|DET 24|20|OBL 25|27|PUNCT 26|27|DET 27|24|CONJ 28|31|PUNCT 29|31|CC 30|31|DET 31|24|CONJ 32|1|PUNCT
+*PAR:	(...) well the girl was &-uh on the tree with a cat . 425681_431111
+%mor:	intj|well det|the-Def-Art noun|girl aux|be-Fin-Ind-Past-S3-irr adp|on det|the-Def-Art noun|tree adp|with det|a-Ind-Art noun|cat .
+%gra:	1|7|DISCOURSE 2|3|DET 3|7|NSUBJ 4|7|COP 5|7|CASE 6|7|DET 7|0|ROOT 8|10|CASE 9|10|DET 10|7|NMOD 11|7|PUNCT
+*PAR:	so , &+h &-uh (.) &-uh the [/] the [/] the [/] the &-uh man was on the tree . 432925_444115
+%mor:	adv|so cm|cm det|the-Def-Art noun|man aux|be-Fin-Ind-Past-S3-irr adp|on det|the-Def-Art noun|tree .
+%gra:	1|8|DISCOURSE 2|1|PUNCT 3|4|DET 4|8|NSUBJ 5|8|COP 6|8|CASE 7|8|DET 8|0|ROOT 9|8|PUNCT
+*PAR:	but the dog was yelping . 445289_449269
+%mor:	cconj|but det|the-Def-Art noun|dog aux|be-Fin-Ind-Past-S3-irr verb|yelp-Part-Pres-S .
+%gra:	1|5|CC 2|3|DET 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|5|PUNCT
+*PAR:	so [/] so , he &-uh took &-uh the fire and rescued (h)im . 451173_458444
+%mor:	adv|so cm|cm pron|he-Prs-Nom-S3 verb|take-Fin-Ind-Past-S3-irr det|the-Def-Art noun|fire-Acc cconj|and verb|rescue-Fin-Ind-Past-S3 pron|he-Prs-Acc-S3 .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|0|ROOT 5|6|DET 6|4|OBJ 7|8|CC 8|4|CONJ 9|8|OBJ 10|4|PUNCT
+*INV:	okay [=! whispering] . 459019_459099
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	Cinderella_Intro
+*INV:	I'm gonna ask you to tell me a s:tory . 462853_464795
+%mor:	pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S~part|to verb|ask-Inf-S pron|you-Prs-Acc-S2 part|to verb|tell-Inf-S pron|I-Prs-Acc-S1 det|a-Ind-Art noun|story-Acc .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|5|MARK 5|3|XCOMP 6|5|IOBJ 7|8|MARK 8|5|XCOMP 9|8|IOBJ 10|11|DET 11|8|OBJ 12|3|PUNCT
+*INV:	have you heard of the story of Cinderella ? 465757_467960
+%mor:	aux|have-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|hear-Part-Past-S-irr adp|of det|the-Def-Art noun|story adp|of propn|Cinderella ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|8|CASE 8|6|NMOD 9|3|PUNCT
+*PAR:	yes . 469042_469393
+%mor:	intj|yes .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	do you remember much about it ? 469983_470991
+%mor:	aux|do-Fin-Ind-Pres-S2 pron|you-Prs-Nom-S2 verb|remember-Inf-S adj|much-S1 adp|about pron|it-Prs-Acc-S3 ?
+%gra:	1|3|AUX 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|6|CASE 6|4|OBL 7|3|PUNCT
+*PAR:	sure . 472367_472708
+%mor:	adj|sure-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	(o)kay I'm gonna give you this book just to remind you of the details . 473032_479062
+%mor:	intj|okay pron|I-Prs-Nom-S1~aux|be-Fin-Ind-Pres-S1 verb|go-Part-Pres-S~part|to verb|give-Inf-S pron|you-Prs-Acc-S2 det|this-Def-Dem-Sing noun|book-Acc adv|just part|to verb|remind-Inf-S pron|you-Prs-Acc-S2 adp|of det|the-Def-Art noun|detail-Plur .
+%gra:	1|4|DISCOURSE 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|IOBJ 8|9|DET 9|6|OBJ 10|12|ADVMOD 11|12|MARK 12|6|ADVCL 13|12|IOBJ 14|16|CASE 15|16|DET 16|12|OBL 17|4|PUNCT
+*INV:	look through that and when you're finished I'll take the book away and ask you to tell the story of Cinderella in your own words . 479220_486852
+%mor:	verb|look-Fin-Imp-S adp|through pron|that-Dem cconj|and adv|when pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|finish-Part-Past-S pron|I-Prs-Nom-S1~aux|will-Fin-S verb|take-Inf-S det|the-Def-Art noun|book-Acc adv|away cconj|and verb|ask-Inf-S pron|you-Prs-Acc-S2 part|to verb|tell-Inf-S det|the-Def-Art noun|story-Acc adp|of propn|Cinderella adp|in pron|your-Prs-Gen-S2 adj|own-S1 noun|word-Plur .
+%gra:	1|0|ROOT 2|3|CASE 3|1|OBL 4|11|CC 5|8|ADVMOD 6|8|NSUBJ-PASS 7|8|AUX-PASS 8|11|ADVCL 9|11|NSUBJ 10|11|AUX 11|1|CONJ 12|13|DET 13|11|OBJ 14|11|ADVMOD 15|16|CC 16|11|CONJ 17|16|IOBJ 18|19|MARK 19|16|XCOMP 20|21|DET 21|19|OBJ 22|23|CASE 23|21|NMOD 24|27|CASE 25|27|NMOD-POSS 26|27|AMOD 27|19|OBL 28|1|PUNCT
+*PAR:	www .
+%exp:	reads the storybook without comment .
+*INV:	(o)kay . 605692_605852
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	tell me the [//] as much as you can of the story of Cinderella . 607436_609855
+%mor:	verb|tell-Fin-Imp-S pron|I-Prs-Acc-S1 adv|as adj|much-S1 sconj|as pron|you-Prs-Nom-S2 aux|can-Fin-S adp|of det|the-Def-Art noun|story adp|of propn|Cinderella .
+%gra:	1|0|ROOT 2|1|IOBJ 3|4|ADVMOD 4|1|ADVMOD 5|7|MARK 6|7|NSUBJ 7|4|ADVCL 8|10|CASE 9|10|DET 10|7|OBL 11|12|CASE 12|10|NMOD 13|1|PUNCT
+*INV:	you could use anything you know of Cinderella besides what's in the book too . 609942_613566
+%mor:	pron|you-Prs-Nom-S2 aux|could-Fin-S verb|use-Inf-S pron|anything-Ind-S1 pron|you-Prs-Nom-S2 verb|know-Fin-Ind-Pres-S2 adp|of propn|Cinderella adp|besides pron|what-Int-S1~aux|be-Fin-Ind-Pres-S3 adp|in det|the-Def-Art noun|book adv|too .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|3|OBJ 5|6|NSUBJ 6|4|ACL-RELCL 7|8|CASE 8|6|OBL 9|10|CASE 10|6|OBL 11|14|COP 12|14|CASE 13|14|DET 14|10|ACL-RELCL 15|3|ADVMOD 16|3|PUNCT
+@G:	Cinderella
+*PAR:	okay . [+ exc] 615314_615736
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-uh the stepuhmother [: stepmother] [* d:sw] &+a and &-uh the semibeautiful &-uh &-uh two &-uh daughters and &-uh Cinderella and &-uh his [/] &+w his wife . 616869_634379
+%mor:	det|the-Def-Art noun|stepmother cconj|and det|the-Def-Art adj|semibeautiful-S1 num|two noun|daughter-Plur cconj|and propn|Cinderella cconj|and pron|his-Prs-Gen-S3 noun|wife .
+%gra:	1|2|DET 2|0|ROOT 3|7|CC 4|7|DET 5|7|AMOD 6|7|NUMMOD 7|2|CONJ 8|9|CC 9|2|CONJ 10|12|CC 11|12|NMOD-POSS 12|9|CONJ 13|2|PUNCT
+*PAR:	and he &-uh arraigned [: arranged] [* p:w] &-uh the married . 636175_638817
+%mor:	cconj|and pron|he-Prs-Nom-S3 verb|arrange-Fin-Ind-Past-S3 det|the-Def-Art adj|married-S1 .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*PAR:	but the [/] the stepdaughter <was really not> [//] didn't [//] &+i it was &-uh jealous because o(f) the two girls . 640359_650712
+%mor:	cconj|but det|the-Def-Art noun|stepdaughter pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr adj|jealous-S1 adp|because adp|of det|the-Def-Art num|two noun|girl-Plur .
+%gra:	1|6|CC 2|3|DET 3|6|NSUBJ 4|6|NSUBJ 5|6|COP 6|0|ROOT 7|11|CASE 8|7|FIXED 9|11|DET 10|11|NUMMOD 11|6|OBL 12|6|PUNCT
+*PAR:	so , &-uh he's [: she's] [* s:r:gc:pro] cooking and cleaning and [//] &+m &-uh but the [/] the [/] the [/] &-uh the <semibeautiful wife , I mean> [//] the [/] &-uh the daughter was &-uh hand and foot (.) to be there . 652317_669917
+%mor:	adv|so cm|cm pron|she-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 verb|cook-Part-Pres-S cconj|and verb|clean-Part-Pres-S cconj|but det|the-Def-Art det|the-Def-Art noun|daughter aux|be-Fin-Ind-Past-S3-irr noun|hand cconj|and noun|foot part|to aux|be-Inf-S adv|there .
+%gra:	1|5|DISCOURSE 2|1|PUNCT 3|5|NSUBJ 4|5|AUX 5|0|ROOT 6|7|CC 7|5|CONJ 8|13|CC 9|11|DET 10|11|DET 11|13|NSUBJ 12|13|COP 13|5|CONJ 14|15|CC 15|13|CONJ 16|18|MARK 17|18|COP 18|13|ADVCL 19|5|PUNCT
+*PAR:	so [/] &-um so , &-uh he [//] &-um there was a ball . 671110_675710
+%mor:	adv|so cm|cm pron|there-Int-S1 verb|be-Fin-Ind-Past-S3-irr det|a-Ind-Art noun|ball .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|EXPL 4|0|ROOT 5|6|DET 6|4|NSUBJ 7|4|PUNCT
+*PAR:	&-uh and &-uh the wife was [//] stayed at home . 677042_680209
+%mor:	cconj|and det|the-Def-Art noun|wife verb|stay-Fin-Ind-Past-S3 adp|at noun|home .
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|6|CASE 6|4|OBL 7|4|PUNCT
+*PAR:	and the semi &+o &-mm beautiful &-uh oh [//] &-uh daughter &-uh was &-uh in the ball . 681231_690101
+%mor:	cconj|and det|the-Def-Art noun|semi adj|beautiful-S1 noun|daughter aux|be-Fin-Ind-Past-S3-irr adp|in det|the-Def-Art noun|ball .
+%gra:	1|9|CC 2|5|DET 3|5|COMPOUND 4|5|AMOD 5|9|NSUBJ 6|9|COP 7|9|CASE 8|9|DET 9|0|ROOT 10|9|PUNCT
+*PAR:	and &-um what [//] <the fɛlɪ@u [: fairy] [* p:n-ret]> [//] &-uh the fairy ɡɑdmɑnə˞@u [: godmother] [* p:n] said &-uh &-uh +... 692275_697798
+%mor:	cconj|and det|the-Def-Art noun|fairy noun|godmother verb|say-Fin-Ind-Past-S3-irr +...
+%gra:	1|5|CC 2|4|DET 3|4|COMPOUND 4|5|NSUBJ 5|0|ROOT 6|5|PUNCT
+*PAR:	and the pumpkin . 701780_702560
+%mor:	cconj|and det|the-Def-Art noun|pumpkin .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|3|PUNCT
+*PAR:	and &-uh said +"/. 703581_704402
+%mor:	cconj|and verb|say-Fin-Ind-Past-S1-irr +"/.
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*PAR:	+" you're goin(g) to the [//] this [//] the [/] the &-uh ball . 704639_707869
+%mor:	pron|you-Prs-Nom-S2~aux|be-Fin-Ind-Pres-S2 verb|go-Part-Pres-S adp|to det|the-Def-Art noun|ball .
+%gra:	1|3|NSUBJ 2|3|AUX 3|0|ROOT 4|6|CASE 5|6|DET 6|3|OBL 7|3|PUNCT
+*PAR:	so , he [: she] [* s:r:gc:pro] &-uh dressed her up . 709403_712300
+%mor:	adv|so cm|cm pron|she-Prs-Nom-S3 verb|dress-Fin-Ind-Past-S3 pron|her-Prs-Acc-S3 adp|up .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|4|COMPOUND-PRT 7|4|PUNCT
+*PAR:	and &-uh it was a beautiful place . 713847_715290
+%mor:	cconj|and pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr det|a-Ind-Art adj|beautiful-S1 noun|place .
+%gra:	1|6|CC 2|6|NSUBJ 3|6|COP 4|6|DET 5|6|AMOD 6|0|ROOT 7|6|PUNCT
+*PAR:	and he &-uh stepped &-uh the dancing . 716709_719091
+%mor:	cconj|and pron|he-Prs-Nom-S3 verb|step-Fin-Ind-Past-S3 det|the-Def-Art noun|dancing-Acc-Ger .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|5|DET 5|3|OBJ 6|3|PUNCT
+*PAR:	and &-uh the princess step &-uh there . 720182_723232
+%mor:	cconj|and det|the-Def-Art noun|princess verb|step-Fin-Ind-Pres-S3 adv|there .
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|ADVMOD 6|4|PUNCT
+*PAR:	and the two hit it off &=clears:throat . 724172_725416
+%mor:	cconj|and det|the-Def-Art num|two verb|hit-Fin-Ind-Past-P3-irr pron|it-Prs-Acc-S3 adp|off .
+%gra:	1|4|CC 2|3|DET 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|4|COMPOUND-PRT 7|4|PUNCT
+*PAR:	so [//] &-um (.) but now &-uh at twelve thirty &-uh &+h he [//] <the pumpkin was> [//] &-uh &-uh (.) <he was> [//] &-um (.) the pumpkin was &+t &+t &-uh (.) there . 726858_732070
+%mor:	cconj|but adv|now adp|at num|twelve num|thirty det|the-Def-Art noun|pumpkin aux|be-Fin-Ind-Past-S3-irr adv|there .
+%gra:	1|9|CC 2|9|ADVMOD 3|5|CASE 4|5|COMPOUND 5|9|OBL 6|7|DET 7|9|NSUBJ 8|9|COP 9|0|ROOT 10|9|PUNCT
+*PAR:	but &-uh &-uh and he [: she] [* s:r:gc:pro] &+t changed it <to the> [//] to white horse to a [//] &-uh the mice . 748809_756419
+%mor:	cconj|but cconj|and pron|she-Prs-Nom-S3 verb|change-Fin-Ind-Past-S3 pron|it-Prs-Acc-S3 adp|to adj|white-S1 noun|horse adp|to det|the-Def-Art noun|mouse-Plur .
+%gra:	1|4|CC 2|4|CC 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|8|CASE 7|8|AMOD 8|4|OBL 9|11|CASE 10|11|DET 11|4|OBL 12|4|PUNCT
+*PAR:	<and he> [/] &-uh &+t and he [/] he [: she] [* s:r:gc:pro] &-uh tear out the &-uh and [/] and [/] and the shoe . 757721_767251
+%mor:	cconj|and pron|she-Prs-Nom-S3 verb|tear-Fin-Ind-Pres-S3 adp|out det|the-Def-Art cconj|and det|the-Def-Art noun|shoe-Acc .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|COMPOUND-PRT 5|8|DET 6|8|CC 7|8|DET 8|3|OBJ 9|3|PUNCT
+*PAR:	<so he> [//] &-uh but <he was concerned abou(t)> [//] he was &-uh &+s taken aback about &-uh the wife . 769720_775100
+%mor:	cconj|but pron|he-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr verb|take-Part-Past-S-irr adv|aback adp|about det|the-Def-Art noun|wife .
+%gra:	1|4|CC 2|4|NSUBJ-PASS 3|4|AUX-PASS 4|0|ROOT 5|4|ADVMOD 6|8|CASE 7|8|DET 8|4|OBL 9|4|PUNCT
+*PAR:	<and the> [/] and the [/] &-uh the [//] &-um Cinderella . 776045_779727
+%mor:	cconj|and propn|Cinderella .
+%gra:	1|2|CC 2|0|ROOT 3|2|PUNCT
+*PAR:	so , he said &-uh +"/. 781509_782670
+%mor:	adv|so cm|cm pron|he-Prs-Nom-S3 verb|say-Fin-Ind-Past-S3-irr +"/.
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|0|ROOT 5|4|PUNCT
+*PAR:	+" there was a shoe . 783562_784292
+%mor:	pron|there-Int-S1 verb|be-Fin-Ind-Past-S3-irr det|a-Ind-Art noun|shoe .
+%gra:	1|2|EXPL 2|0|ROOT 3|4|DET 4|2|NSUBJ 5|2|PUNCT
+*PAR:	+" &-uh where is the shoe ? 786413_787450
+%mor:	adv|where aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|shoe ?
+%gra:	1|0|ROOT 2|1|COP 3|4|DET 4|1|NSUBJ 5|1|PUNCT
+*PAR:	so , I think there was the [/] &-um &-hm: &-uh the [/] &-uh the [//] <not the [/] &+j the [/] the prince but the> [//] (.) ɪɡzækjəɾɪv@u [: executive] [* p:n] . 789477_801806
+%mor:	adv|so cm|cm pron|I-Prs-Nom-S1 verb|think-Fin-Ind-Pres-S1 pron|there-Int-S1 verb|be-Fin-Ind-Past-S3-irr adj|executive-S1 .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|0|ROOT 5|6|EXPL 6|4|CCOMP 7|6|NSUBJ 8|4|PUNCT
+*PAR:	I don't know what the hell it is but it's &=chuckles +... [+ exc] 802152_805193
+%mor:	pron|I-Prs-Nom-S1 aux|do-Fin-Ind-Pres-S1~part|not verb|know-Inf-S pron|what-Int-S1 det|the-Def-Art noun|hell pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Pres-S3 cconj|but pron|it-Prs-Nom-S3~aux|be-Fin-Ind-Pres-S3 +...
+%gra:	1|4|NSUBJ 2|4|AUX 3|4|ADVMOD 4|0|ROOT 5|4|CCOMP 6|7|DET 7|5|NSUBJ 8|9|NSUBJ 9|7|COP 10|12|CC 11|12|NSUBJ 12|4|CONJ 13|4|PUNCT
+*PAR:	and he goes around . 807474_808480
+%mor:	cconj|and pron|he-Prs-Nom-S3 verb|go-Fin-Ind-Pres-S3 adv|around .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|ADVMOD 5|3|PUNCT
+*PAR:	&-uh <and he [/] he [/] he> [//] &+j and it was the one &-uh &-uh the slipper . 808575_812720
+%mor:	cconj|and pron|it-Prs-Nom-S3 aux|be-Fin-Ind-Past-S3-irr det|the-Def-Art noun|one det|the-Def-Art noun|slipper .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|COP 4|5|DET 5|0|ROOT 6|7|DET 7|5|APPOS 8|5|PUNCT
+*PAR:	so , he found it . 814477_815079
+%mor:	adv|so cm|cm pron|he-Prs-Nom-S3 verb|find-Fin-Ind-Past-S3-irr pron|it-Prs-Acc-S3 .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|NSUBJ 4|0|ROOT 5|4|OBJ 6|4|PUNCT
+*PAR:	and that's the end it . 815978_816739
+%mor:	cconj|and pron|that-Dem~aux|be-Fin-Ind-Pres-S3 det|the-Def-Art noun|end pron|it-Prs-Nom-S3 .
+%gra:	1|5|CC 2|5|NSUBJ 3|5|COP 4|5|DET 5|0|ROOT 6|5|PUNCT 7|5|PUNCT
+*INV:	good . 817516_817716
+%mor:	adj|good-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+@G:	Sandwich
+*INV:	now we're gonna do something just a little bit different . 819057_820844
+%mor:	adv|now pron|we-Prs-Nom-P1~aux|be-Fin-Ind-Pres-P1 verb|go-Part-Pres-S~part|to verb|do-Inf-S pron|something-Ind-S1 adv|just det|a-Ind-Art adj|little-S1 noun|bit adj|different-S1 .
+%gra:	1|4|ADVMOD 2|4|NSUBJ 3|4|AUX 4|0|ROOT 5|6|MARK 6|4|XCOMP 7|6|OBJ 8|12|ADVMOD 9|11|DET 10|11|AMOD 11|12|OBL-UNMARKED 12|6|XCOMP 13|4|PUNCT
+*INV:	describe to me how you would make a peanut butter and jelly sandwich . 821520_826325
+%mor:	verb|describe-Fin-Imp-S adp|to pron|I-Prs-Acc-S1 adv|how pron|you-Prs-Nom-S2 aux|would-Fin-S verb|make-Inf-S det|a-Ind-Art noun|peanut noun|butter-Acc cconj|and noun|jelly noun|sandwich .
+%gra:	1|0|ROOT 2|3|CASE 3|1|OBL 4|7|ADVMOD 5|7|NSUBJ 6|7|AUX 7|1|CCOMP 8|10|DET 9|10|COMPOUND 10|7|OBJ 11|13|CC 12|13|COMPOUND 13|10|CONJ 14|1|PUNCT
+*PAR:	well , &-mm there's the two &-mm piece [* m:0s:a] of bread . 829796_835286
+%mor:	intj|well cm|cm pron|there-Int-S1~verb|be-Fin-Ind-Pres-S3 det|the-Def-Art num|two noun|piece adp|of noun|bread .
+%gra:	1|4|DISCOURSE 2|1|PUNCT 3|4|EXPL 4|0|ROOT 5|7|DET 6|7|NUMMOD 7|4|NSUBJ 8|9|CASE 9|7|NMOD 10|4|PUNCT
+*PAR:	open the [/] &-uh the sɛləfon@u [: cellophane] [* p:n] . 837227_839751
+%mor:	verb|open-Fin-Imp-S det|the-Def-Art noun|cellophane-Acc .
+%gra:	1|0|ROOT 2|3|DET 3|1|OBJ 4|1|PUNCT
+*PAR:	and &-uh two pieces of bread . 841594_844299
+%mor:	cconj|and num|two noun|piece-Plur adp|of noun|bread .
+%gra:	1|3|CC 2|3|NUMMOD 3|0|ROOT 4|5|CASE 5|3|NMOD 6|3|PUNCT
+*PAR:	&-um and &-uh (.) one [//] (.) the bread and the other the bottom was the bread . 847259_859729
+%mor:	cconj|and det|the-Def-Art noun|bread cconj|and det|the-Def-Art adj|other-S1 det|the-Def-Art noun|bottom aux|be-Fin-Ind-Past-S3-irr det|the-Def-Art noun|bread .
+%gra:	1|11|CC 2|3|DET 3|11|NSUBJ 4|6|CC 5|6|DET 6|3|CONJ 7|8|DET 8|3|CONJ 9|11|COP 10|11|DET 11|0|ROOT 12|11|PUNCT
+*PAR:	and the [/] &-uh <the dishes , I mean> [//] the [/] the plate was there . 860341_865051
+%mor:	cconj|and det|the-Def-Art noun|plate aux|be-Fin-Ind-Past-S3-irr adv|there .
+%gra:	1|5|CC 2|3|DET 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|5|PUNCT
+*PAR:	so , he [//] &-um &-mm <the pɪnət@u [: peanut] [* p:n-ret] butter and jelly> [//] &+d the piɾə˞@u [: peanut] [* n:k] &-uh was &-um (.) the jar . 867267_877717
+%mor:	adv|so cm|cm det|the-Def-Art noun|peanut aux|be-Fin-Ind-Past-S3-irr det|the-Def-Art noun|jar .
+%gra:	1|7|DISCOURSE 2|1|PUNCT 3|4|DET 4|7|NSUBJ 5|7|COP 6|7|DET 7|0|ROOT 8|7|PUNCT
+*PAR:	and he [//] &-uh &-uh the hand . 879196_880758
+%mor:	cconj|and det|the-Def-Art noun|hand .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|3|PUNCT
+*PAR:	and [/] he [/] he [//] &-uh and the pɪnɪ@u [: peanut] [* p:n] butter and jelly [//] the +... 881457_887487
+%mor:	cconj|and det|the-Def-Art noun|peanut noun|butter cconj|and det|the-Def-Art +...
+%gra:	1|4|CC 2|4|DET 3|4|COMPOUND 4|0|ROOT 5|6|CC 6|4|CONJ 7|4|PUNCT
+*PAR:	&-uh shit . [+ exc] 887509_888129
+%mor:	intj|shit .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	&-uh the [/] &-um the [/] &-um (..) the [/] &-um (.) the [/] &-um (..) the [/] &-uh the [/] the cover . 888606_895257
+%mor:	det|the-Def-Art noun|cover .
+%gra:	1|2|DET 2|0|ROOT 3|2|PUNCT
+*PAR:	<and the> [/] and the (.) glass for &=ges:lid (.) &=ges:twisting_lid screwed it back . 910968_921378
+%mor:	cconj|and det|the-Def-Art noun|glass adp|for verb|screw-Fin-Ind-Past-S3 pron|it-Prs-Acc-S3 adv|back .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|5|MARK 5|3|ACL 6|5|OBJ 7|5|ADVMOD 8|3|PUNCT
+*PAR:	and [/] and &-um the pinə@u [: peanut] [* p:n] was there . 922082_928372
+%mor:	cconj|and det|the-Def-Art noun|peanut aux|be-Fin-Ind-Past-S3-irr adv|there .
+%gra:	1|5|CC 2|3|DET 3|5|NSUBJ 4|5|COP 5|0|ROOT 6|5|PUNCT
+*PAR:	and [/] &-uh &+a and a knife . 930925_932968
+%mor:	cconj|and det|a-Ind-Art noun|knife .
+%gra:	1|3|CC 2|3|DET 3|0|ROOT 4|3|PUNCT
+*PAR:	and he &-uh &=ges:spreading sped [: spread] [* p:w] it around . 934566_936687
+%mor:	cconj|and pron|he-Prs-Nom-S3 verb|spread-Fin-Ind-Past-S3-irr pron|it-Prs-Acc-S3 adv|around .
+%gra:	1|3|CC 2|3|NSUBJ 3|0|ROOT 4|3|OBJ 5|3|ADVMOD 6|3|PUNCT
+*PAR:	and &-uh make us some &-uh peanut butter . 938123_941403
+%mor:	cconj|and verb|make-Fin-Imp-S pron|we-Prs-Acc-P1 det|some-Def-Ind noun|peanut noun|butter-Acc .
+%gra:	1|2|CC 2|0|ROOT 3|2|IOBJ 4|6|DET 5|6|COMPOUND 6|2|OBJ 7|2|PUNCT
+*INV:	(o)kay .
+%mor:	intj|okay .
+%gra:	1|0|ROOT 2|1|PUNCT
+*PAR:	alright . [+ exc] 943457_943581
+%mor:	intj|alright .
+%gra:	1|0|ROOT 2|1|PUNCT
+*INV:	good . 944340_944520
+%com:	the remaining tasks are currently untranscribed .
+%mor:	adj|good-S1 .
+%gra:	1|0|ROOT 2|1|PUNCT
+@End

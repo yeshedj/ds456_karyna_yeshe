@@ -55,7 +55,7 @@ def main():
     ap.add_argument("--audio", default=str(getattr(config, "AUDIO_CUT_DIR", config.ROOT / "audio_cinderella")),
                     help="folder of trimmed recordings (default: audio_cinderella/)")
     ap.add_argument("--out", default=str(config.HYP_DIR))
-    ap.add_argument("--backend", choices=["local", "api"], default="local")
+    ap.add_argument("--backend", choices=["local", "api", "mlx"], default="mlx")
     ap.add_argument("--model-size", default=config.WHISPER_MODEL)
     ap.add_argument("--limit", type=int)
     ap.add_argument("--overwrite", action="store_true")

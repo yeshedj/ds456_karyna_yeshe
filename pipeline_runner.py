@@ -56,7 +56,7 @@ def main():
     ap.add_argument("--stages", nargs="+", choices=STAGES, default=None,
                     help="default: every stage except transcribe if whisper_out/ already has files")
     ap.add_argument("--model", default=config.GPT_MODEL)
-    ap.add_argument("--backend", choices=["local", "api", "mlx"], default="mlx")
+    ap.add_argument("--backend", choices=["local", "api"], default="local")
     ap.add_argument("--transcripts", default=str(config.TRANSCRIPTS_DIR), help="raw transcripts for the clean stage")
     ap.add_argument("--ref", default=str(config.REF_DIR))
     ap.add_argument("--hyp", default=str(config.HYP_DIR))

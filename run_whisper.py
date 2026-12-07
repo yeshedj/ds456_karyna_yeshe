@@ -49,26 +49,12 @@ def transcribe_api():
         return r.text.strip()
     return run
 
-def transcribe_mlx(model_size):
-    try:
-        import mlx_whisper
-    except ImportError:
-        sys.exit("pip install mlx-whisper   (Apple Silicon only), or use --backend local")
-    repo = f"mlx-community/whisper-{model_size}-mlx"
-
-    def run(path):
-        # Same decoding settings as the local backend, so results are comparable.
-        r = mlx_whisper.transcribe(str(path), path_or_hf_repo=repo, language="en",
-                                   temperature=0.0, condition_on_previous_text=False)
-        return r["text"].strip()
-    return run
-
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--audio", default=str(getattr(config, "AUDIO_CUT_DIR", config.ROOT / "audio_cinderella")),
                     help="folder of trimmed recordings (default: audio_cinderella/)")
     ap.add_argument("--out", default=str(config.HYP_DIR))
-    ap.add_argument("--backend", choices=["local", "api", "mlx"], default="mlx")
+    ap.add_argument("--backend", choices=["local", "api"], default="local")
     ap.add_argument("--model-size", default=config.WHISPER_MODEL)
     ap.add_argument("--limit", type=int)
     ap.add_argument("--overwrite", action="store_true")
@@ -87,12 +73,7 @@ def main():
     print(f"{len(files)} audio files, {len(todo)} to transcribe (backend={a.backend}).")
     if not todo:
         return
-    if a.backend == "local":
-        run = transcribe_local(a.model_size)
-    elif a.backend == "mlx":
-        run = transcribe_mlx(a.model_size)
-    else:
-        run = transcribe_api()
+    run = transcribe_local(a.model_size) if a.backend == "local" else transcribe_api()
     for n, p in enumerate(todo, 1):
         print(f"[{n}/{len(todo)}] {p.name}")
         (out / f"{p.stem}_whisper.txt").write_text(run(p) + "\n", encoding="utf-8")

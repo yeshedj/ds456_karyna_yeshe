@@ -1,22 +1,22 @@
-# Whisper on aphasic Cinderella retellings: results (2026-12-04)
+# Whisper on aphasic Cinderella retellings: results (2026-12-06)
 Pilot results, descriptive only. With samples this small, look at individual recordings (the per-file CSVs) before drawing conclusions. GPT-derived scores are first-pass annotations and need human adjudication.
 ## 1. Transcript accuracy (Whisper vs human transcript)
 
 Lenient WER ignores filler words, repeats, punctuation and hyphen/compound variants; strict WER does not. LCS F1, Jaccard and content-word recall show how much content survives even where WER is high.
 
-| Metric | all (n=18) |
+| Metric | all (n=63) |
 |---|---|
-| WER, strict | 44.7% |
-| WER, lenient | 32.3% |
-| Character error rate | 24.2% |
-| LCS F1 (order-aware overlap) | 73.6% |
-| LCS recall | 72.1% |
-| Jaccard, word types | 64.5% |
-| Jaccard, word pairs | 48.9% |
-| Content-word recall | 70.5% |
+| WER, strict | 116.3% |
+| WER, lenient | 100.3% |
+| Character error rate | 141.2% |
+| LCS F1 (order-aware overlap) | 70.8% |
+| LCS recall | 69.9% |
+| Jaccard, word types | 63.1% |
+| Jaccard, word pairs | 45.9% |
+| Content-word recall | 68.5% |
 | Noun recall (needs NLTK) | n/a |
 | Verb recall (needs NLTK) | n/a |
-| Length ratio (Whisper / human) | 0.89 |
+| Length ratio (Whisper / human) | 1.54 |
 
 ## 2. Concept coverage (main concept analysis)
 

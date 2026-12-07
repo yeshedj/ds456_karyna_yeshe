@@ -2,5 +2,13 @@
 .Rhistory
 .RData
 .Ruserdata
-#audio/*.mp4
-*.mp4
+
+/audio/*.mp3
+/audio/*.m4a
+/audio/*.mp4
+/audio_cinderella/*.wav
+
+/transcripts/*.pdf
+/transcripts/*.cha
+
+/whisper_out/*.txt

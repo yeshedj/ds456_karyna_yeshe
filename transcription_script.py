@@ -186,6 +186,8 @@ def run():
     parser.add_argument("--drop-retracing", action="store_true", help="Remove self-corrections [/] and [//]")
     parser.add_argument("--one-per-line", action="store_true", help="Output one utterance per line")
     parser.add_argument("--list-gems", action="store_true", help="List all detected @G section tags and exit")
+    parser.add_argument("--skip-existing", action="store_true",
+                        help="Don't redo transcripts whose <name>_cinderella.txt already exists (keeps hand edits)")
 
     args = parser.parse_args()
 
@@ -195,6 +197,20 @@ def run():
             input_files.extend(sorted(p for p in path.iterdir() if p.suffix.lower() in {".cha", ".txt", ".pdf"}))
         else:
             input_files.append(path)
+
+    # One transcript per recording: if e.g. elman04a.cha and elman04a-transcript.pdf are both present,
+    # use the .cha (it has the media timestamps); otherwise the second one would overwrite the first.
+    preference = {".cha": 0, ".txt": 1, ".pdf": 2}
+    chosen = {}
+    for f in input_files:
+        k = base_name(f).lower()
+        if k not in chosen or preference.get(f.suffix.lower(), 9) < preference.get(chosen[k].suffix.lower(), 9):
+            chosen[k] = f
+    dropped = [f.name for f in input_files if chosen[base_name(f).lower()] != f]
+    if dropped:
+        print(f"Using one transcript per recording; ignoring {len(dropped)} duplicate(s): " + ", ".join(dropped[:8])
+              + (" ..." if len(dropped) > 8 else ""))
+    input_files = [f for f in input_files if chosen[base_name(f).lower()] == f]
 
     if args.list_gems:
         for f in input_files:
@@ -211,7 +227,12 @@ def run():
                 print(f"    {tag}: {count} {args.speaker} utterances{matched}")
         return
 
+    skipped = 0
     for f in input_files:
+        target_dir = Path(args.outdir) if args.outdir else f.parent
+        if args.skip_existing and (target_dir / f"{base_name(f)}_cinderella.txt").exists():
+            skipped += 1
+            continue
         raw_text = load_text(f)
         cleaned_text = process_transcript(
             raw_text,
@@ -234,6 +255,8 @@ def run():
         
         word_count = len(cleaned_text.split())
         print(f"Saved {f.name} -> {output_file} ({word_count} words)")
+    if skipped:
+        print(f"Skipped {skipped} transcript(s) already cleaned (use --overwrite in pipeline_runner.py to redo them).")
 
 
 if __name__ == "__main__":

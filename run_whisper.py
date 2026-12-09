@@ -15,6 +15,7 @@ whole-session recordings: the extra speech inflates WER and makes transcription 
     python run_whisper.py --model-size small.en
 """
 import argparse
+import hashlib
 import sys
 from pathlib import Path
 
@@ -58,9 +59,26 @@ def main():
     ap.add_argument("--model-size", default=config.WHISPER_MODEL)
     ap.add_argument("--limit", type=int)
     ap.add_argument("--overwrite", action="store_true")
+    ap.add_argument("--seed", default="ds456",
+                    help="files are processed in a fixed random order from this seed, so a partial run is a "
+                         "random sample of all recordings (not just the first corpora alphabetically)")
+    ap.add_argument("--no-shuffle", action="store_true", help="process files alphabetically instead")
+    ap.add_argument("--part", help="split the work between computers, e.g. --part 1/2 on one Mac and "
+                                   "--part 2/2 on the other (each file belongs to exactly one part)")
     a = ap.parse_args()
 
     files = sorted(p for p in Path(a.audio).iterdir() if p.suffix.lower() in config.AUDIO_EXTS) if Path(a.audio).is_dir() else []
+    # Stable pseudo-random key per file NAME (same on every computer, whatever else is in the folder).
+    def key(p):
+        return int(hashlib.sha1(f"{a.seed}:{p.name}".encode()).hexdigest(), 16)
+    if not a.no_shuffle:
+        files = sorted(files, key=key)
+    if a.part:
+        k, n = (int(x) for x in a.part.split("/"))
+        if not 1 <= k <= n:
+            sys.exit("--part must look like 1/2 or 2/2")
+        files = [p for p in files if key(p) % n == k - 1]
+        print(f"Part {k} of {n}: {len(files)} audio files belong to this part.")
     if a.limit:
         files = files[:a.limit]
     if not files:

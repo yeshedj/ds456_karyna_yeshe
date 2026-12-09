@@ -13,7 +13,8 @@ import argparse
 import sys
 
 import rubric_data as rd
-from common import add_gpt_args, ask, get_client, index_dir, PRIVACY_NOTE, read_csv, read_text, write_csv
+from common import (add_gpt_args, ask, get_client, index_dir, PRIVACY_NOTE, read_csv, read_text,
+                    run_parallel, write_csv)
 
 FIELDS = ["file", "source", "transcript_words", "model", "summary"]
 
@@ -39,14 +40,21 @@ def main():
     out = f"{a.gpt_dir}/summaries.csv"
     rows = [] if a.overwrite else read_csv(out)
     done = {(r["file"], r["source"]) for r in rows}
-    for n, (k, src, p) in enumerate(items, 1):
+    todo = []
+    for k, src, p in items:
         text = read_text(p)
-        if (k, src) in done or not text:
-            continue
-        print(f"[{n}/{len(items)}] summarize {k} ({src})")
+        if (k, src) not in done and text:
+            todo.append((f"{k} ({src})", k, src, text))
+
+    def work(item):
+        return ask(client, a.model, rd.SUMMARY_PROMPT, item[3], a.temperature)
+
+    def handle(item, summary):
+        _, k, src, text = item
         rows.append({"file": k, "source": src, "transcript_words": len(text.split()), "model": a.model,
-                     "summary": ask(client, a.model, rd.SUMMARY_PROMPT, text, a.temperature)})
-        write_csv(out, rows, FIELDS)
+                     "summary": summary})
+
+    run_parallel(todo, work, handle, lambda: write_csv(out, rows, FIELDS), "summarize", a.workers)
     print(f"Saved {out} ({len(rows)} summaries)")
 
 

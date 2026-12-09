@@ -27,7 +27,7 @@ import sys
 
 import rubric_data as rd
 from common import (add_gpt_args, ask_json, get_client, index_dir, numbered, PRIVACY_NOTE, read_csv,
-                    read_text, write_csv)
+                    read_text, run_parallel, write_csv)
 from concept_rubric import eff, verified
 
 ANS_FIELDS = ["file", "source", "question_id", "segment", "question_type", "concept_ids", "question", "answer", "evidence", "evidence_verified", "model"]
@@ -58,13 +58,19 @@ def run(a):
     out = f"{a.gpt_dir}/comprehension_answers.csv"
     rows = [] if a.overwrite else read_csv(out)
     done = {(r["file"], r["source"]) for r in rows}
-    todo = [i for i in items if (i[0], i[1]) not in done]
-    for n, (k, s, p) in enumerate(todo, 1):
-        text = read_text(p)
-        if not text:
+    todo = []
+    for k, s, p in items:
+        if (k, s) in done:
             continue
-        print(f"[{n}/{len(todo)}] questions {k} ({s})")
-        got = ask_questions(client, a.model, text, a.temperature)
+        text = read_text(p)
+        if text:
+            todo.append((f"{k} ({s})", k, s, text))
+
+    def work(item):
+        return ask_questions(client, a.model, item[3], a.temperature)
+
+    def handle(item, got):
+        _, k, s, text = item
         for q in rd.QUESTIONS:
             x = got.get(q[0], {})
             ans = str(x.get("answer", "maybe")).strip().lower()
@@ -74,7 +80,8 @@ def run(a):
                          "concept_ids": ";".join(str(c) for c in q[3]), "question": q[5], "answer": ans,
                          "evidence": ev, "evidence_verified": verified(ev, text) if ans != "maybe" else "",
                          "model": a.model})
-        write_csv(out, rows, ANS_FIELDS)
+
+    run_parallel(todo, work, handle, lambda: write_csv(out, rows, ANS_FIELDS), "questions", a.workers)
     report(a.gpt_dir)
 
 

@@ -35,7 +35,7 @@ import config
 import prompts
 import rubric_data as rd
 from common import (add_gpt_args, ask_json, get_client, index_dir, lcs_scores, normalize, PRIVACY_NOTE,
-                    read_csv, read_text, write_csv)
+                    read_csv, read_text, run_parallel, write_csv)
 from concept_rubric import group_rows, present, verified
 from evaluate_transcripts import STOP
 
@@ -165,22 +165,31 @@ def main():
         sys.exit("Refusing --overwrite: summary_claims.csv contains your human verdicts. "
                  "Move or rename the file first if you really want to start over.")
     done = {(r["file"], r["source"]) for r in rows}
-    todo = [s for s in summaries if (s["file"], s["source"]) not in done]
-    for n, s in enumerate(todo, 1):
+    todo = []
+    for s in summaries:
         k, src = s["file"], s["source"]
+        if (k, src) in done:
+            continue
         text = sources.get((k, src))
         if text is None:
             print(f"Skipping {k} ({src}): source transcript not found.")
             continue
-        print(f"[{n}/{len(todo)}] claims {k} ({src})")
-        for i, c in enumerate(check_claims(client, a.model, text, s["summary"], a.temperature), 1):
+        todo.append((f"{k} ({src})", k, src, text, s["summary"]))
+
+    def work(item):
+        return check_claims(client, a.model, item[3], item[4], a.temperature)
+
+    def handle(item, claims):
+        _, k, src, text, _summary = item
+        for i, c in enumerate(claims, 1):
             v = str(c.get("verdict", "unsupported")).strip().lower()
             ev = c.get("evidence", "") or ""
             rows.append({"file": k, "source": src, "claim_id": i, "claim": c["claim"],
                          "verdict": v if v in VERDICTS else "unsupported", "evidence": ev,
                          "evidence_verified": verified(ev, text) if ev else "",
                          "note": c.get("note", ""), "human_verdict": ""})
-        write_csv(out, rows, CLAIM_FIELDS)
+
+    run_parallel(todo, work, handle, lambda: write_csv(out, rows, CLAIM_FIELDS), "claims", a.workers)
     evaluate(a, sources)
 
 

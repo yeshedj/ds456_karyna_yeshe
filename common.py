@@ -2,6 +2,7 @@
 import csv
 import json
 import os
+import random
 import re
 import sys
 import time
@@ -112,7 +113,37 @@ def normalize(text, level="lenient"):
 
 def align(ref, hyp):
     """Levenshtein alignment. Returns (distance, ops); ops = [(op, ref_tok, hyp_tok)]
-    with op in {'=', 'S', 'D', 'I'}."""
+    with op in {'=', 'S', 'D', 'I'}. Uses RapidFuzz (fast C code) when installed:
+        python -m pip install rapidfuzz
+    and falls back to the pure-Python version below (same distance, much slower)."""
+    try:
+        from rapidfuzz.distance import Levenshtein
+    except ImportError:
+        return _align_py(ref, hyp)
+    ref, hyp = list(ref), list(hyp)
+    ops, i, j = [], 0, 0
+    for e in Levenshtein.editops(ref, hyp):
+        while i < e.src_pos and j < e.dest_pos:      # unchanged stretch before this edit
+            ops.append(("=", ref[i], hyp[j]))
+            i, j = i + 1, j + 1
+        if e.tag == "replace":
+            ops.append(("S", ref[i], hyp[j]))
+            i, j = i + 1, j + 1
+        elif e.tag == "delete":
+            ops.append(("D", ref[i], ""))
+            i += 1
+        else:
+            ops.append(("I", "", hyp[j]))
+            j += 1
+    while i < len(ref) and j < len(hyp):
+        ops.append(("=", ref[i], hyp[j]))
+        i, j = i + 1, j + 1
+    dist = sum(o != "=" for o, _, _ in ops)
+    return dist, ops
+
+
+def _align_py(ref, hyp):
+    """Pure-Python Levenshtein alignment (fallback)."""
     n, m = len(ref), len(hyp)
     d = [[0] * (m + 1) for _ in range(n + 1)]
     for i in range(n + 1):
@@ -192,7 +223,7 @@ def get_client():
     return OpenAI()
 
 
-def ask(client, model, instructions, text, temperature=None, retries=3):
+def ask(client, model, instructions, text, temperature=None, retries=6):
     """One Responses-API call. store=False keeps the response off OpenAI's servers."""
     kwargs = dict(model=model, instructions=instructions, input=text, store=False)
     if temperature is not None:
@@ -209,8 +240,8 @@ def ask(client, model, instructions, text, temperature=None, retries=3):
         except retryable as e:
             if attempt == retries - 1:
                 raise
-            wait = 2 ** (attempt + 1)
-            print(f"  {type(e).__name__}; retrying in {wait}s ...")
+            wait = min(60, 2 ** (attempt + 1)) + random.random() * 2   # back off; jitter spreads out parallel retries
+            print(f"  {type(e).__name__}; retrying in {wait:.0f}s ...", flush=True)
             time.sleep(wait)
 
 
@@ -242,8 +273,51 @@ def add_gpt_args(p):
     p.add_argument("--limit", type=int)
     p.add_argument("--dry-run", action="store_true", help="print the first prompt, send nothing")
     p.add_argument("--overwrite", action="store_true", help="redo items already in the output CSV")
+    p.add_argument("--workers", type=int, default=8,
+                   help="how many API requests to run at the same time (default 8; use 1 for one at a time)")
 
 
 PRIVACY_NOTE = ("PRIVACY: transcripts are sent to OpenAI's API (store=False, but abuse-monitoring "
                 "logs may persist unless you have Zero Data Retention). Confirm your AphasiaBank/"
                 "TalkBank data-use terms and ethics approval allow this. Use --dry-run first.")
+
+
+def run_parallel(todo, work, handle, save, label, workers=8, save_every=10, save_seconds=30):
+    """Run work(item) for every item, up to `workers` at a time (API calls spend most of their time
+    waiting for OpenAI, so running several at once is much faster and gives identical results).
+    handle(item, result) is called on the main thread as each one finishes (in any order), and save()
+    writes the output every `save_every` results / `save_seconds` and at the end, so Ctrl+C loses at most
+    a few. A failed item is reported and skipped; re-running the stage retries it."""
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+    total, done, failed, unsaved, last = len(todo), 0, 0, 0, time.time()
+    if not total:
+        return 0
+    print(f"Running {total} {label} requests, {workers} at a time ...", flush=True)
+    ex = ThreadPoolExecutor(max_workers=max(1, workers))
+    futures = {ex.submit(work, item): item for item in todo}
+    try:
+        for fut in as_completed(futures):
+            item = futures[fut]
+            done += 1
+            try:
+                result = fut.result()
+            except Exception as e:                      # one bad reply should not stop the whole stage
+                failed += 1
+                print(f"[{done}/{total}] FAILED {item[0]}: {type(e).__name__}: {str(e)[:120]}", flush=True)
+                continue
+            handle(item, result)
+            unsaved += 1
+            print(f"[{done}/{total}] {label} {item[0]}", flush=True)
+            if unsaved >= save_every or time.time() - last > save_seconds:
+                save()
+                unsaved, last = 0, time.time()
+    except KeyboardInterrupt:
+        print("\nStopping: saving what has finished (re-run to continue) ...", flush=True)
+        ex.shutdown(wait=False, cancel_futures=True)
+        save()
+        raise SystemExit(130)
+    ex.shutdown(wait=True)
+    save()
+    if failed:
+        print(f"{failed} item(s) failed and were skipped; re-run this stage to retry them.", flush=True)
+    return failed

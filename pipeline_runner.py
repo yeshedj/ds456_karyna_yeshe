@@ -15,7 +15,7 @@
 Examples
   python pipeline_runner.py --dry-run --limit 2          # show what each GPT stage would send
   python pipeline_runner.py --stages transcripts         # no API key needed
-  python pipeline_runner.py                              # everything, resumable (done items are skipped)
+  python pipeline_runner.py                              # everything; each stage skips finished files
   python pipeline_runner.py --stages questions report --overwrite
 """
 import argparse
@@ -38,10 +38,12 @@ def commands(a):
     if a.overwrite:
         gpt += ["--overwrite"]
     lim = ["--limit", str(a.limit)] if a.limit else []
+    ow = ["--overwrite"] if a.overwrite else []
     return {
-        "clean": [PY, "transcription_script.py", a.transcripts, "-o", a.ref],
-        "trim": [PY, "trim_audio.py", "--transcripts", a.transcripts],
-        "transcribe": [PY, "run_whisper.py", "--out", a.hyp, "--backend", a.backend] + lim,
+        # every stage skips files it has already finished, unless --overwrite is given
+        "clean": [PY, "transcription_script.py", a.transcripts, "-o", a.ref] + ([] if a.overwrite else ["--skip-existing"]),
+        "trim": [PY, "trim_audio.py", "--transcripts", a.transcripts] + ow,
+        "transcribe": [PY, "run_whisper.py", "--out", a.hyp, "--backend", a.backend] + lim + ow,
         "transcripts": [PY, "evaluate_transcripts.py", "--ref", a.ref, "--hyp", a.hyp] + lim,
         "summarize": [PY, "gpt_summaries.py"] + gpt,
         "rubric": [PY, "concept_rubric.py"] + gpt,
@@ -54,7 +56,7 @@ def commands(a):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--stages", nargs="+", choices=STAGES, default=None,
-                    help="default: every stage except transcribe if whisper_out/ already has files")
+                    help="default: every stage; each stage skips files it has already finished")
     ap.add_argument("--model", default=config.GPT_MODEL)
     ap.add_argument("--backend", choices=["local", "api"], default="local")
     ap.add_argument("--transcripts", default=str(config.TRANSCRIPTS_DIR), help="raw transcripts for the clean stage")
@@ -63,25 +65,13 @@ def main():
     ap.add_argument("--gpt-dir", default=str(config.GPT_DIR))
     ap.add_argument("--limit", type=int)
     ap.add_argument("--dry-run", action="store_true", help="GPT stages print their prompt and send nothing")
-    ap.add_argument("--overwrite", action="store_true")
+    ap.add_argument("--overwrite", action="store_true",
+                    help="redo finished files too (careful: re-cleaning overwrites hand edits in cleaned/)")
     a = ap.parse_args()
 
-    stages = a.stages
-    if stages is None:
-        # Skip clean / trim / transcribe when their output already exists (re-cleaning would overwrite any
-        # hand edits to cleaned/). To redo one: python pipeline_runner.py --stages clean
-        has = lambda d: Path(d).exists() and any(Path(d).glob("*.txt"))
-        skip = set()
-        if has(a.ref):
-            skip.add("clean")
-        cut = getattr(config, "AUDIO_CUT_DIR", config.ROOT / "audio_cinderella")
-        if cut.exists() and any(cut.iterdir()):
-            skip.add("trim")
-        if has(a.hyp):
-            skip.add("transcribe")
-        stages = [s for s in STAGES if s not in skip]
-        if skip:
-            print("Skipping (output already exists): " + ", ".join(sorted(skip)))
+    # Run every stage (or the ones asked for). Each stage only processes files that are not done yet,
+    # so new transcripts/recordings get cleaned, trimmed and transcribed while finished ones are skipped.
+    stages = a.stages or list(STAGES)
     if a.dry_run:
         stages = [s for s in stages if s not in ("clean", "trim", "transcribe", "transcripts", "report")] or stages
     cmds = commands(a)

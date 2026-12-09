@@ -26,7 +26,7 @@ import config
 import prompts
 import rubric_data as rd
 from common import (add_gpt_args, ask_json, get_client, index_dir, normalize, numbered, PRIVACY_NOTE,
-                    read_csv, read_text, write_csv)
+                    read_csv, read_text, run_parallel, write_csv)
 
 DETAIL_FIELDS = ["file", "source", "concept_id", "concept", "code", "mc_points", "evidence",
                  "evidence_verified", "line", "confidence", "note", "human_code"]
@@ -194,12 +194,17 @@ def main():
     client = get_client()
     rows = [] if a.overwrite else old
     done = {(r["file"], r["source"]) for r in rows}
-    todo = [(k, t) for k, t in texts.items() if k not in done]
-    for n, ((f, s), t) in enumerate(todo, 1):
-        print(f"[{n}/{len(todo)}] concepts {f} ({s})")
-        data = ask_json(client, a.model, prompt(), "TEXT WITH LINE NUMBERS:\n" + prep(t), a.temperature)
-        rows += build_rows(f, s, data, t)
-        write_csv(detail_path, rows, DETAIL_FIELDS)          # save after every call
+    todo = [(f"{f} ({s})", f, s, t) for (f, s), t in texts.items() if (f, s) not in done]
+    instructions = prompt()
+
+    def work(item):
+        return ask_json(client, a.model, instructions, "TEXT WITH LINE NUMBERS:\n" + prep(item[3]), a.temperature)
+
+    def handle(item, data):
+        _, f, s, t = item
+        rows.extend(build_rows(f, s, data, t))
+
+    run_parallel(todo, work, handle, lambda: write_csv(detail_path, rows, DETAIL_FIELDS), "concepts", a.workers)
     report(a.gpt_dir)
 
 

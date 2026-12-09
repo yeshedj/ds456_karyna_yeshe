@@ -54,7 +54,12 @@ def harmonize(ref, hyp):
 
 
 def lev(a, b):
-    """Edit distance, two-row version (cheap enough for character-level CER)."""
+    """Edit distance. RapidFuzz (C) when installed, else the two-row Python version below."""
+    try:
+        from rapidfuzz.distance import Levenshtein
+        return Levenshtein.distance(a, b)
+    except ImportError:
+        pass
     prev = list(range(len(b) + 1))
     for i, x in enumerate(a, 1):
         cur = [i]
@@ -159,11 +164,18 @@ def main():
     tagger = get_tagger()
     if not tagger:
         print("NLTK POS tagger not available: content words use a stop-word list; noun/verb recall left blank.")
+    try:
+        import rapidfuzz  # noqa: F401
+    except ImportError:
+        print("Note: RapidFuzz is not installed, so this is slow. Speed it up with:  python -m pip install rapidfuzz")
+    print(f"Comparing {len(pairs)} transcript pairs...", flush=True)
     rows, edits = [], []
-    for k, (rp, hp) in pairs.items():
+    for n, (k, (rp, hp)) in enumerate(pairs.items(), 1):
         r, e = evaluate_pair(k, read_text(rp), read_text(hp), tagger)
         rows.append(r)
         edits += e
+        if n % 50 == 0 or n == len(pairs):
+            print(f"  {n}/{len(pairs)} done", flush=True)
     out = a.out_dir
     write_csv(f"{out}/transcript_metrics.csv", rows)
     write_csv(f"{out}/transcript_edits.csv", edits, ["file", "ref_position", "op", "ref_word", "whisper_word"])

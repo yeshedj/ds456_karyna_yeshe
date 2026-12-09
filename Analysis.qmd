@@ -1,0 +1,335 @@
+---
+title: "Analysis"
+format: html
+---
+
+### Load packages
+
+```{r}
+library(readr)
+library(dplyr)
+library(stringr)
+library(tidyverse)
+```
+
+### Load Data
+
+#### Given data (demograhic information, test result information)
+```{r}
+demographics <- read.csv("demo-data.csv") %>%
+  mutate(Aphasia.Category = `Aphasia.Category....Clin.Impression`) %>%
+  mutate(Aphasia.Type = `Aphasia.Type...Clin.Impression....Boston`) %>%
+  mutate(across(c(Age.at.Testing, Years.of.Education), as.numeric)) %>%
+  select(Participant.ID, Age.at.Testing, Gender, Race, Years.of.Education, Primary.Language, Aphasia.Duration, Aphasia.Category, Aphasia.Type, Apraxia.of.Speech, Dysarthria, Depression, Knows.Cinderella) %>%
+  mutate(control = FALSE, visit = "first")
+
+demographics1 <- read.csv("demo-data-repeats.csv") %>%
+  mutate(Aphasia.Category = `Aphasia.Category....Clin.Impression`) %>%
+  mutate(Aphasia.Type = `Aphasia.Type...Clin.Impression....Boston`) %>%
+  mutate(across(c(Age.at.Testing, Years.of.Education), as.numeric)) %>%
+  select(Participant.ID, Age.at.Testing, Gender, Race, Years.of.Education, Primary.Language, Aphasia.Duration, Aphasia.Category, Aphasia.Type, Apraxia.of.Speech, Dysarthria, Depression, Knows.Cinderella) %>%
+  mutate(control = FALSE, visit = "repeat")
+
+demographicsC <- read.csv("demo-control-data.csv") %>%
+  mutate(across(c(Age.at.Testing, Years.of.Education), as.numeric)) %>%
+  select(Participant.ID, Age.at.Testing, Gender, Race, Years.of.Education, Primary.Language, Knows.Cinderella) %>%
+  mutate(control = TRUE, visit = "first")
+
+demographicsC1 <- read.csv("demo-control-data-repeats.csv") %>%
+  mutate(across(c(Age.at.Testing, Years.of.Education), as.numeric)) %>%
+  select(Participant.ID, Age.at.Testing, Gender, Race, Years.of.Education, Primary.Language, Knows.Cinderella) %>%
+  mutate(control = TRUE, visit = "repeat")
+
+results <- read.csv("results-data.csv") %>%
+  mutate(WAB = `WAB.........AQ.Note..for.Baycrest.and.NEURAL.corpora..WAB.scores.are.from.Bedside.WAB`) %>%
+  select(Participant.ID, WAB) %>%
+  mutate(control = FALSE, visit = "first")
+
+results1 <- read.csv("results-data-repeats.csv") %>%
+  mutate(WAB = `WAB.........AQ.Note..for.NEURAL.corpus..WAB.scores.are.from.Bedside.WAB`) %>%
+  select(Participant.ID, WAB) %>%
+  mutate(control = FALSE, visit = "repeats")
+```
+
+```{r}
+all_demographics <- bind_rows(demographics, demographics1, demographicsC, demographicsC1) %>%
+  mutate(Participant.ID = Participant.ID %>%
+           str_to_lower() %>% str_trim() %>%
+           str_remove_all("\\s") %>%              
+           str_replace("^nerual", "neural"))%>%
+  filter(!is.na(Participant.ID), Participant.ID != "") %>%
+  distinct(Participant.ID, .keep_all = TRUE)
+
+all_results <- rbind(results, results1) %>% 
+  mutate(WAB = as.numeric(WAB)) %>%
+  mutate(Participant.ID = Participant.ID %>%
+           str_to_lower() %>% str_trim() %>%
+           str_remove_all("\\s") %>%                 
+           str_replace("^nerual", "neural")) %>%
+  filter(!is.na(Participant.ID), Participant.ID != "") %>%
+  distinct(Participant.ID, .keep_all = TRUE)
+
+all <- all_demographics %>% inner_join(all_results, by = "Participant.ID")
+```
+
+#### Participant key
+```{r}
+cha_files <- list.files("transcripts", pattern = "\\.cha$", full.names = TRUE)
+
+participants <- tibble(path = cha_files) %>%
+  mutate(
+    file = tools::file_path_sans_ext(basename(path)),
+    id_line = map_chr(path, function(p) {
+      str_subset(readLines(p, warn = FALSE, encoding = "UTF-8"), "^@ID:.*\\|PAR\\|")[1]
+    }),
+    corpus  = str_split_i(str_remove(id_line, "^@ID:\\s*"), "\\|", 2),
+    wab_cha = suppressWarnings(as.numeric(str_split_i(id_line, "\\|", 10)))
+  ) %>%
+  select(file, corpus)
+
+other_transcripts <- tibble(path = list.files("transcripts", pattern = "\\.(pdf|txt)$", full.names = TRUE)) %>%
+  mutate(file = tools::file_path_sans_ext(basename(path)) %>% str_remove("-transcript$"),
+         corpus = NA_character_) %>%
+  filter(!file %in% participants$file) %>%
+  select(file, corpus)
+
+participant_key <- participants %>%
+  select(file, corpus) %>%
+  bind_rows(other_transcripts) %>%
+  mutate(
+    f = str_to_lower(file),
+    c = str_to_lower(corpus),
+    cand1 = case_when(
+      c == "neural"        ~ paste0("neural", f),
+      c == "neural-2"      ~ paste0("neural-2-", f),
+      c == "fridriksson-2" ~ paste0("fridriksson-2-", f),
+      c == "aprocsa" & str_detect(f, "^\\d") ~ paste0("aprocsa", f),
+      str_detect(f, "^(mma|mba)") ~ paste0("umd-", f),
+      TRUE ~ f),
+    cand2 = case_when(
+      c == "aprocsa" & str_detect(f, "^\\d") ~ paste0("aprocsa", str_remove(f, "_.*$")),
+      TRUE ~ paste0(f, "a")),
+    Participant.ID = case_when(
+      cand1 %in% all_demographics$Participant.ID ~ cand1,
+      cand2 %in% all_demographics$Participant.ID ~ cand2,
+      TRUE ~ NA_character_)
+  ) %>%
+  select(file, corpus, Participant.ID)
+```
+
+#### Our data (transcription metrics, concept coverage, comprehension, summary evaluation)
+```{r}
+transcription_metrics <- read.csv("evaluation/transcript_metrics.csv")
+
+comprehension_metrics <- read.csv("gpt/comprehension_comparison.csv")
+
+concepts_metrics <- read.csv("gpt/concept_coverage.csv")
+
+summary_metrics <- read.csv("gpt/summary_evaluation.csv")
+```
+
+```{r}
+transcription <- transcription_metrics %>%
+  inner_join(participant_key, by = "file") %>% 
+  inner_join(all_demographics, by = "Participant.ID") %>%
+  left_join(all_results, by = "Participant.ID") %>%
+  filter(is.na(Dysarthria) | str_trim(Dysarthria) != "Y") %>%
+  filter(ref_words >= 10)
+
+keep <- transcription$file
+
+comprehension <- comprehension_metrics %>%
+  inner_join(participant_key, by = "file") %>%
+  inner_join(all_demographics, by = "Participant.ID")  %>%
+  left_join(all_results, by = "Participant.ID") %>%
+  filter(is.na(Dysarthria) | str_trim(Dysarthria) != "Y") %>%
+  filter(file %in% keep)
+
+concepts <- concepts_metrics %>%
+  inner_join(participant_key, by = "file") %>%
+  inner_join(all_demographics, by = "Participant.ID") %>%
+  left_join(all_results, by = "Participant.ID") %>%
+  filter(is.na(Dysarthria) | str_trim(Dysarthria) != "Y") %>%
+  filter(file %in% keep)
+
+summary <- summary_metrics %>%
+  inner_join(participant_key, by = "file") %>%
+  inner_join(all_demographics, by = "Participant.ID")  %>%
+  left_join(all_results, by = "Participant.ID") %>%
+  filter(is.na(Dysarthria) | str_trim(Dysarthria) != "Y") %>%
+  filter(file %in% keep)
+```
+
+```{r}
+add_group <- function(df) {
+  df %>% mutate(group = case_when(
+    control.x == TRUE        ~ "Control",
+    !is.na(WAB) & WAB >= 93.8 ~ "NABW",
+    !is.na(WAB)              ~ "Aphasia",
+    TRUE                     ~ NA_character_) %>%
+    factor(levels = c("Aphasia", "NABW", "Control")))
+}
+
+transcription <- add_group(transcription)
+concepts <- add_group(concepts)
+comprehension <- add_group(comprehension)
+summary <- add_group(summary)
+```
+
+
+### Visualization
+
+#### Does depression in a patient affect outcomes?
+
+##### Depression does not affect WAB
+```{r}
+dep <- all %>%
+  mutate(Depression = str_trim(Depression)) %>%
+  filter(control.x == FALSE, !is.na(WAB), Depression %in% c("Y", "N"))
+
+dep %>%
+  ggplot(aes(x = Depression, y = WAB)) +
+  geom_boxplot(outlier.shape = NA) +
+  geom_jitter(width = 0.15, alpha = 0.3) +
+  scale_x_discrete(labels = c(N = "No", Y = "Yes")) +
+  labs(x = "Depression", y = "WAB-AQ")
+
+wilcox.test(WAB ~ Depression, data = dep)
+```
+
+##### Depression does not affect transcription metrics
+
+```{r}
+dep_t <- transcription %>%
+  mutate(Depression = str_trim(Depression)) %>%
+  filter(control.x == FALSE, Depression %in% c("Y", "N"))
+
+metrics <- c("wer_strict", "wer_lenient", "lcs_f1", "content_recall",
+             "jaccard_words", "jaccard_bigrams")
+
+dep_long <- dep_t %>%
+  pivot_longer(all_of(metrics), names_to = "metric", values_to = "value")
+
+# Plot
+dep_long %>%
+  ggplot(aes(x = Depression, y = value)) +
+  geom_boxplot(outlier.shape = NA) +
+  geom_jitter(width = 0.15, alpha = 0.2) +
+  facet_wrap(~ metric, scales = "free_y") +
+  scale_x_discrete(labels = c(N = "No", Y = "Yes")) +
+  labs(x = "Depression", y = NULL)
+
+# One test per metric
+dep_long %>%
+  group_by(metric) %>%
+  summarise(p = wilcox.test(value ~ Depression)$p.value) %>%
+  mutate(p_adj = p.adjust(p, method = "holm"))
+```
+
+```{r}
+summary(lm(lcs_f1 ~ Depression + WAB, data = dep_t))
+```
+
+#### Transcription
+
+##### Similarity
+
+```{r}
+transcription %>%
+  filter(!is.na(WAB), group != "Control") %>%
+  pivot_longer(c(wer_strict, wer_lenient, cer_lenient, lcs_f1, content_recall,
+                 jaccard_bigrams, jaccard_words, noun_recall, verb_recall),
+               names_to = "metric", values_to = "value") %>%
+  ggplot(aes(x = WAB, y = value, color = group)) +
+  geom_point(alpha = 0.4) +
+  geom_smooth(aes(group = 1), method = "lm", se = FALSE, color = "black") +
+  geom_vline(xintercept = 93.8, linetype = "dashed", color = "grey50") +
+  facet_wrap(~ metric, scales = "free_y") +
+  labs(x = "WAB-AQ (higher = milder aphasia)", y = NULL, color = NULL) +
+  theme_minimal()
+```
+
+```{r}
+transcription %>%
+  filter(!is.na(group)) %>%
+  pivot_longer(c(lcs_f1), names_to = "metric", values_to = "value") %>%
+  ggplot(aes(x = group, y = value, fill = group)) +
+  geom_boxplot(outlier.shape = NA, alpha = 0.5) +
+  geom_jitter(width = 0.15, alpha = 0.2) +
+  facet_wrap(~ metric, scales = "free_y") +
+  labs(x = NULL, y = NULL) +
+  theme(legend.position = "none") +
+  theme_minimal()
+```
+##### Concepts
+```{r}
+concepts %>%
+  filter(!is.na(WAB), group != "Control") %>%
+  pivot_longer(c(mc_score_human, mc_score_whisper, mc_score_diff),
+               names_to = "metric", values_to = "value") %>%
+  ggplot(aes(x = WAB, y = value, color = group)) +
+  geom_point(alpha = 0.4) +
+  geom_smooth(aes(group = 1), method = "lm", se = FALSE, color = "black") +
+  geom_vline(xintercept = 93.8, linetype = "dashed", color = "grey50") +
+  facet_wrap(~ metric, scales = "free_y") +
+  labs(x = "WAB-AQ (higher = milder aphasia)", y = NULL) +
+  theme_minimal()
+```
+```{r}
+concepts %>%
+  filter(!is.na(group)) %>%
+  pivot_longer(c(mc_score_diff), names_to = "metric", values_to = "value") %>%
+  ggplot(aes(x = group, y = value, fill = group)) +
+  geom_boxplot(outlier.shape = NA, alpha = 0.5) +
+  geom_jitter(width = 0.15, alpha = 0.2) +
+  facet_wrap(~ metric, scales = "free_y") +
+  labs(x = NULL, y = NULL) +
+  theme(legend.position = "none") +
+  theme_minimal()
+```
+
+#### Comprehension
+
+```{r}
+comprehension %>%
+  filter(!is.na(WAB), group != "Control") %>%
+  pivot_longer(c(accuracy_human_vs_key, accuracy_whisper_vs_key, agreement_whisper_vs_human),
+               names_to = "metric", values_to = "value") %>%
+  ggplot(aes(x = WAB, y = value, color = group)) +
+  geom_point(alpha = 0.4) +
+  geom_smooth(aes(group = 1), method = "lm", se = FALSE, color = "black") +
+  geom_vline(xintercept = 93.8, linetype = "dashed", color = "grey50") +
+  facet_wrap(~ metric, scales = "free_y") +
+  labs(x = "WAB-AQ (higher = milder aphasia)", y = NULL) +
+  theme_minimal()
+```
+```{r}
+comprehension %>%
+  filter(!is.na(group)) %>%
+  pivot_longer(c(agreement_whisper_vs_human), names_to = "metric", values_to = "value") %>%
+  ggplot(aes(x = group, y = value, fill = group)) +
+  geom_boxplot(outlier.shape = NA, alpha = 0.5) +
+  geom_jitter(width = 0.15, alpha = 0.2) +
+  facet_wrap(~ metric, scales = "free_y") +
+  labs(x = NULL, y = NULL) +
+  theme(legend.position = "none") +
+  theme_minimal()
+```
+
+
+#### Summary
+
+```{r}
+summary %>%
+  filter(!is.na(WAB), group != "Control") %>%
+  pivot_longer(c(faithfulness_human, faithfulness_whisper),
+               names_to = "metric", values_to = "value") %>%
+  ggplot(aes(x = WAB, y = value, color = group)) +
+  geom_point(alpha = 0.4) +
+  geom_smooth(aes(group = 1), method = "lm", se = FALSE, color = "black") +
+  geom_vline(xintercept = 93.8, linetype = "dashed", color = "grey50") +
+  facet_wrap(~ metric, scales = "free_y") +
+  labs(x = "WAB-AQ (higher = milder aphasia)", y = NULL) +
+  theme_minimal()
+```
+

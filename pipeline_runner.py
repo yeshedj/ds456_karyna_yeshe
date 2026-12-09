@@ -30,7 +30,8 @@ STAGES = ["clean", "trim", "transcribe", "transcripts", "summarize", "rubric", "
 
 
 def commands(a):
-    gpt = ["--model", a.model, "--gpt-dir", a.gpt_dir, "--ref", a.ref, "--hyp", a.hyp]
+    gpt = ["--model", a.model, "--gpt-dir", a.gpt_dir, "--ref", a.ref, "--hyp", a.hyp,
+           "--workers", str(a.workers)]
     if a.limit:
         gpt += ["--limit", str(a.limit)]
     if a.dry_run:
@@ -64,6 +65,8 @@ def main():
     ap.add_argument("--hyp", default=str(config.HYP_DIR))
     ap.add_argument("--gpt-dir", default=str(config.GPT_DIR))
     ap.add_argument("--limit", type=int)
+    ap.add_argument("--workers", type=int, default=8,
+                    help="GPT requests sent at the same time (default 8; lower it if you see many RateLimitErrors)")
     ap.add_argument("--dry-run", action="store_true", help="GPT stages print their prompt and send nothing")
     ap.add_argument("--overwrite", action="store_true",
                     help="redo finished files too (careful: re-cleaning overwrites hand edits in cleaned/)")

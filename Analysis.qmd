@@ -10,6 +10,13 @@ library(readr)
 library(dplyr)
 library(stringr)
 library(tidyverse)
+library(tidymodels)
+library(glmnet)
+library(rpart)
+library(rpart.plot)
+library(ranger)
+library(vip)
+library(reshape2)
 ```
 
 ### Load Data
@@ -67,6 +74,7 @@ all_results <- rbind(results, results1) %>%
            str_remove_all("\\s") %>%                 
            str_replace("^nerual", "neural")) %>%
   filter(!is.na(Participant.ID), Participant.ID != "") %>%
+  filter(!is.na(WAB)) %>%
   distinct(Participant.ID, .keep_all = TRUE)
 
 all <- all_demographics %>% inner_join(all_results, by = "Participant.ID")
@@ -126,6 +134,8 @@ comprehension_metrics <- read.csv("gpt/comprehension_comparison.csv")
 concepts_metrics <- read.csv("gpt/concept_coverage.csv")
 
 summary_metrics <- read.csv("gpt/summary_evaluation.csv")
+
+comprehension_by_type <- read.csv("gpt/comprehension_by_type.csv")
 ```
 
 ```{r}
@@ -143,6 +153,7 @@ comprehension <- comprehension_metrics %>%
   inner_join(all_demographics, by = "Participant.ID")  %>%
   left_join(all_results, by = "Participant.ID") %>%
   filter(is.na(Dysarthria) | str_trim(Dysarthria) != "Y") %>%
+  mutate(whisper_cost_comp = accuracy_whisper_vs_key_covered - accuracy_human_vs_key_covered) %>%
   filter(file %in% keep)
 
 concepts <- concepts_metrics %>%
@@ -164,10 +175,13 @@ summary <- summary_metrics %>%
 add_group <- function(df) {
   df %>% mutate(group = case_when(
     control.x == TRUE        ~ "Control",
-    !is.na(WAB) & WAB >= 93.8 ~ "NABW",
-    !is.na(WAB)              ~ "Aphasia",
-    TRUE                     ~ NA_character_) %>%
-    factor(levels = c("Aphasia", "NABW", "Control")))
+    WAB >= 93.8 ~ "Not Aphasic",
+    WAB >= 0 & WAB <= 25 ~ "Very Severe Aphasia",
+    WAB > 25 & WAB <= 50 ~ "Severe Aphasia",
+    WAB > 50 & WAB <= 75 ~ "Moderate Aphasia",
+    WAB > 75 & WAB < 93.8 ~ "Mild Aphasia") %>%
+    factor(levels = c("Very Severe Aphasia", "Severe Aphasia", "Moderate Aphasia",
+                      "Mild Aphasia", "Not Aphasic", "Control")))
 }
 
 transcription <- add_group(transcription)
@@ -178,6 +192,14 @@ summary <- add_group(summary)
 
 
 ### Visualization
+
+#### Score distribution
+
+```{r}
+ggplot(transcription, aes(x = WAB)) +
+  geom_density()
+```
+
 
 #### Does depression in a patient affect outcomes?
 
@@ -236,13 +258,11 @@ summary(lm(lcs_f1 ~ Depression + WAB, data = dep_t))
 
 ```{r}
 transcription %>%
-  filter(!is.na(WAB), group != "Control") %>%
-  pivot_longer(c(wer_strict, wer_lenient, cer_lenient, lcs_f1, content_recall,
-                 jaccard_bigrams, jaccard_words, noun_recall, verb_recall),
+  pivot_longer(c(lcs_f1),
                names_to = "metric", values_to = "value") %>%
   ggplot(aes(x = WAB, y = value, color = group)) +
   geom_point(alpha = 0.4) +
-  geom_smooth(aes(group = 1), method = "lm", se = FALSE, color = "black") +
+  geom_smooth(method = "lm", se = FALSE) +
   geom_vline(xintercept = 93.8, linetype = "dashed", color = "grey50") +
   facet_wrap(~ metric, scales = "free_y") +
   labs(x = "WAB-AQ (higher = milder aphasia)", y = NULL, color = NULL) +
@@ -261,24 +281,44 @@ transcription %>%
   theme(legend.position = "none") +
   theme_minimal()
 ```
+
+```{r}
+transcription %>%
+  ggplot(aes(x = Race, y = lcs_f1)) +
+  geom_boxplot()
+```
+
+
 ##### Concepts
 ```{r}
 concepts %>%
   filter(!is.na(WAB), group != "Control") %>%
-  pivot_longer(c(mc_score_human, mc_score_whisper, mc_score_diff),
+  pivot_longer(c(mc_score_human, mc_score_whisper, mc_score_diff, concepts_present_human, concepts_present_whisper, concept_recall), #concept recall, how many of the story concepts in the human transcript are still in the whisper transcript
                names_to = "metric", values_to = "value") %>%
   ggplot(aes(x = WAB, y = value, color = group)) +
   geom_point(alpha = 0.4) +
-  geom_smooth(aes(group = 1), method = "lm", se = FALSE, color = "black") +
+  geom_smooth(aes(group = 1), method = "loess", se = FALSE, color = "black") +
   geom_vline(xintercept = 93.8, linetype = "dashed", color = "grey50") +
   facet_wrap(~ metric, scales = "free_y") +
   labs(x = "WAB-AQ (higher = milder aphasia)", y = NULL) +
   theme_minimal()
 ```
+
 ```{r}
 concepts %>%
   filter(!is.na(group)) %>%
   pivot_longer(c(mc_score_diff), names_to = "metric", values_to = "value") %>%
+  ggplot(aes(x = group, y = value, fill = group)) +
+  geom_boxplot(outlier.shape = NA, alpha = 0.5) +
+  geom_jitter(width = 0.15, alpha = 0.2) +
+  facet_wrap(~ metric, scales = "free_y") +
+  labs(x = NULL, y = NULL) +
+  theme(legend.position = "none") +
+  theme_minimal()
+
+concepts %>%
+  filter(!is.na(group)) %>%
+  pivot_longer(c(concept_recall), names_to = "metric", values_to = "value") %>%
   ggplot(aes(x = group, y = value, fill = group)) +
   geom_boxplot(outlier.shape = NA, alpha = 0.5) +
   geom_jitter(width = 0.15, alpha = 0.2) +
@@ -293,11 +333,11 @@ concepts %>%
 ```{r}
 comprehension %>%
   filter(!is.na(WAB), group != "Control") %>%
-  pivot_longer(c(accuracy_human_vs_key, accuracy_whisper_vs_key, agreement_whisper_vs_human),
+  pivot_longer(c(accuracy_human_vs_key, accuracy_whisper_vs_key, agreement_whisper_vs_human, yes_no_flips, n_covered, whisper_cost_comp), #n_covered just shows the amount of relevant/answerable questions (probably just use as another predictor if/when you do modeling)
                names_to = "metric", values_to = "value") %>%
   ggplot(aes(x = WAB, y = value, color = group)) +
   geom_point(alpha = 0.4) +
-  geom_smooth(aes(group = 1), method = "lm", se = FALSE, color = "black") +
+  geom_smooth(aes(group = 1), method = "loess", se = FALSE, color = "black") +
   geom_vline(xintercept = 93.8, linetype = "dashed", color = "grey50") +
   facet_wrap(~ metric, scales = "free_y") +
   labs(x = "WAB-AQ (higher = milder aphasia)", y = NULL) +
@@ -316,13 +356,26 @@ comprehension %>%
   theme_minimal()
 ```
 
+##### Overall comprehension by type
+```{r}
+comprehension_by_type %>%
+  pivot_longer(c(accuracy_human_vs_key, accuracy_whisper_vs_key),
+               names_to = "source", values_to = "accuracy") %>%
+  mutate(source = recode(source,
+                         accuracy_human_vs_key   = "Human transcript",
+                         accuracy_whisper_vs_key = "Whisper transcript")) %>%
+  ggplot(aes(x = type, y = accuracy, fill = source)) +
+  geom_col(position = "dodge") +
+  coord_flip() +
+  theme_minimal()
+```
 
 #### Summary
 
 ```{r}
 summary %>%
   filter(!is.na(WAB), group != "Control") %>%
-  pivot_longer(c(faithfulness_human, faithfulness_whisper),
+  pivot_longer(c(faithfulness_human, faithfulness_whisper, concept_recall_human, concept_recall_whisper, rouge_l_f1_human_vs_whisper, concept_jaccard_human_vs_whisper),
                names_to = "metric", values_to = "value") %>%
   ggplot(aes(x = WAB, y = value, color = group)) +
   geom_point(alpha = 0.4) +
@@ -331,5 +384,374 @@ summary %>%
   facet_wrap(~ metric, scales = "free_y") +
   labs(x = "WAB-AQ (higher = milder aphasia)", y = NULL) +
   theme_minimal()
+```
+
+### Modeling
+
+####PCA
+
+##### Transcription
+
+###### Similarity
+
+```{r}
+transcription_pca_data <- transcription %>%
+  select(wer_strict, wer_lenient, cer_lenient, lcs_f1, content_recall,
+         jaccard_words, jaccard_bigrams, noun_recall, verb_recall) %>%
+  drop_na()
+
+transcription_pca <- prcomp(transcription_pca_data, scale = TRUE, center = TRUE)
+
+melt(transcription_pca$rotation) %>%
+  filter(Var2 == "PC1") %>% 
+  ggplot(aes(x = Var1, y = value, fill = Var1)) +
+    geom_bar(stat = "identity") +
+    labs(y = "loadings", x = "original features", fill = "original features") +
+  theme_minimal()
+```
+
+###### Concepts
+
+```{r}
+concept_pca_data <- concepts %>%
+  select(mc_score_human, mc_score_whisper, mc_score_diff, n_ac_human, n_ac_whisper, concepts_present_human, concepts_present_whisper, concept_recall) %>%
+  drop_na()
+
+concept_pca <- prcomp(concept_pca_data, scale = TRUE, center = TRUE)
+
+melt(concept_pca$rotation) %>%
+  filter(Var2 == "PC1") %>% 
+  ggplot(aes(x = Var1, y = value, fill = Var1)) +
+    geom_bar(stat = "identity") +
+    labs(y = "loadings", x = "original features", fill = "original features") +
+  theme_minimal()
+```
+
+##### Comprehension
+
+```{r}
+comprehension_pca_data <- comprehension %>%
+  select(accuracy_human_vs_key, accuracy_whisper_vs_key, agreement_whisper_vs_human, yes_no_flips) %>%
+  drop_na()
+
+comprehension_pca <- prcomp(comprehension_pca_data, scale = TRUE, center = TRUE)
+
+melt(comprehension_pca$rotation) %>%
+  filter(Var2 == "PC1") %>% 
+  ggplot(aes(x = Var1, y = value, fill = Var1)) +
+    geom_bar(stat = "identity") +
+    labs(y = "loadings", x = "original features", fill = "original features") +
+  theme_minimal()
+```
+
+##### Summary
+
+```{r}
+summary_pca_data <- summary %>%
+  select(faithfulness_human, faithfulness_whisper, concept_recall_human, concept_recall_whisper, rouge_l_f1_human_vs_whisper, concept_jaccard_human_vs_whisper) %>%
+  drop_na()
+
+summary_pca <- prcomp(summary_pca_data, scale = TRUE, center = TRUE)
+
+melt(summary_pca$rotation) %>%
+  filter(Var2 == "PC1") %>% 
+  ggplot(aes(x = Var1, y = value, fill = Var1)) +
+    geom_bar(stat = "identity") +
+    labs(y = "loadings", x = "original features", fill = "original features") +
+  theme_minimal()
+```
+
+#### Lasso
+
+#####LCS_f1
+
+```{r}
+lasso_data <- transcription %>%
+  filter(group != "Control", !is.na(WAB)) %>%
+  select(lcs_f1, WAB, Age.at.Testing, Years.of.Education, Gender,
+         Aphasia.Type, Apraxia.of.Speech, corpus, ref_words, Race, Primary.Language) %>%
+  mutate(across(where(is.character), str_trim)) %>%
+  drop_na() %>%
+  mutate(across(where(is.character), as.factor))
+
+nrow(lasso_data)   # check how many recordings are left
+
+lasso_spec <- linear_reg() %>%
+  set_mode("regression") %>%
+  set_engine("glmnet") %>%
+  set_args(mixture = 1, penalty = tune())
+
+variable_recipe <- recipe(lcs_f1 ~ ., data = lasso_data) %>%
+  step_nzv(all_predictors()) %>%
+  step_dummy(all_nominal_predictors())
+
+lasso_workflow <- workflow() %>%
+  add_recipe(variable_recipe) %>%
+  add_model(lasso_spec)
+
+set.seed(253)
+lasso_models <- lasso_workflow %>%
+  tune_grid(
+    grid = grid_regular(penalty(range = c(-5, -0.1)), levels = 50),
+    resamples = vfold_cv(lasso_data, v = 10),
+    metrics = metric_set(mae)
+  )
+```
+
+```{r}
+parsimonious_penalty <- lasso_models %>%
+  select_by_one_std_err(metric = "mae", desc(penalty))
+
+final_lasso <- lasso_workflow %>%
+  finalize_workflow(parameters = parsimonious_penalty) %>%
+  fit(data = lasso_data)
+
+final_lasso %>%
+  tidy() %>%
+  filter(estimate != 0) %>%
+  arrange(desc(abs(estimate)))
+
+#here, lasso retains race as a strong predictor, which is consistent with research that says speech recognition is less accurate for non white (african american) groups. However, because some groups are so small, race overlaps with corpus, and our project is not focused on how LLMs perform for different patterns of speech regarding vernacular, we will treat this as a limitation or a note for future work!
+```
+
+##### Concept Recall
+
+```{r}
+concepts_lasso_data <- concepts %>%
+  filter(group != "Control", !is.na(WAB)) %>%
+  select(concept_recall, WAB, Age.at.Testing, Years.of.Education, Gender,
+         Aphasia.Type, Apraxia.of.Speech, corpus, Race, Primary.Language) %>%
+  mutate(across(where(is.character), str_trim)) %>%
+  drop_na() %>%
+  mutate(across(where(is.character), as.factor))
+
+nrow(concepts_lasso_data)   # check how many recordings are left
+
+concepts_variable_recipe <- recipe(concept_recall ~ ., data = concepts_lasso_data) %>%
+  step_nzv(all_predictors()) %>%
+  step_dummy(all_nominal_predictors())
+
+concepts_lasso_workflow <- workflow() %>%
+  add_recipe(concepts_variable_recipe) %>%
+  add_model(lasso_spec)
+
+set.seed(253)
+concepts_lasso_models <- concepts_lasso_workflow %>%
+  tune_grid(
+    grid = grid_regular(penalty(range = c(-5, -0.1)), levels = 50),
+    resamples = vfold_cv(concepts_lasso_data, v = 10),
+    metrics = metric_set(mae)
+  )
+```
+
+```{r}
+concepts_parsimonious_penalty <- concepts_lasso_models %>%
+  select_by_one_std_err(metric = "mae", desc(penalty))
+
+concepts_final_lasso <- concepts_lasso_workflow %>%
+  finalize_workflow(parameters = concepts_parsimonious_penalty) %>%
+  fit(data = concepts_lasso_data)
+
+concepts_final_lasso %>%
+  tidy() %>%
+  filter(estimate != 0) %>%
+  arrange(desc(abs(estimate)))
+```
+Severity matters more here: WAB +0.009 per point. That's about +0.09 per 10 WAB points, nearly 4 times the slope in the lcs_f1 LASSO (0.0024). Concept loss depends much more on severity than word-level accuracy does.
+
+Non-fluent aphasia types lose the most story:
+
+mixed transcortical (MTC) −0.11
+Broca's (BRO) −0.09
+transcortical motor (TCM) −0.07
+
+Apraxia matters much less here: −0.023, compared with about −0.10 in your transcription model. Apraxia disrupts the sounds, which hurts word accuracy. Whether a concept survives depends more on the language pattern.
+
+##### Comprehension
+
+```{r}
+comprehension_lasso_data <- comprehension %>%
+  filter(group != "Control", !is.na(WAB)) %>%
+  select(accuracy_whisper_vs_key, WAB, Age.at.Testing, Years.of.Education, Gender,
+         Aphasia.Type, Apraxia.of.Speech, corpus, Race, Primary.Language) %>%
+  mutate(across(where(is.character), str_trim)) %>%
+  drop_na() %>%
+  mutate(across(where(is.character), as.factor))
+
+nrow(comprehension_lasso_data)   # check how many recordings are left
+
+comprehension_variable_recipe <- recipe(accuracy_whisper_vs_key ~ ., data = comprehension_lasso_data) %>%
+  step_nzv(all_predictors()) %>%
+  step_dummy(all_nominal_predictors())
+
+comprehension_lasso_workflow <- workflow() %>%
+  add_recipe(comprehension_variable_recipe) %>%
+  add_model(lasso_spec)
+
+set.seed(253)
+comprehension_lasso_models <- comprehension_lasso_workflow %>%
+  tune_grid(
+    grid = grid_regular(penalty(range = c(-5, -0.1)), levels = 50),
+    resamples = vfold_cv(comprehension_lasso_data, v = 10),
+    metrics = metric_set(mae)
+  )
+```
+
+```{r}
+comprehension_parsimonious_penalty <- comprehension_lasso_models %>%
+  select_by_one_std_err(metric = "mae", desc(penalty))
+
+comprehension_final_lasso <- comprehension_lasso_workflow %>%
+  finalize_workflow(parameters = comprehension_parsimonious_penalty) %>%
+  fit(data = comprehension_lasso_data)
+
+comprehension_final_lasso %>%
+  tidy() %>%
+  filter(estimate != 0) %>%
+  arrange(desc(abs(estimate)))
+```
+Apraxia not important, aphasia type and severity are important
+
+##### Summary
+
+```{r}
+summary_lasso_data <- summary %>%
+  filter(group != "Control", !is.na(WAB)) %>%
+  select(accuracy_whisper_vs_key, WAB, Age.at.Testing, Years.of.Education, Gender,
+         Aphasia.Type, Apraxia.of.Speech, corpus, Race, Primary.Language) %>%
+  mutate(across(where(is.character), str_trim)) %>%
+  drop_na() %>%
+  mutate(across(where(is.character), as.factor))
+
+nrow(summary_lasso_data)   # check how many recordings are left
+
+summary_variable_recipe <- recipe(accuracy_whisper_vs_key ~ ., data = summary_lasso_data) %>%
+  step_nzv(all_predictors()) %>%
+  step_dummy(all_nominal_predictors())
+
+summary_lasso_workflow <- workflow() %>%
+  add_recipe(summary_variable_recipe) %>%
+  add_model(lasso_spec)
+
+set.seed(253)
+summary_lasso_models <- summary_lasso_workflow %>%
+  tune_grid(
+    grid = grid_regular(penalty(range = c(-5, -0.1)), levels = 50),
+    resamples = vfold_cv(summary_lasso_data, v = 10),
+    metrics = metric_set(mae)
+  )
+```
+
+```{r}
+summary_parsimonious_penalty <- summary_lasso_models %>%
+  select_by_one_std_err(metric = "mae", desc(penalty))
+
+summary_final_lasso <- summary_lasso_workflow %>%
+  finalize_workflow(parameters = summary_parsimonious_penalty) %>%
+  fit(data = summary_lasso_data)
+
+summary_final_lasso %>%
+  tidy() %>%
+  filter(estimate != 0) %>%
+  arrange(desc(abs(estimate)))
+```
+
+
+####Fitting models
+
+```{r}
+lm_spec <- linear_reg() %>%
+  set_mode("regression") %>%
+  set_engine("lm")
+
+evaluate_model <- function(model_recipe, data, y) {
+
+  # Workflow (recipe + model), as in the notes
+  model_wf <- workflow() %>%
+    add_recipe(model_recipe) %>%
+    add_model(lm_spec)
+
+  # Fit with all data
+  model_fit <- model_wf %>% fit(data = data)
+
+  # IS IT STRONG? 10-fold CV MAE and R-squared
+  set.seed(253)
+  model_cv <- model_wf %>%
+    fit_resamples(resamples = vfold_cv(data, v = 10),
+                  metrics = metric_set(mae, rsq))
+  print(model_cv %>% collect_metrics())
+
+  # IS IT WRONG? residual plots
+  resids <- model_fit %>%
+    augment(new_data = data) %>%
+    mutate(.resid = .data[[y]] - .pred)
+
+  print(resids %>%
+    ggplot(aes(x = .pred, y = .resid)) +
+    geom_point(alpha = 0.3) +
+    geom_smooth(se = FALSE) +
+    geom_hline(yintercept = 0, color = "red") +
+    labs(x = "Predicted", y = "Residual", title = paste(y, ": residuals vs. predicted")) +
+    theme_classic())
+
+  print(resids %>%
+    ggplot(aes(x = WAB, y = .resid)) +
+    geom_point(alpha = 0.3) +
+    geom_smooth(se = FALSE) +
+    geom_hline(yintercept = 0, color = "red") +
+    labs(x = "WAB-AQ", y = "Residual", title = paste(y, ": residuals vs. WAB")) +
+    theme_classic())
+
+  # Coefficients
+  print(model_fit %>% tidy())
+
+  invisible(resids)   # saved so you can look at fairness by group
+}
+```
+
+
+##### LCS f1
+
+Apraxia of speech is the biggest thing here! Which is interesting --> might want to visualize apraxia and WAB. Apraxia is what causes difficulty with creating clear sounds...so this actually makes sense. 
+
+```{r}
+lcs_data <- transcription %>%
+  filter(!Aphasia.Type %in% c("OPT", "OTH", "")) %>%
+  drop_na(lcs_f1, WAB, Apraxia.of.Speech, Aphasia.Type)
+
+lcs_recipe <- recipe(lcs_f1 ~ WAB + Apraxia.of.Speech + Aphasia.Type, data = lcs_data) %>%
+  step_dummy(all_nominal_predictors())
+
+lcs_resids <- evaluate_model(lcs_recipe, lcs_data, "lcs_f1")
+```
+Severity of aphasia and aphasia type clearly matter, but we cannot predict how well a model will do based on only those things
+
+##### Concept_recall
+
+```{r}
+concept_recall_data <- concepts %>%
+  filter(!Aphasia.Type %in% c("OPT", "OTH", "")) %>%
+  drop_na(concept_recall, WAB, Apraxia.of.Speech, Aphasia.Type)
+
+concept_recall_recipe <- recipe(concept_recall ~ WAB + Apraxia.of.Speech + Aphasia.Type, data = concept_recall_data) %>%
+  step_dummy(all_nominal_predictors())
+
+concept_recall_resids <- evaluate_model(concept_recall_recipe, concept_recall_data, "concept_recall")
+```
+Severity of aphasia and aphasia type clearly matter, but we cannot predict how well a model will do based on only those things...
+
+##### Comprehension
+
+```{r}
+comprehension_data <- comprehension %>%
+  filter(!Aphasia.Type %in% c("OPT", "OTH", "")) %>%
+  drop_na(accuracy_whisper_vs_key, WAB, Aphasia.Type)
+
+comprehension_recipe <- recipe(accuracy_whisper_vs_key ~ WAB + Aphasia.Type, data = comprehension_data) %>%
+  step_dummy(all_nominal_predictors())
+
+comprehension_resids <- evaluate_model(comprehension_recipe, comprehension_data, "accuracy_whisper_vs_key")
+
+#something weird showing up here because when the model answers "not mentioned" for every question. Some of the questions in our key purposefuly have answers "not mentioned," so by answering not mentioned for everything the model is bound to get at least a few correct just by chance. This is a limitation in our data, however making sure that the model is not creating ideas based off of its own knowledge of the story, these questions and answers are important. It keeps the models attention on the actual story that the participant tells!
 ```
 

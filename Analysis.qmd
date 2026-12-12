@@ -617,7 +617,7 @@ Apraxia not important, aphasia type and severity are important
 ```{r}
 summary_lasso_data <- summary %>%
   filter(group != "Control", !is.na(WAB)) %>%
-  select(accuracy_whisper_vs_key, WAB, Age.at.Testing, Years.of.Education, Gender,
+  select(rouge_l_f1_human_vs_whisper, WAB, Age.at.Testing, Years.of.Education, Gender,
          Aphasia.Type, Apraxia.of.Speech, corpus, Race, Primary.Language) %>%
   mutate(across(where(is.character), str_trim)) %>%
   drop_na() %>%
@@ -625,7 +625,7 @@ summary_lasso_data <- summary %>%
 
 nrow(summary_lasso_data)   # check how many recordings are left
 
-summary_variable_recipe <- recipe(accuracy_whisper_vs_key ~ ., data = summary_lasso_data) %>%
+summary_variable_recipe <- recipe(rouge_l_f1_human_vs_whisper ~ ., data = summary_lasso_data) %>%
   step_nzv(all_predictors()) %>%
   step_dummy(all_nominal_predictors())
 
@@ -753,5 +753,16 @@ comprehension_recipe <- recipe(accuracy_whisper_vs_key ~ WAB + Aphasia.Type, dat
 comprehension_resids <- evaluate_model(comprehension_recipe, comprehension_data, "accuracy_whisper_vs_key")
 
 #something weird showing up here because when the model answers "not mentioned" for every question. Some of the questions in our key purposefuly have answers "not mentioned," so by answering not mentioned for everything the model is bound to get at least a few correct just by chance. This is a limitation in our data, however making sure that the model is not creating ideas based off of its own knowledge of the story, these questions and answers are important. It keeps the models attention on the actual story that the participant tells!
+```
+
+```{r}
+summary_data <- summary %>%
+  filter(!Aphasia.Type %in% c("OPT", "OTH", "")) %>%
+  drop_na(rouge_l_f1_human_vs_whisper, WAB, Aphasia.Type)
+
+summary_recipe <- recipe(rouge_l_f1_human_vs_whisper ~ WAB + Aphasia.Type, data = summary_data) %>%
+  step_dummy(all_nominal_predictors())
+
+summary_resids <- evaluate_model(summary_recipe, summary_data, "rouge_l_f1_human_vs_whisper")
 ```
 

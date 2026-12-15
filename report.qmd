@@ -1,0 +1,300 @@
+---
+title: "Evaluating LLMs on Aphasic Speech via Transcription Accuracy and Comprehension"
+author:
+  - "Karyna Steele"
+  - "Yeshe Jangchup"
+format:
+  html:
+    toc: true              # Adds a clean floating table of contents on the side
+    toc-depth: 3
+    number-sections: true   # Auto-numbers all #, ##, ### headings!
+    code-fold: true        # Automatically hides all code behind a clickable "Code" button!
+    code-summary: "Show code"
+    embed-resources: true  # Bundles all images/plots into ONE standalone .html file
+    theme: cosmo           # Clean modern styling (similar to Beyond The Report Card)
+---
+
+```{r setup}
+#| include: false
+library(tidyverse)
+
+to_pct <- function(x) {
+  vals <- as.numeric(str_remove(as.character(x), "%"))
+  if (max(vals, na.rm = TRUE) <= 1.0) {
+    vals <- vals * 100
+  }
+  vals
+}
+
+theme_slides <- theme_minimal(base_size = 13) +
+  theme(
+    plot.title = element_text(face = "bold", size = 15, margin = margin(b = 8)),
+    panel.grid.minor = element_blank(),
+    legend.position = "right"
+  )
+```
+
+# Introduction 
+## What is Aphasia?
+Aphasia is a language disorder that impairs a person’s speech production and comprehension, most commonly caused by stroke or traumatic brain injury (TBI). Depending on the subtype and severity of aphasia (e.g. Broca’s, Wernicke’s, anomic, or global aphasia), speech may be charaterized by pauses in word-finding, phonological paraphasis (sound substitution), agrammatism (omitting function words), or neologisms (made-up words). 
+
+## Background & Motivation
+In modern healthcare and clinical practice, tools such as voice assistants and automated transcription models have increasingly been integrated to streamline workflows and support patient communication. However, previous research in clinical NLP and speech recognition lack extensive training on non-fluent and disordered speech, creating a high susceptibility to systematic bias. Because standard ASR and NLP models are trained almost exclusively on fluent speech, they are more prone to hallucinating fluent-sounding words––inadvertently misinterpreting or erasing the speakers intended meaning. Consequently, this population of individuals with speech and language disorders rsk systematic exclusion from these rapidly growing voice-assisted technologies.  
+
+However, despite its development, these automated systems lack extensive training on non-fluent, disordered speech, creating more of a susceptibility to systemic biases. Standard Automatic speech recognition and NLP are almost always trained on fluent, non-disorded speech. So, when deployed for usage on atypical speech, these models often hallucinate fluent-sounding words which inadvertently misinterpreting the speaker's intended meaning due to its poor performance. Thus, individuals with speech and language disorders fall behind due this systematic exclusion.
+
+## Guiding Research Questions
+To evaluate whether current models can reliably support individuals across aphasia severity profiles, this project categorizes participant severity using Western Aphasia Battery (WAB) scores to investigate two core questions:
+
+1. **Speech Transcription:** How accurately does OpenAI’s Whisper model transcribe aphasic speech across varying severity levels, and what speech patterns cause it to perform poorly?
+
+2. **Language Comprehension:** How well can models comprehend, summarize, and derive meaning from aphasic speech transcripts across these severity tiers, and where does comprehension break down?
+
+
+
+# Dataset & Preprocessing 
+
+## Overview of the Data
+To make sure that a controlled and reproducible comparison across speakers with varying levels of aphasia, this analysis was restricted to the **Cinderella Storytelling task** from the AphasiaBank English Protocol. In this standardized task, participants are asked to retell the story of Cinderella from memory. The evaluation being constrained to this single task allows for the isolated comparison of how linguistic impariments affect AI transcription and comprehension while holding the plot's structure constant. 
+
+## Dataset Structure
+This dataset pairs raw participant audio recordings with human-annotated verbatim transcripts in CHAT format (`.cha`) across sub-corpora that includes clinical aphasia cohorts and non-apphasic control speakers. By using participant identifiers parsed from `@ID` headers and file naming onventions, the preprocessing pipeline joins each recording with clinical and demographic metadata from the AphasiaBank records, including:
+
+* **Clinical Severity & Diagnosis:** Western Aphasia Battery Aphasia Quotient (`WAB-AQ`), clinical aphasia classification (`Aphasia.Type`, such as Anomic, Broca’s, Conduction, Wernicke’s, or Global), and comorbid motor-speech diagnoses (`Apraxia.of.Speech` and `Dysarthria`).
+* **Demographics & History:** Age at testing, years of education, gender, race, aphasia duration, comorbid depression <!-- TODO: needa add anything else i might've missed-->
+
+
+# Methods
+
+## Evaluation Pipeline
+To evaluate speech transcription and language comprehension across participants, an automated, multi-stage Python pipeline (`pipeline_runner.py`) was implemented. For every participant recording, the pipeline processes the raw audio and human-annotated transcripts through parallel evaluation tracks so that the downstream LLM comprehension can directly be compared between the human-transcribed speech and the automatic speech recognition (ASR) output.
+
+The end-to-end pipeline consists of four phases:
+
+1. **Transcript & Audio Cleaning (`clean`, `trim`):**
+   Raw AphasiaBank transcripts were stripped of clinical annotation codes, disfluency markers, and non-spoken metadata to create clean baseline reference texts. At the same time, participant audio recordings were trimmed to isolate the Cinderella storytelling segment and remove interviewer prompts or off-task conversation.
+
+2. **Localized Automatic Speech Recognition (`transcribe`):**
+   Trimmed audio files are transcribed locally using OpenAI’s Whisper (`base`??) model. Running Whisper locally makes sure that clinical data privacy requirements are fully met by keeping sensitive patient audio off of external servers.
+
+3. **Transcript Evaluation (`transcripts`):**
+   To measure transcription accuracy (RQ 1), each Whisper-generated transcript was aligned against the cleaned human annotated transcript. Lexical overlap and sequence preservation were quantified using Longest Common Subsequence F1 (`LCS F1`), alongside word error rates (`WER`), content recall, and Jaccard similarity (`transcript_metrics.csv`).
+
+4. **LLM Comprehension & Scoring (`summarize`, `rubric`, `summary_eval`, `questions`, `report`):**
+   To isolate how ASR errors affect downstream understanding (RQ 2), both the cleaned human transcript and the Whisper transcript for each participant were passed through three standardized comprehension tasks:
+   * **Main Concept Scoring (`rubric`):** The model scores each transcript against the clinically validated 34-item AphasiaBank Cinderella Main Concept Checklist (with a maximum score of 102), evaluating how many core plot events are preserved (`concept_coverage.csv`)
+   * **Summarization & Faithfulness (`summarize`, `summary_eval`):** (`summary_evaluation.csv`) is involved here
+   * **Targeted Question Answering (`questions`):** The model answers standardized comprehension questions of stated and implied details that were graded against an answer key set (`comprehension_by_type.csv`, `comprehension_comparison.csv`).
+        * Stated Main Idea (`SMI`) and Stated Detail (`SD`)
+        * Implied Main Idea (`IMI`) and Implied Detail (`ID`)
+
+Finally, an aggregation script (`make_report.py`) compiles together the participant outputs into structured CSV files for statistical modeling and visualization in R.
+
+
+## Statistical & Error Analysis
+
+### Inclusion Criteria & Severity Stratification
+* **Sample Filtering:** Participants with comorbid dysarthria (`Dysarthria == "Y"`) were excluded to isolate aphasia-driven language deficits from neuromuscular articulation impairment, and recordings with fewer than 10 reference words (`ref_words < 10`) were excluded to prevent unstable lexical ratios on near-empty utterances.
+* **Clinical Severity Tiers:** Participants were stratified using standard `WAB-AQ` cutoffs into five clinical groups—**Very Severe** ($0\text{--}25$), **Severe** ($25.1\text{--}50$), **Moderate** ($50.1\text{--}75$), **Mild** ($75.1\text{--}93.7$), and **Not Aphasic by WAB** ($\ge 93.8$)—alongside a non-aphasic **Control** group.
+
+
+### Confound Testing & Predictive Modeling
+1. **Confound Testing:** Before fitting the predictive models, we tested whether comorbid depression confounded the `WAB-AQ` score severity or Whisper transcription accuracy (`wer_strict`, `wer_lenient`, `lcs_f1`, `content_recall`, `jaccard_words`, `jaccard_bigrams`) using.....
+2. **Principal Component Analysis (PCA):** Centered and scaled PCA was applied within each evaluation domain to verify whether correlated metrics (e.g., `WER`, `CER`, `LCS F1`, and `content_recall`) captured the same underlying performance(`PC1`).
+3. **LASSO Feature Selection & Cross-Validated OLS:** Regularized linear regression was tuned with a 10-fold cross-validation (minimizing Mean Absolute Error, `MAE`, under the one-standard-error rule) across potential clinical and demographic predictors (`WAB-AQ`, `Aphasia.Type`, `Apraxia.of.Speech`, age, education, gender, primary language, race, corpus). Key clinical predictors retained by LASSO....
+
+
+
+# Results & Analysis
+<!-- TODO: add visuals & analysis for each RQ -->
+
+Before modeling primary transcription and comprehension outcomes, we verified that comorbid depression did not confound clinical severity or ASR performance. A Wilcoxon rank-sum test showed no significant difference in `WAB-AQ` scores between aphasic participants with and without depression ($W = 24{,}014,\ p = 0.247$). Across all six transcription similarity metrics, Holm-adjusted Wilcoxon tests likewise indicated no significant differences ($p_{\text{adj}} \ge 0.909$). In a linear model predicting `LCS F1` from depression and `WAB-AQ` ($R^2 = 0.242,\ p = 0.0013$), depression had no effect ($\beta = -0.020,\ p = 0.753$), whereas `WAB-AQ` remained strongly predictive ($\beta = 0.0049,\ p < 0.001$).
+
+## RQ 1: Speech Transcription Accuracy
+
+::: {.callout-note appearance="minimal"}
+**RQ 1:** How accurately does OpenAI’s Whisper model transcribe aphasic speech across varying severity levels, and what speech patterns cause it to perform poorly?
+:::
+
+### Transcription Fidelity Across Severity Levels
+
+<!-- TODO: Replace `Severity` below with the exact WAB severity column name from your dataset (e.g., `wab_severity` or `Severity`) once joined -->
+
+```{r chart-asr-severity}
+#| warning: false
+#| message: false
+# Example structure if your transcript_metrics or metadata includes WAB severity:
+# ggplot(tm, aes(x = Severity, y = LCS_F1, fill = Severity)) +
+#   geom_boxplot(width = 0.5, alpha = 0.85) +
+#   labs(
+#     title = "Whisper Transcription Similarity by Aphasia Severity",
+#     x = "WAB Severity Level",
+#     y = "Transcript Similarity to Human (LCS F1 %)"
+#   ) +
+#   theme_slides
+```
+* **What this visual shows:** Describe the trend and what's happening.
+* **Why we see this pattern:** Explain the graph.
+
+
+
+### Impact of Transcription Accuracy on Downstream Content
+
+```{r chart-asr-similarity}
+#| warning: false
+#| message: false
+cc <- read_csv("gpt/concept_coverage.csv", show_col_types = FALSE) |>
+  mutate(Cohort = coalesce(str_extract(file, "^[A-Za-z]+"), "Grant/Num"))
+
+tm <- read_csv("evaluation/transcript_metrics.csv", show_col_types = FALSE) |>
+  mutate(LCS_F1 = to_pct(lcs_f1))
+
+merged <- inner_join(cc, tm, by = "file")
+
+p4 <- ggplot(merged, aes(x = LCS_F1, y = mc_score_whisper)) +
+  geom_smooth(method = "lm", color = "#e07a5f", fill = "#e07a5f", alpha = 0.2) +
+  geom_point(color = "#2b5c8f", size = 3, alpha = 0.8) +
+  coord_cartesian(ylim = c(0, 90)) +
+  labs(
+    title = "Does ASR Similarity Predict Clinical Content Capture?",
+    x = "Transcript Similarity to Human (LCS F1 %)",
+    y = "Whisper Main Concept Score (max 102)"
+  ) +
+  theme_slides
+
+p4
+```
+
+* **What this visual shows:** Describe the positive trend between transcript similarity (`LCS F1 %`) and Main Concept retention (`N = 63`), noting where speakers cluster and where outliers fall off the trendline.
+* **Why we see this pattern:** Explain how lexical fidelity drives downstream content capture—when Whisper drops or hallucinates key nouns/verbs, Main Concept scores fall, whereas minor filler omissions leave core meaning intact.
+
+
+
+## RQ 2: Language Comprehension Accuracy
+
+::: {.callout-note appearance="minimal"}
+**RQ 2:** How well can models comprehend, summarize, and derive meaning from aphasic speech transcripts across these severity tiers, and where does comprehension break down?
+:::
+
+Since every participant retells the same standardized story, we evaluate model comprehension against the clinically validated AphasiaBank Cinderella Main Concept Checklist with 34 core plot events defined (maximum score of 102), alongside targeted comprehension questions and summaries.
+
+
+
+### Main Concept Coverage: Human vs. Whisper Transcripts
+```{r chart-mc-coverage}
+#| warning: false
+#| message: false
+max_val <- max(c(cc$mc_score_human, cc$mc_score_whisper), na.rm = TRUE) + 5
+
+p1 <- ggplot(cc, aes(x = mc_score_human, y = mc_score_whisper, color = Cohort)) +
+  geom_abline(slope = 1, intercept = 0, linetype = "dashed", color = "gray40", linewidth = 0.8) +
+  geom_point(size = 3.2, alpha = 0.85) +
+  coord_cartesian(xlim = c(0, max_val), ylim = c(0, max_val)) +
+  labs(
+    title = "Main Concept Coverage: Human vs. Whisper (N = 63)",
+    subtitle = "Dashed line indicates when Human = Whisper",
+    x = "Human Transcript MC Score (max 102)",
+    y = "Whisper Transcript MC Score (max 102)"
+  ) +
+  theme_slides
+
+p1
+```
+
+* **Trend & Context:** 
+
+
+### Comprehension Accuracy by Question Type
+```{r chart-question-type}
+#| warning: false
+#| message: false
+qtype <- read_csv("gpt/comprehension_by_type.csv", show_col_types = FALSE) |>
+  mutate(
+    Human = to_pct(accuracy_human_vs_key),
+    Whisper = to_pct(accuracy_whisper_vs_key),
+    type = factor(type, levels = c("SMI", "SD", "IMI", "ID"))
+  ) |>
+  pivot_longer(cols = c(Human, Whisper), names_to = "Transcript", values_to = "Accuracy")
+
+p2 <- ggplot(qtype, aes(x = type, y = Accuracy, fill = Transcript)) +
+  geom_col(position = position_dodge(width = 0.75), width = 0.68) +
+  geom_text(
+    aes(label = paste0(round(Accuracy), "%")),
+    position = position_dodge(width = 0.75),
+    vjust = -0.5,
+    size = 4.2,
+    fontface = "bold"
+  ) +
+  scale_fill_manual(values = c("Human" = "#2b5c8f", "Whisper" = "#e07a5f")) +
+  ylim(0, 100) +
+  labs(
+    title = "Comprehension Accuracy by Question Type",
+    x = "Question Category",
+    y = "Mean Accuracy (%)"
+  ) +
+  theme_slides
+
+p2
+```
+
+* **Trend & Context:** 
+
+
+### Summary Faithfulness & Concept Recall
+```{r chart-summary-eval}
+#| warning: false
+#| message: false
+se <- read_csv("gpt/summary_evaluation.csv", show_col_types = FALSE) |>
+  transmute(
+    `Faithfulness\n(Human)` = to_pct(faithfulness_human),
+    `Faithfulness\n(Whisper)` = to_pct(faithfulness_whisper),
+    `Concept Recall\n(Human)` = to_pct(concept_recall_human),
+    `Concept Recall\n(Whisper)` = to_pct(concept_recall_whisper)
+  ) |>
+  pivot_longer(everything(), names_to = "Metric", values_to = "Score") |>
+  mutate(
+    Transcript = if_else(str_detect(Metric, "Human"), "Human", "Whisper"),
+    Metric = factor(Metric, levels = c(
+      "Faithfulness\n(Human)", "Faithfulness\n(Whisper)",
+      "Concept Recall\n(Human)", "Concept Recall\n(Whisper)"
+    ))
+  )
+
+p3 <- ggplot(se, aes(x = Metric, y = Score, fill = Transcript)) +
+  geom_boxplot(width = 0.45, alpha = 0.9, outlier.size = 2.2) +
+  scale_fill_manual(values = c("Human" = "#2b5c8f", "Whisper" = "#e07a5f")) +
+  ylim(0, 105) +
+  labs(
+    title = "Summary Faithfulness & Concept Recall Distributions",
+    x = NULL,
+    y = "Score (%)"
+  ) +
+  theme_slides
+
+p3
+```
+
+* **Trend & Context:** 
+
+
+
+# Discussion
+<!-- TODO: include limitations & open questions -->
+
+## Key Takeaways 
+
+## Analysis Limitations
+There are several methodological and data limitations that constrained the full scope of this analysis. 
+
+* **Narrative Prior Expectation:** Relying exclusively on a well-known fairy tale means that the LLM holds prior expectations of how the narrative is structured. Although this allows for standardized scoring against the 34-item rubric, it likely inflates the apparent comprehension when compared to real-world clinical speech that is unscripted (e.g., a patient describing their medical symptoms).
+* **Local Whisper Model Constraints:** Due to clinical data privacy restrictions prohibiting the transmission of patient audio, the transcription process relied on Whisper’s local `base??` model rather than a larger architecture (`large-v3`), which could underestimate modern ASR on disordered speech.
+* **Demographic/dialect skew** 
+
+
+## Open Questions
+* **Larger Local ASR Architectures:** How much of the `WAB-AQ` transcription gap is reduced when going from Whisper's `base` model to more fine-tuned clinical ASR models or locally hosted Whisper `large-v3` models?
+* **Unscripted Clinical Speech:** How might faithfulness and hallucination rates shift when evaluating LLMs on open-ended personal narratives where the model lacks a known canonical story prior?
+* **Hybrid Human-in-the-Loop Workflows:** Could confidence scores or fluency metrics automatically flag transcripts of higher risk, such as severe Broca’s speech, for human review before clinical summarization?
+
+
+# Conclusion

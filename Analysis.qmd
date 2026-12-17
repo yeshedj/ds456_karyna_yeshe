@@ -174,7 +174,7 @@ summary <- summary_metrics %>%
 ```{r}
 add_group <- function(df) {
   df %>% mutate(group = case_when(
-    control.x == TRUE        ~ "Control",
+    control.x == TRUE & is.na(WAB) ~ "Control",
     WAB >= 93.8 ~ "Not Aphasic",
     WAB >= 0 & WAB <= 25 ~ "Very Severe Aphasia",
     WAB > 25 & WAB <= 50 ~ "Severe Aphasia",
@@ -346,7 +346,7 @@ comprehension %>%
 ```{r}
 comprehension %>%
   filter(!is.na(group)) %>%
-  pivot_longer(c(agreement_whisper_vs_human), names_to = "metric", values_to = "value") %>%
+  pivot_longer(c(accuracy_human_vs_key), names_to = "metric", values_to = "value") %>%
   ggplot(aes(x = group, y = value, fill = group)) +
   geom_boxplot(outlier.shape = NA, alpha = 0.5) +
   geom_jitter(width = 0.15, alpha = 0.2) +
@@ -355,6 +355,20 @@ comprehension %>%
   theme(legend.position = "none") +
   theme_minimal()
 ```
+
+```{r}
+comprehension %>%
+  filter(!is.na(group)) %>%
+  pivot_longer(c(whisper_cost_comp), names_to = "metric", values_to = "value") %>%
+  ggplot(aes(x = group, y = value, fill = group)) +
+  geom_boxplot(outlier.shape = NA, alpha = 0.5) +
+  geom_jitter(width = 0.15, alpha = 0.2) +
+  facet_wrap(~ metric, scales = "free_y") +
+  labs(x = NULL, y = NULL) +
+  theme(legend.position = "none") +
+  theme_minimal()
+```
+
 
 ##### Overall comprehension by type
 ```{r}
@@ -375,7 +389,7 @@ comprehension_by_type %>%
 ```{r}
 summary %>%
   filter(!is.na(WAB), group != "Control") %>%
-  pivot_longer(c(faithfulness_human, faithfulness_whisper, concept_recall_human, concept_recall_whisper, rouge_l_f1_human_vs_whisper, concept_jaccard_human_vs_whisper),
+  pivot_longer(c(faithfulness_human, faithfulness_whisper, concept_recall_human, concept_recall_whisper, rouge_l_f1_human_vs_whisper, concept_jaccard_human_vs_whisper, n_unfaithful_human, n_unfaithful_whisper, invented_concepts_human),
                names_to = "metric", values_to = "value") %>%
   ggplot(aes(x = WAB, y = value, color = group)) +
   geom_point(alpha = 0.4) +
@@ -385,6 +399,12 @@ summary %>%
   labs(x = "WAB-AQ (higher = milder aphasia)", y = NULL) +
   theme_minimal()
 ```
+
+```{r}
+ggplot(summary, aes(x=group, y =invented_concepts_human)) +
+  geom_boxplot()
+```
+
 
 ### Modeling
 
@@ -431,7 +451,7 @@ melt(concept_pca$rotation) %>%
 
 ```{r}
 comprehension_pca_data <- comprehension %>%
-  select(accuracy_human_vs_key, accuracy_whisper_vs_key, agreement_whisper_vs_human, yes_no_flips) %>%
+  select(accuracy_human_vs_key_covered, accuracy_whisper_vs_key_covered, agreement_whisper_vs_human, yes_no_flips) %>%
   drop_na()
 
 comprehension_pca <- prcomp(comprehension_pca_data, scale = TRUE, center = TRUE)
@@ -468,8 +488,7 @@ melt(summary_pca$rotation) %>%
 ```{r}
 lasso_data <- transcription %>%
   filter(group != "Control", !is.na(WAB)) %>%
-  select(lcs_f1, WAB, Age.at.Testing, Years.of.Education, Gender,
-         Aphasia.Type, Apraxia.of.Speech, corpus, ref_words, Race, Primary.Language) %>%
+  select(lcs_f1, WAB, Aphasia.Type, Apraxia.of.Speech, corpus, ref_words) %>%
   mutate(across(where(is.character), str_trim)) %>%
   drop_na() %>%
   mutate(across(where(is.character), as.factor))
@@ -519,8 +538,7 @@ final_lasso %>%
 ```{r}
 concepts_lasso_data <- concepts %>%
   filter(group != "Control", !is.na(WAB)) %>%
-  select(concept_recall, WAB, Age.at.Testing, Years.of.Education, Gender,
-         Aphasia.Type, Apraxia.of.Speech, corpus, Race, Primary.Language) %>%
+  select(concept_recall, WAB, Aphasia.Type, Apraxia.of.Speech, corpus) %>%
   mutate(across(where(is.character), str_trim)) %>%
   drop_na() %>%
   mutate(across(where(is.character), as.factor))
@@ -572,7 +590,7 @@ Apraxia matters much less here: −0.023, compared with about −0.10 in your tr
 ```{r}
 comprehension_lasso_data <- comprehension %>%
   filter(group != "Control", !is.na(WAB)) %>%
-  select(accuracy_whisper_vs_key, WAB, Age.at.Testing, Years.of.Education, Gender,
+  select(accuracy_whisper_vs_key_covered, WAB, Age.at.Testing, Years.of.Education, Gender,
          Aphasia.Type, Apraxia.of.Speech, corpus, Race, Primary.Language) %>%
   mutate(across(where(is.character), str_trim)) %>%
   drop_na() %>%
@@ -580,7 +598,7 @@ comprehension_lasso_data <- comprehension %>%
 
 nrow(comprehension_lasso_data)   # check how many recordings are left
 
-comprehension_variable_recipe <- recipe(accuracy_whisper_vs_key ~ ., data = comprehension_lasso_data) %>%
+comprehension_variable_recipe <- recipe(accuracy_whisper_vs_key_covered ~ ., data = comprehension_lasso_data) %>%
   step_nzv(all_predictors()) %>%
   step_dummy(all_nominal_predictors())
 
@@ -617,7 +635,7 @@ Apraxia not important, aphasia type and severity are important
 ```{r}
 summary_lasso_data <- summary %>%
   filter(group != "Control", !is.na(WAB)) %>%
-  select(rouge_l_f1_human_vs_whisper, WAB, Age.at.Testing, Years.of.Education, Gender,
+  select(concept_recall_human, WAB, Age.at.Testing, Years.of.Education, Gender,
          Aphasia.Type, Apraxia.of.Speech, corpus, Race, Primary.Language) %>%
   mutate(across(where(is.character), str_trim)) %>%
   drop_na() %>%
@@ -625,7 +643,7 @@ summary_lasso_data <- summary %>%
 
 nrow(summary_lasso_data)   # check how many recordings are left
 
-summary_variable_recipe <- recipe(rouge_l_f1_human_vs_whisper ~ ., data = summary_lasso_data) %>%
+summary_variable_recipe <- recipe(concept_recall_human ~ ., data = summary_lasso_data) %>%
   step_nzv(all_predictors()) %>%
   step_dummy(all_nominal_predictors())
 
@@ -745,24 +763,100 @@ Severity of aphasia and aphasia type clearly matter, but we cannot predict how w
 ```{r}
 comprehension_data <- comprehension %>%
   filter(!Aphasia.Type %in% c("OPT", "OTH", "")) %>%
-  drop_na(accuracy_whisper_vs_key, WAB, Aphasia.Type)
+  drop_na(accuracy_whisper_vs_key_covered, WAB, Apraxia.of.Speech, Aphasia.Type)
 
-comprehension_recipe <- recipe(accuracy_whisper_vs_key ~ WAB + Aphasia.Type, data = comprehension_data) %>%
+comprehension_recipe <- recipe(accuracy_whisper_vs_key_covered ~ WAB + Aphasia.Type, data = comprehension_data) %>%
   step_dummy(all_nominal_predictors())
 
-comprehension_resids <- evaluate_model(comprehension_recipe, comprehension_data, "accuracy_whisper_vs_key")
+comprehension_resids <- evaluate_model(comprehension_recipe, comprehension_data, "accuracy_whisper_vs_key_covered")
 
 #something weird showing up here because when the model answers "not mentioned" for every question. Some of the questions in our key purposefuly have answers "not mentioned," so by answering not mentioned for everything the model is bound to get at least a few correct just by chance. This is a limitation in our data, however making sure that the model is not creating ideas based off of its own knowledge of the story, these questions and answers are important. It keeps the models attention on the actual story that the participant tells!
 ```
 
 ```{r}
-summary_data <- summary %>%
+comprehension_data <- comprehension %>%
   filter(!Aphasia.Type %in% c("OPT", "OTH", "")) %>%
-  drop_na(rouge_l_f1_human_vs_whisper, WAB, Aphasia.Type)
+  drop_na(whisper_cost_comp, WAB, Apraxia.of.Speech, Aphasia.Type)
 
-summary_recipe <- recipe(rouge_l_f1_human_vs_whisper ~ WAB + Aphasia.Type, data = summary_data) %>%
+comprehension_recipe <- recipe(whisper_cost_comp ~ WAB + Aphasia.Type, data = comprehension_data) %>%
   step_dummy(all_nominal_predictors())
 
-summary_resids <- evaluate_model(summary_recipe, summary_data, "rouge_l_f1_human_vs_whisper")
+comprehension_resids <- evaluate_model(comprehension_recipe, comprehension_data, "whisper_cost_comp")
+```
+
+
+##### Summary
+
+```{r}
+summary_data <- summary %>%
+  filter(!Aphasia.Type %in% c("OPT", "OTH", "")) %>%
+  drop_na(invented_concepts_human, WAB, Aphasia.Type, Apraxia.of.Speech)
+
+summary_recipe <- recipe(invented_concepts_human ~ WAB + Aphasia.Type + Apraxia.of.Speech, data = summary_data) %>%
+  step_dummy(all_nominal_predictors())
+
+summary_resids <- evaluate_model(summary_recipe, summary_data, "invented_concepts_human")
+```
+```{r}
+summary_data <- summary %>%
+  filter(!Aphasia.Type %in% c("OPT", "OTH", "")) %>%
+  drop_na(concept_jaccard_human_vs_whisper, WAB, Aphasia.Type, Apraxia.of.Speech)
+
+summary_recipe <- recipe(concept_jaccard_human_vs_whisper ~ WAB + Aphasia.Type + Apraxia.of.Speech, data = summary_data) %>%
+  step_dummy(all_nominal_predictors())
+
+summary_resids <- evaluate_model(summary_recipe, summary_data, "concept_jaccard_human_vs_whisper")
+```
+```{r}
+logistic_spec <- logistic_reg() %>%
+  set_mode("classification") %>%
+  set_engine("glm")
+
+evaluate_logistic <- function(model_recipe, data, y) {
+
+  model_wf <- workflow() %>%
+    add_recipe(model_recipe) %>%
+    add_model(logistic_spec)
+
+  model_fit <- model_wf %>% fit(data = data)
+
+  # Coefficients as odds ratios, with p-values
+  print(model_fit %>% tidy(exponentiate = TRUE))
+
+  # IS IT STRONG? 10-fold CV classification metrics (Notes 12)
+  set.seed(253)
+  model_cv <- model_wf %>%
+    fit_resamples(resamples = vfold_cv(data, v = 10),
+                  metrics = metric_set(accuracy, sensitivity, specificity))
+  print(model_cv %>% collect_metrics())
+
+  # Confusion matrix on the full data
+  preds <- model_fit %>% augment(new_data = data)
+  print(preds %>% conf_mat(truth = .data[[y]], estimate = .pred_class))
+
+  # IS IT WRONG? predicted probability vs. what actually happened, across WAB
+  print(preds %>%
+    mutate(observed = as.numeric(.data[[y]] == "yes")) %>%
+    ggplot(aes(x = WAB)) +
+    geom_point(aes(y = observed), alpha = 0.2, position = position_jitter(height = 0.03)) +
+    geom_smooth(aes(y = observed), method = "loess", se = FALSE, color = "black") +
+    geom_line(aes(y = .pred_yes, color = Apraxia.of.Speech), linewidth = 1) +
+    labs(y = "Probability of an unsupported claim",
+         title = "Black = observed rate, colored = model") +
+    theme_classic())
+
+  invisible(preds)
+}
+```
+
+```{r}
+summary_data <- summary %>%
+  mutate(any_unfaithful = if_else(n_unfaithful_human > 0, "yes", "no"),
+         any_unfaithful = factor(any_unfaithful, levels = c("no", "yes")))
+
+summary_recipe <- recipe(any_unfaithful ~ WAB + Aphasia.Type + Apraxia.of.Speech, data = summary_data) %>%
+  step_dummy(all_nominal_predictors())
+
+summary_preds <- evaluate_logistic(summary_recipe, summary_data, "any_unfaithful")
 ```
 

@@ -1,2 +1,0 @@
-file,ref_words,hyp_words,length_ratio,wer_strict,wer_lenient,subs,dels,ins,cer_lenient,lcs_precision,lcs_recall,lcs_f1,jaccard_words,jaccard_bigrams,content_recall,noun_recall,verb_recall,pos_method
-Baycrest10306a,279,1449,5.194,4.2318,4.3656,8,20,1190,4.201,0.1746,0.9068,0.2928,0.2544,0.1952,0.9562,0.9636,0.9444,nltk

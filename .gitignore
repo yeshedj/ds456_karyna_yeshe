@@ -1,14 +1,25 @@
-.Rproj.user
+# R
+.Rproj.user/
 .Rhistory
 .RData
 .Ruserdata
 
-/audio/*.mp3
-/audio/*.m4a
-/audio/*.mp4
-/audio_cinderella/*.wav
+# Python
+__pycache__/
+.venv/
+.env
 
-/transcripts/*.pdf
-/transcripts/*.cha
+# Mac / editors
+.DS_Store
+.vscode/
 
-/whisper_out/*.txt
+# AphasiaBank data: covered by the data-use agreement, never commit it
+pipeline/data/
+_to_delete/
+
+# Results that quote participants' words
+pipeline/output/evaluation/transcript_edits.csv
+pipeline/output/gpt/summaries.csv
+pipeline/output/gpt/summary_claims.csv
+pipeline/output/gpt/mssg_concepts.csv
+pipeline/output/gpt/comprehension_answers.csv

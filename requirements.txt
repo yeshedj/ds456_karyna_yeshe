@@ -1,2 +1,7 @@
+# Python packages for the pipeline (pip install -r requirements.txt)
+# Also needs ffmpeg installed separately (brew install ffmpeg).
 openai>=1.50          # GPT stages
-openai-whisper        # local transcription (also install ffmpeg: brew install ffmpeg)
+openai-whisper        # local Whisper transcription
+rapidfuzz>=3.0        # fast word alignment for WER / edit counts
+nltk>=3.8             # part-of-speech tags for noun/verb recall
+pdfplumber            # only needed if any transcripts are PDF exports

@@ -1,5 +1,0 @@
-type,n_answers,agreement_whisper_vs_human,yes_no_flips,accuracy_human_vs_key,accuracy_whisper_vs_key
-SMI,144,0.8472,4,0.4375,0.4097
-SD,144,0.8958,3,0.2569,0.2778
-IMI,144,0.9236,0,0.5972,0.5347
-ID,144,0.875,1,0.625,0.5833

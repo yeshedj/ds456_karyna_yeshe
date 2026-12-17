@@ -1,3 +1,0 @@
-file,n_questions,agreement_whisper_vs_human,yes_no_flips,n_keyed,accuracy_human_vs_key,accuracy_whisper_vs_key,control_pass_human,control_pass_whisper,disagreeing_questions
-Baycrest10306a,32,1.0,0,32,0.0,0.0,1.0,1.0,
-Baycrest10347a,32,1.0,0,32,0.0,0.0,1.0,1.0,

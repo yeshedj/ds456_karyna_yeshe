@@ -1,3 +1,0 @@
-file,mc_composite_human,mc_composite_whisper,mc_composite_diff,sequencing_human,sequencing_whisper,concepts_present_human,concepts_present_whisper,concept_recall,lost_in_whisper,gained_in_whisper
-Baycrest10306a,65,65,0,80,75,28,27,0.9643,MC01,
-Baycrest10347a,64,77,13,72,87,24,29,1.0,,MC10;MC16;MC20;MC24;MC25

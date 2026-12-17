@@ -1,9 +1,0 @@
-file,source,mc_composite,mc_percent_of_max,n_accurate_complete,n_absent,sequencing,n_unverified_evidence,annotation_status
-Baycrest10306a,human,65,0.6373,10,6,80,1,AI_FIRST_PASS_REQUIRES_HUMAN_REVIEW
-Baycrest10306a,summary_human,50,0.4902,8,13,63,0,AI_FIRST_PASS_REQUIRES_HUMAN_REVIEW
-Baycrest10306a,summary_whisper,50,0.4902,5,11,61,0,AI_FIRST_PASS_REQUIRES_HUMAN_REVIEW
-Baycrest10306a,whisper,65,0.6373,11,7,75,0,AI_FIRST_PASS_REQUIRES_HUMAN_REVIEW
-Baycrest10347a,human,64,0.6275,16,10,72,0,AI_FIRST_PASS_REQUIRES_HUMAN_REVIEW
-Baycrest10347a,summary_human,55,0.5392,8,10,70,0,AI_FIRST_PASS_REQUIRES_HUMAN_REVIEW
-Baycrest10347a,summary_whisper,41,0.402,8,17,51,0,AI_FIRST_PASS_REQUIRES_HUMAN_REVIEW
-Baycrest10347a,whisper,77,0.7549,19,5,87,0,AI_FIRST_PASS_REQUIRES_HUMAN_REVIEW

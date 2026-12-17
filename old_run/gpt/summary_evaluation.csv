@@ -1,3 +1,0 @@
-file,n_claims_human,faithfulness_human,n_unfaithful_human,concept_recall_human,invented_concepts_human,ungrounded_word_rate_human,compression_ratio_human,n_claims_whisper,faithfulness_whisper,n_unfaithful_whisper,concept_recall_whisper,invented_concepts_whisper,ungrounded_word_rate_whisper,compression_ratio_whisper,rouge_l_f1_human_vs_whisper,concept_jaccard_human_vs_whisper
-Baycrest10306a,17,1.0,0,0.75,0,0.069,0.3945,17,1.0,0,0.8148,1,0.1053,0.0761,0.6071,0.6923
-Baycrest10347a,,,,0.875,3,0.14,0.2289,,,,0.5862,0,0.2222,0.0631,0.5,0.64

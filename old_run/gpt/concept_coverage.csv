@@ -1,3 +1,0 @@
-file,mc_score_human,mc_score_whisper,mc_score_diff,mc_percent_human,mc_percent_whisper,n_ac_human,n_ac_whisper,concepts_present_human,concepts_present_whisper,concept_recall,lost_in_whisper,gained_in_whisper
-Baycrest10306a,65,65,0,0.6373,0.6373,10,11,28,27,0.9643,MC01,
-Baycrest10347a,64,77,13,0.6275,0.7549,16,19,24,29,1.0,,MC10;MC16;MC20;MC24;MC25

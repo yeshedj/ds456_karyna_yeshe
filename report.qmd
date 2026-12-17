@@ -5,13 +5,13 @@ author:
   - "Yeshe Jangchup"
 format:
   html:
-    toc: true              # Adds a clean floating table of contents on the side
+    toc: true
     toc-depth: 3
-    number-sections: true   # Auto-numbers all #, ##, ### headings!
-    code-fold: true        # Automatically hides all code behind a clickable "Code" button!
+    number-sections: true
+    code-fold: true
     code-summary: "Show code"
-    embed-resources: true  # Bundles all images/plots into ONE standalone .html file
-    theme: cosmo           # Clean modern styling (similar to Beyond The Report Card)
+    embed-resources: true
+    theme: cosmo
 ---
 
 ```{r setup}
@@ -143,10 +143,10 @@ Before modeling primary transcription and comprehension outcomes, we verified th
 ```{r chart-asr-similarity}
 #| warning: false
 #| message: false
-cc <- read_csv("gpt/concept_coverage.csv", show_col_types = FALSE) |>
+cc <- read_csv("pipeline/output/gpt/concept_coverage.csv", show_col_types = FALSE) |>
   mutate(Cohort = coalesce(str_extract(file, "^[A-Za-z]+"), "Grant/Num"))
 
-tm <- read_csv("evaluation/transcript_metrics.csv", show_col_types = FALSE) |>
+tm <- read_csv("pipeline/output/evaluation/transcript_metrics.csv", show_col_types = FALSE) |>
   mutate(LCS_F1 = to_pct(lcs_f1))
 
 merged <- inner_join(cc, tm, by = "file")
@@ -208,7 +208,7 @@ p1
 ```{r chart-question-type}
 #| warning: false
 #| message: false
-qtype <- read_csv("gpt/comprehension_by_type.csv", show_col_types = FALSE) |>
+qtype <- read_csv("pipeline/output/gpt/comprehension_by_type.csv", show_col_types = FALSE) |>
   mutate(
     Human = to_pct(accuracy_human_vs_key),
     Whisper = to_pct(accuracy_whisper_vs_key),
@@ -244,7 +244,7 @@ p2
 ```{r chart-summary-eval}
 #| warning: false
 #| message: false
-se <- read_csv("gpt/summary_evaluation.csv", show_col_types = FALSE) |>
+se <- read_csv("pipeline/output/gpt/summary_evaluation.csv", show_col_types = FALSE) |>
   transmute(
     `Faithfulness\n(Human)` = to_pct(faithfulness_human),
     `Faithfulness\n(Whisper)` = to_pct(faithfulness_whisper),

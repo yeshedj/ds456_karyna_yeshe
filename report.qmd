@@ -94,13 +94,13 @@ Finally, an aggregation script (`make_report.py`) compiles together the particip
 
 ### Inclusion Criteria & Severity Stratification
 * **Sample Filtering:** Participants with comorbid dysarthria (`Dysarthria == "Y"`) were excluded to isolate aphasia-driven language deficits from neuromuscular articulation impairment, and recordings with fewer than 10 reference words (`ref_words < 10`) were excluded to prevent unstable lexical ratios on near-empty utterances.
-* **Clinical Severity Tiers:** Participants were stratified using standard `WAB-AQ` cutoffs into five clinical groups—**Very Severe** ($0\text{--}25$), **Severe** ($25.1\text{--}50$), **Moderate** ($50.1\text{--}75$), **Mild** ($75.1\text{--}93.7$), and **Not Aphasic by WAB** ($\ge 93.8$)—alongside a non-aphasic **Control** group.
+* **Clinical Severity Tiers:** Participants were stratified using standard `WAB-AQ` cutoffs into five clinical groups—**Very Severe** ($0\text{-}25$), **Severe** ($25.1\text{-}50$), **Moderate** ($50.1\text{-}75$), **Mild** ($75.1\text{-}93.7$), and **Not Aphasic by WAB** ($\ge 93.8$)—alongside a non-aphasic **Control** group.
 
 
 ### Confound Testing & Predictive Modeling
-1. **Confound Testing:** Before fitting the predictive models, we tested whether comorbid depression confounded the `WAB-AQ` score severity or Whisper transcription accuracy (`wer_strict`, `wer_lenient`, `lcs_f1`, `content_recall`, `jaccard_words`, `jaccard_bigrams`) using.....
+1. **Confound Testing:** Before fitting the predictive models, we tested whether comorbid depression confounded the `WAB-AQ` score severity or Whisper transcription accuracy.
 2. **Principal Component Analysis (PCA):** Centered and scaled PCA was applied within each evaluation domain to verify whether correlated metrics (e.g., `WER`, `CER`, `LCS F1`, and `content_recall`) captured the same underlying performance(`PC1`).
-3. **LASSO Feature Selection & Cross-Validated OLS:** Regularized linear regression was tuned with a 10-fold cross-validation (minimizing Mean Absolute Error, `MAE`, under the one-standard-error rule) across potential clinical and demographic predictors (`WAB-AQ`, `Aphasia.Type`, `Apraxia.of.Speech`, age, education, gender, primary language, race, corpus). Key clinical predictors retained by LASSO....
+3. **LASSO Feature Selection & Cross-Validated OLS:** Regularized linear regression was tuned with a 10-fold cross-validation (minimizing Mean Absolute Error, `MAE`, under the one-standard-error rule) across potential clinical and demographic predictors (`WAB-AQ`, `Aphasia.Type`, `Apraxia.of.Speech`, age, education, gender, primary language, race, corpus).
 
 
 

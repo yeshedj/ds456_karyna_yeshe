@@ -4,14 +4,23 @@ author:
   - "Karyna Steele"
   - "Yeshe Jangchup"
 format:
-  html:
+  typst:
     toc: true
-    toc-depth: 3
     number-sections: true
-    code-fold: true
-    code-summary: "Show code"
-    embed-resources: true
-    theme: cosmo
+    papersize: us-letter
+    margin:
+      x: 1in
+      y: 1in
+    fontsize: 11pt
+    fig-format: png
+    fig-dpi: 300
+knitr:
+  opts_chunk:
+    dev: "ragg_png"
+execute:
+  echo: false
+  warning: false
+  message: false
 ---
 
 ```{r setup}
@@ -36,12 +45,12 @@ theme_slides <- theme_minimal(base_size = 13) +
 
 # Introduction 
 ## What is Aphasia?
-Aphasia is a language disorder that impairs a person’s speech production and comprehension, most commonly caused by stroke or traumatic brain injury (TBI). Depending on the subtype and severity of aphasia (e.g. Broca’s, Wernicke’s, anomic, or global aphasia), speech may be charaterized by pauses in word-finding, phonological paraphasis (sound substitution), agrammatism (omitting function words), or neologisms (made-up words).
+Aphasia is a language disorder that impairs a person’s speech production and comprehension, most commonly caused by stroke or traumatic brain injury (TBI). Depending on the subtype and severity of aphasia (e.g. Broca’s, Wernicke’s, anomic, or global aphasia), speech may be characterized by pauses in word-finding, phonological paraphasis (sound substitution), agrammatism (omitting function words), or neologisms (made-up words).
 
 ## Background & Motivation
 In modern healthcare and clinical practice, tools such as voice assistants and automated transcription models have increasingly been integrated to streamline workflows and support patient communication. However, previous research in clinical Natural Language Processing (NLP) and speech recognition lack extensive training on non-fluent and disordered speech, creating a high susceptibility to systematic bias. Because standard Automated Speech Recognition (ASR) and NLP models are trained almost exclusively on fluent speech, they are more prone to hallucinating fluent-sounding words––inadvertently misinterpreting or erasing the speakers intended meaning. Consequently, this population of individuals with speech and language disorders rsk systematic exclusion from these rapidly growing voice-assisted technologies.
 
-However, despite its development, these automated systems lack extensive training on non-fluent, disordered speech, creating more of a susceptibility to systemic biases. Standard Automatic speech recognition and NLP are almost always trained on fluent, non-disorded speech. So, when deployed for usage on atypical speech, these models often hallucinate fluent-sounding words which inadvertently misinterpreting the speaker’s intended meaning due to its poor performance. Thus, individuals with speech and language disorders fall behind due to this systematic exclusion.
+However, despite its development, these automated systems lack extensive training on non-fluent, disordered speech, creating more of a susceptibility to systemic biases. Standard Automatic speech recognition and NLP are almost always trained on fluent, non-disordered speech. So, when deployed for usage on atypical speech, these models often hallucinate fluent-sounding words which inadvertently misinterpreting the speaker’s intended meaning due to its poor performance. Thus, individuals with speech and language disorders fall behind due to this systematic exclusion.
 
 ## Guiding Research Questions
 To evaluate whether current models can reliably support individuals across aphasia severity profiles, this project categorizes participant severity using Western Aphasia Battery (WAB) scores to investigate two core questions:
@@ -55,10 +64,10 @@ To evaluate whether current models can reliably support individuals across aphas
 # Dataset & Preprocessing 
 
 ## Overview of the Data
-To make sure that a controlled and reproducible comparison across speakers with varying levels of aphasia, this analysis was restricted to the **Cinderella Storytelling task** from the AphasiaBank English Protocol. In this standardized task, participants are asked to retell the story of Cinderella from memory. The evaluation being constrained to this single task allows for the isolated comparison of how linguistic impariments affect AI transcription and comprehension while holding the plot’s structure constant.
+To make sure that a controlled and reproducible comparison across speakers with varying levels of aphasia, this analysis was restricted to the **Cinderella Storytelling task** from the AphasiaBank English Protocol. In this standardized task, participants are asked to retell the story of Cinderella from memory. The evaluation being constrained to this single task allows for the isolated comparison of how linguistic impairments affect AI transcription and comprehension while holding the plot’s structure constant.
 
 ## Dataset Structure
-This dataset pairs raw participant audio recordings with human-annotated verbatim transcripts in CHAT format (`.cha`) across sub-corpora that includes clinical aphasia cohorts and non-apphasic control speakers. By using participant identifiers parsed from `@ID` headers and file naming onventions, the preprocessing pipeline joins each recording with clinical and demographic metadata from the AphasiaBank records, including:
+This dataset pairs raw participant audio recordings with human-annotated verbatim transcripts in CHAT format (`.cha`) across sub-corpora that includes clinical aphasia cohorts and non-aphasic control speakers. By using participant identifiers parsed from `@ID` headers and file naming conventions, the preprocessing pipeline joins each recording with clinical and demographic metadata from the AphasiaBank records, including:
 
 * **Clinical Severity & Diagnosis:** Western Aphasia Battery Aphasia Quotient (`WAB-AQ`), clinical aphasia classification (`Aphasia.Type`, such as Anomic, Broca’s, Conduction, Wernicke’s, or Global), and comorbid motor-speech diagnoses (`Apraxia.of.Speech` and `Dysarthria`).
 * **Demographics & History:** Age at testing, years of education, gender, race, aphasia duration, comorbid depression 
@@ -400,6 +409,8 @@ transcript_colors <- c("Human transcript" = "#5B7BA3", "Whisper transcript" = "#
 
 ### Word Similarity Across Severity Levels
 ```{r, echo = FALSE}
+#| fig-width: 6.5
+#| fig-height: 4
 transcription %>%
   apraxia_bars(lcs_f1) %>%
   plot_apraxia_bars("Whisper accuracy (LCS_F1)", "")
@@ -412,6 +423,8 @@ For word similarity, we modeled LCS F1 with a linear regression using the predic
 ### Content Similarity Across Severity Levels
 
 ```{r, echo = FALSE}
+#| fig-width: 6.5
+#| fig-height: 4
 concepts %>%
   apraxia_bars(concept_recall) %>%
   plot_apraxia_bars("Concept similarity (concept recall)", "")
@@ -424,7 +437,7 @@ For concept similarity, we measured concept recall, which is the share of the st
 ## RQ 2: Language Comprehension Accuracy
 
 ::: {.callout-note appearance="minimal"}
-**RQ 2:** How well can models comprehend, summarize, and derive meaning from aphasic speech transcripts across these severity tiers, and where does comprehension break down?
+**RQ 2:** How well can models comprehend and derive meaning from aphasic speech transcripts across these severity tiers, and where does comprehension break down?
 :::
 
 Since every participant retells the same standardized story, we evaluate model comprehension against the clinically validated AphasiaBank Cinderella Main Concept Checklist with 34 core plot events defined (maximum score of 102) with targeted comprehension questions that relate to each topic. We only ask GPT about the concepts that appear in each transcript.
@@ -432,6 +445,8 @@ Since every participant retells the same standardized story, we evaluate model c
 
 ### Comprehension Accuracy by Transcript Type
 ```{r, echo = FALSE}
+#| fig-width: 6.5
+#| fig-height: 4
 comprehension %>%
   filter(!is.na(group), n_covered >= 3) %>%
   group_by(group) %>%

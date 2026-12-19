@@ -94,7 +94,7 @@ Finally, an aggregation script (`make_report.py`) compiles together the particip
 
 ### Inclusion Criteria & Severity Stratification
 * **Sample Filtering:** Participants with comorbid dysarthria (`Dysarthria == "Y"`) were excluded to isolate aphasia-driven language deficits from neuromuscular articulation impairment, and recordings with fewer than 10 reference words (`ref_words < 10`) were excluded to prevent unstable lexical ratios on near-empty utterances.
-* **Clinical Severity Tiers:** Participants were stratified using standard `WAB-AQ` cutoffs into five clinical groups—**Very Severe** ($0\text{-}25$), **Severe** ($25.1\text{-}50$), **Moderate** ($50.1\text{-}75$), **Mild** ($75.1\text{-}93.7$), and **Not Aphasic by WAB** ($\ge 93.8$)—alongside a non-aphasic **Control** group.
+* **Clinical Severity Tiers:** Participants were stratified using standard `WAB-AQ` cutoffs into five clinical groups—**Very Severe** ($0-25$), **Severe** ($25.1-50$), **Moderate** ($50.1-75$), **Mild** ($75.1-93.7$), and **Not Aphasic by WAB** ($\ge 93.8$)—alongside a non-aphasic **Control** group.
 
 
 ### Confound Testing & Predictive Modeling
@@ -106,7 +106,7 @@ Finally, an aggregation script (`make_report.py`) compiles together the particip
 
 # Results & Analysis
 
-Before modeling primary transcription and comprehension outcomes, we verified that comorbid depression did not confound clinical severity or ASR performance. A Wilcoxon rank-sum test showed no significant difference in `WAB-AQ` scores between aphasic participants with and without depression ($W = 24{,}014,\ p = 0.247$). Across all six transcription similarity metrics, Holm-adjusted Wilcoxon tests likewise indicated no significant differences ($p_{\text{adj}} \ge 0.909$). In a linear model predicting `LCS F1` from depression and `WAB-AQ` ($R^2 = 0.242,\ p = 0.0013$), depression had no effect ($\beta = -0.020,\ p = 0.753$), whereas `WAB-AQ` remained strongly predictive ($\beta = 0.0049,\ p < 0.001$).
+Before modeling primary transcription and comprehension outcomes, we verified that comorbid depression did not confound clinical severity or ASR performance. A Wilcoxon rank-sum test showed no significant difference in `WAB-AQ` scores between aphasic participants with and without depression ($W = 24{,}014,\ p = 0.247$). Across all six transcription similarity metrics, Holm-adjusted Wilcoxon tests likewise indicated no significant differences ($p \ge 0.909$). In a linear model predicting `LCS F1` from depression and `WAB-AQ` ($R^2 = 0.242,\ p = 0.0013$), depression had no effect ($\beta = -0.020,\ p = 0.753$), whereas `WAB-AQ` remained strongly predictive ($\beta = 0.0049,\ p < 0.001$).
 
 
 ```{r, echo = FALSE}
